@@ -1,0 +1,9545 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b396bfd7-ba8e-4935-9549-84436098a96a")
+	(paper "User" 297.0022 223.5708)
+	(lib_symbols
+		(symbol "W600A-eagle-import:-15V"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#SUPPLY"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at -3.175 -4.699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SUPPLY SYMBOL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "-15V_1_0"
+				(polyline
+					(pts
+						(xy -0.635 -1.27)
+						(xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "-15V"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "W600A-eagle-import:-PNP-TO5"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "T"
+				(at -10.16 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at -10.16 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "W600A-import-fps:TO5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PNP Transistror"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "-PNP-TO5_1_0"
+				(rectangle
+					(start -0.254 -2.54)
+					(end 0.508 2.54)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.5159 1.478)
+						(xy 2.0861 1.6779)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.651)
+						(xy 1.778 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 1.905)
+						(xy 1.524 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 2.413)
+						(xy 0.762 1.651)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 2.159)
+						(xy 1.143 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.5781 2.5941)
+						(xy 0.5159 1.478)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.778)
+						(xy 1.524 2.159)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.778)
+						(xy 1.524 2.413)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.0861 1.6779)
+						(xy 1.5781 2.5941)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 1.808 2.1239)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 0.508 -1.524)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "W600A-eagle-import:DIODE-DO35-10"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 0.4826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 2.54 -2.3114 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "W600A-import-fps:DO35-10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DIODE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DIODE-DO35-10_1_0"
+				(polyline
+					(pts
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27)
+						(xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27)
+						(xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "SpiceOrder 1"
+					(at -2.54 0 0)
+					(effects
+						(font
+							(size 0.4064 0.3454)
+						)
+					)
+				)
+				(text "SpiceOrder 2"
+					(at 2.54 0 0)
+					(effects
+						(font
+							(size 0.4064 0.3454)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "C"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "W600A-eagle-import:EDGE-1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "W600A-import-fps:EDGE-CON1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single-Sided DEC Edge Connector -- (side 2)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "EDGE-1_1_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_2_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_3_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "C2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_4_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "D2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_5_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "E2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_6_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "F2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_7_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "H2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_8_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "J2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_9_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "K2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_10_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "L2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_11_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "M2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_12_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "N2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_13_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "P2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_14_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "R2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_15_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_16_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "T2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_17_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "U2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_18_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "V2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "W600A-eagle-import:GND"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#SUPPLY"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at -1.905 -3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SUPPLY SYMBOL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_1_0"
+				(polyline
+					(pts
+						(xy -1.27 0)
+						(xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27)
+						(xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "W600A-eagle-import:LETTER_L"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FRAME"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "FRAME\n\nLETTER landscape"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LAST_DATE_TIME" ""
+				(at 12.7 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 2.54 2.159)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "SHEET" ""
+				(at 86.36 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 2.54 2.159)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "DRAWING_NAME" ""
+				(at 17.78 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 2.54 2.159)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LETTER_L_1_0"
+				(polyline
+					(pts
+						(xy 0 185.42)
+						(xy 248.92 185.42)
+						(xy 248.92 0)
+						(xy 0 0)
+						(xy 0 185.42)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LETTER_L_2_0"
+				(polyline
+					(pts
+						(xy 0 22.86)
+						(xy 0 35.56)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 22.86)
+						(xy 101.6 22.86)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 15.24)
+						(xy 0 22.86)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08)
+						(xy 0 15.24)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08)
+						(xy 71.12 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 71.12 0)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 71.12 5.08)
+						(xy 71.12 0)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 71.12 5.08)
+						(xy 87.63 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 71.12 0)
+						(xy 101.6 0)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 87.63 15.24)
+						(xy 0 15.24)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 87.63 15.24)
+						(xy 87.63 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 87.63 5.08)
+						(xy 101.6 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 35.56)
+						(xy 0 35.56)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 35.56)
+						(xy 101.6 22.86)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 22.86)
+						(xy 101.6 15.24)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 15.24)
+						(xy 87.63 15.24)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 15.24)
+						(xy 101.6 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 5.08)
+						(xy 101.6 0)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "TITLE:"
+					(at 1.27 19.05 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "Document Number:"
+					(at 1.27 11.43 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "Date:"
+					(at 1.27 1.27 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "Sheet:"
+					(at 72.39 1.27 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "REV:"
+					(at 88.9 11.43 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "W600A-eagle-import:OUTLINE-SINGLE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "W600A-import-fps:SINGLE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Board outlines for DEC boards."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "W600A-eagle-import:R-US_0207/10"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -3.81 1.4986 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at -3.81 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "W600A-import-fps:0207_10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RESISTOR, American symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R-US_0207/10_1_0"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy -2.159 1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 1.016)
+						(xy -1.524 -1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -1.016)
+						(xy -0.889 1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.889 1.016)
+						(xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -1.016)
+						(xy 0.381 1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.381 1.016)
+						(xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.016)
+						(xy 1.651 1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 1.016)
+						(xy 2.286 -1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.016)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "W600A-eagle-import:VCC"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#SUPPLY"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at -1.905 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SUPPLY SYMBOL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VCC_1_0"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "B-CS-W600-0-1"
+		(exclude_from_sim no)
+		(at 187.96 195.58 0)
+		(effects
+			(font
+				(size 2.54 2.159)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f5eafea-2c0b-4a88-a054-d61c6f2e06b8")
+	)
+	(text "Negative Level Amplifier W600"
+		(exclude_from_sim no)
+		(at 187.96 175.26 0)
+		(effects
+			(font
+				(size 2.54 2.159)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7f4166c-1fe8-4ebc-9d85-7d7fee91cdfd")
+	)
+	(text "B"
+		(exclude_from_sim no)
+		(at 264.16 195.58 0)
+		(effects
+			(font
+				(size 2.54 2.159)
+			)
+			(justify left bottom)
+		)
+		(uuid "c35afa0d-cc5e-45a3-9bac-cf80c6576401")
+	)
+	(junction
+		(at 86.36 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "157e4766-a69e-469a-bbff-9c29b35708df")
+	)
+	(junction
+		(at 86.36 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bd9d2e8-5ec7-4d85-a246-b7605ee2e9e4")
+	)
+	(junction
+		(at 104.14 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f8dd32e-9608-4696-9587-ebd9e8e6b732")
+	)
+	(junction
+		(at 60.96 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50fda947-3224-4036-9028-35f5a24515cb")
+	)
+	(junction
+		(at 104.14 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bf2e9dd-75e4-49ed-9927-34bf1c0c6447")
+	)
+	(junction
+		(at 60.96 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65d928bf-7d06-4ba2-b797-15090a5bfff7")
+	)
+	(junction
+		(at 175.26 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86aed981-7e54-4b4b-a399-66b40070c82a")
+	)
+	(junction
+		(at 226.06 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8769b9ad-b1cb-4ac8-947d-0bf040d651e4")
+	)
+	(junction
+		(at 111.76 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "958f8f8a-0afb-4cbd-b48e-f67059a7d61d")
+	)
+	(junction
+		(at 218.44 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7648c56-15ba-4d50-8c51-5903a8bc3ab4")
+	)
+	(junction
+		(at 111.76 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa40bcd9-adf2-480d-96d1-54c71da79585")
+	)
+	(junction
+		(at 60.96 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad08bd0c-4f89-48ad-bb2f-83131d26ddac")
+	)
+	(junction
+		(at 60.96 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cfd5c4b2-6cc4-4fc1-96d7-d7c2046e8e2f")
+	)
+	(junction
+		(at 200.66 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd0b9b03-157c-4709-89ad-cc7f1b920caa")
+	)
+	(junction
+		(at 175.26 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eef298bd-d8eb-45d3-a9e8-1720fdffb500")
+	)
+	(wire
+		(pts
+			(xy 71.12 45.72)
+			(xy 78.74 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0c244889-a52b-4e76-8b79-b1817a8dc232")
+	)
+	(wire
+		(pts
+			(xy 104.14 53.34)
+			(xy 104.14 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0e259771-fbb6-409e-8f09-623fade60a03")
+	)
+	(wire
+		(pts
+			(xy 243.84 53.34)
+			(xy 241.3 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1248ab1e-3d1e-4734-88a6-bab47eaeddac")
+	)
+	(wire
+		(pts
+			(xy 43.18 104.14)
+			(xy 60.96 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "143de341-b4a8-4d81-8602-8893e0074023")
+	)
+	(wire
+		(pts
+			(xy 86.36 45.72)
+			(xy 99.06 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "15083b93-153c-4974-a408-9c271cfdaddb")
+	)
+	(wire
+		(pts
+			(xy 53.34 99.06)
+			(xy 60.96 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1774df00-fe95-4195-8a80-dd3bdf8ce70a")
+	)
+	(wire
+		(pts
+			(xy 157.48 50.8)
+			(xy 175.26 50.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1d1b95cf-22b1-4d50-a24c-eea7ed9111e9")
+	)
+	(wire
+		(pts
+			(xy 60.96 104.14)
+			(xy 60.96 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1db01f53-bd28-4ec6-94f0-b35bc786b86b")
+	)
+	(wire
+		(pts
+			(xy 241.3 53.34)
+			(xy 241.3 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2469d0fe-ada9-4156-8e14-0772d54f8151")
+	)
+	(wire
+		(pts
+			(xy 226.06 68.58)
+			(xy 226.06 66.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "264c61d4-2a2f-4d2a-b9e5-1bfe6d3be782")
+	)
+	(wire
+		(pts
+			(xy 60.96 99.06)
+			(xy 66.04 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "30fb0565-1d6a-4973-bf4d-b314c40ddfed")
+	)
+	(wire
+		(pts
+			(xy 175.26 50.8)
+			(xy 175.26 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "340336fd-4d6b-4eab-8c9b-f486550c4083")
+	)
+	(wire
+		(pts
+			(xy 223.52 38.1)
+			(xy 218.44 38.1)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "350070f5-b689-47ec-be81-1be843162ed1")
+	)
+	(wire
+		(pts
+			(xy 104.14 53.34)
+			(xy 111.76 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "39707da9-e8a4-49dd-97f5-47f7779f3ca3")
+	)
+	(wire
+		(pts
+			(xy 218.44 53.34)
+			(xy 226.06 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3ab47853-068c-4b08-a8fc-4813617046f8")
+	)
+	(wire
+		(pts
+			(xy 60.96 45.72)
+			(xy 66.04 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "40979e77-bb76-4b36-8adb-103c171bb086")
+	)
+	(wire
+		(pts
+			(xy 167.64 45.72)
+			(xy 175.26 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "43636ec8-8dd6-4686-ae55-cae2c89cd786")
+	)
+	(wire
+		(pts
+			(xy 43.18 50.8)
+			(xy 60.96 50.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4617c4e6-69d9-43c3-8235-79afd80ddddd")
+	)
+	(wire
+		(pts
+			(xy 83.82 99.06)
+			(xy 86.36 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4a7e9b48-1670-446b-9017-8c4a7532c9e1")
+	)
+	(wire
+		(pts
+			(xy 104.14 104.14)
+			(xy 104.14 106.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4f94db7d-b0f8-4d54-bd7f-698d25eb2236")
+	)
+	(wire
+		(pts
+			(xy 60.96 109.22)
+			(xy 60.96 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5997641f-1efe-4c63-9fc8-c9144b5d6329")
+	)
+	(wire
+		(pts
+			(xy 83.82 45.72)
+			(xy 86.36 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5b278850-6440-44c1-a23c-1984eac2c44f")
+	)
+	(wire
+		(pts
+			(xy 50.8 162.56)
+			(xy 45.72 162.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5c221551-a13a-4362-8b6b-e9bab33a69d2")
+	)
+	(wire
+		(pts
+			(xy 111.76 68.58)
+			(xy 111.76 66.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5d74f613-1edd-4013-a5e6-aa66e72e822d")
+	)
+	(wire
+		(pts
+			(xy 226.06 53.34)
+			(xy 231.14 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5f500615-7a94-4874-a77f-e8cb17831513")
+	)
+	(wire
+		(pts
+			(xy 111.76 106.68)
+			(xy 116.84 106.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "6a686f41-ccb7-4a93-9ced-6820d87e71cc")
+	)
+	(wire
+		(pts
+			(xy 127 53.34)
+			(xy 127 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "79a9f5ab-ef7f-42fa-a8f1-17ba5ba83ee0")
+	)
+	(wire
+		(pts
+			(xy 129.54 106.68)
+			(xy 127 106.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7af33ac4-3db5-4d9c-958e-c336b4751ed2")
+	)
+	(wire
+		(pts
+			(xy 104.14 91.44)
+			(xy 104.14 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7c76365c-764e-48f7-b405-ea7b92a2d9b8")
+	)
+	(wire
+		(pts
+			(xy 198.12 45.72)
+			(xy 200.66 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7e98321c-d0fe-46a4-9f8b-b31c2bc54d1a")
+	)
+	(wire
+		(pts
+			(xy 218.44 50.8)
+			(xy 218.44 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7f2d93aa-79d5-4e57-9fc1-0c1841866007")
+	)
+	(wire
+		(pts
+			(xy 53.34 45.72)
+			(xy 60.96 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8482730f-2f61-410a-a970-2af62af10ab7")
+	)
+	(wire
+		(pts
+			(xy 71.12 99.06)
+			(xy 78.74 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "859650e0-71c2-4183-87c5-4492892b1bd8")
+	)
+	(wire
+		(pts
+			(xy 86.36 99.06)
+			(xy 99.06 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8a36d3e7-bd83-4bc8-8915-cc0df52e8450")
+	)
+	(wire
+		(pts
+			(xy 104.14 50.8)
+			(xy 104.14 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "94409162-dab8-4c4c-b99b-65939a6e6291")
+	)
+	(wire
+		(pts
+			(xy 50.8 180.34)
+			(xy 45.72 180.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9867a86c-a702-41ab-a7cb-2e11a67606e0")
+	)
+	(wire
+		(pts
+			(xy 45.72 170.18)
+			(xy 50.8 170.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "999e6a82-40b2-4abe-bdaf-b8964ca06699")
+	)
+	(wire
+		(pts
+			(xy 157.48 45.72)
+			(xy 162.56 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9d07e71d-0468-434e-8a72-4ce2b5100532")
+	)
+	(wire
+		(pts
+			(xy 127 106.68)
+			(xy 127 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a8532244-45fb-48bf-8974-c570c6831445")
+	)
+	(wire
+		(pts
+			(xy 111.76 60.96)
+			(xy 111.76 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ab1d1b31-744f-4004-a799-6b1f7cc7ebaf")
+	)
+	(wire
+		(pts
+			(xy 60.96 50.8)
+			(xy 60.96 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ac6ea20c-8ae4-46b8-aacc-331d91488927")
+	)
+	(wire
+		(pts
+			(xy 175.26 45.72)
+			(xy 180.34 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "adbabafc-b88b-4fb6-b3df-d0ee12cd1162")
+	)
+	(wire
+		(pts
+			(xy 86.36 43.18)
+			(xy 86.36 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "afd8ddbe-dc03-47f3-b291-6933060e5d5c")
+	)
+	(wire
+		(pts
+			(xy 129.54 53.34)
+			(xy 127 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b0d61da3-3906-44f2-9ebc-4713f838f402")
+	)
+	(wire
+		(pts
+			(xy 60.96 55.88)
+			(xy 60.96 50.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b469b4f7-992b-4239-b60e-17196fef6605")
+	)
+	(wire
+		(pts
+			(xy 43.18 99.06)
+			(xy 48.26 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b4e77ae0-aab0-4c3b-8a18-b47f224d73e1")
+	)
+	(wire
+		(pts
+			(xy 218.44 53.34)
+			(xy 218.44 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c063d660-3265-4867-83af-be5ba515c084")
+	)
+	(wire
+		(pts
+			(xy 109.22 91.44)
+			(xy 104.14 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c2fce95d-aa14-4ed3-8be4-abbdf950ea26")
+	)
+	(wire
+		(pts
+			(xy 104.14 106.68)
+			(xy 104.14 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c458742d-31f0-4bc6-a198-fea7cba1bed3")
+	)
+	(wire
+		(pts
+			(xy 43.18 45.72)
+			(xy 48.26 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "cbfa49da-cbad-4b5a-9c3a-e1ef958b4557")
+	)
+	(wire
+		(pts
+			(xy 104.14 106.68)
+			(xy 111.76 106.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "cd75a7d0-1bf7-491a-947f-baf433458c0b")
+	)
+	(wire
+		(pts
+			(xy 86.36 96.52)
+			(xy 86.36 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "cdfa785c-4f54-40a1-ae78-3ec31d8f8ee1")
+	)
+	(wire
+		(pts
+			(xy 200.66 43.18)
+			(xy 200.66 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ced7c269-0738-4798-acd1-9f0aba763006")
+	)
+	(wire
+		(pts
+			(xy 218.44 38.1)
+			(xy 218.44 40.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d8afc3e9-8660-4368-840a-c7d55eec4ff3")
+	)
+	(wire
+		(pts
+			(xy 111.76 114.3)
+			(xy 111.76 106.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d931a7cc-8b3d-4de9-b5e7-8c180ea1c4cd")
+	)
+	(wire
+		(pts
+			(xy 175.26 55.88)
+			(xy 175.26 50.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d99fba58-196e-4f9b-8155-a56aeb84932f")
+	)
+	(wire
+		(pts
+			(xy 200.66 45.72)
+			(xy 213.36 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "dade3408-525d-4c9d-b770-4e6f92c4fcc5")
+	)
+	(wire
+		(pts
+			(xy 226.06 60.96)
+			(xy 226.06 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e6b3c06c-83e5-49e7-9c4c-9d72323e736e")
+	)
+	(wire
+		(pts
+			(xy 111.76 53.34)
+			(xy 116.84 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "efdee3ab-0965-4b86-b4c3-06a576cae48a")
+	)
+	(wire
+		(pts
+			(xy 104.14 38.1)
+			(xy 104.14 40.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f28c631a-1af8-4e75-bbbb-b8f4d0c56b40")
+	)
+	(wire
+		(pts
+			(xy 185.42 45.72)
+			(xy 193.04 45.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f2ede994-4f50-4d62-bcd1-9f5fce21012f")
+	)
+	(wire
+		(pts
+			(xy 109.22 38.1)
+			(xy 104.14 38.1)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fb4b41cc-0fd5-4118-a158-6da456e0398a")
+	)
+	(wire
+		(pts
+			(xy 111.76 121.92)
+			(xy 111.76 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fcf4275a-6eed-4f52-8034-53884623c5e0")
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 68.58 99.06 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0069a2e7-6a28-4464-97e6-44236648eaac")
+		(property "Reference" "D10"
+			(at 66.04 99.5426 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D662"
+			(at 66.04 96.7486 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 68.58 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "04bcb909-5562-4c2a-b25f-23b500a5ab01")
+		)
+		(pin "A"
+			(uuid "d1f23ac1-0839-41e5-817d-cd1814187f22")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 246.38 53.34 180)
+		(unit 13)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "048492d2-6431-4d36-909e-d1e47361a30e")
+		(property "Reference" "U$2"
+			(at 246.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 246.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 246.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "J2"
+			(uuid "974befe2-2aae-4b54-81fd-8c89fb39b1c5")
+		)
+		(pin "F2"
+			(uuid "c5626981-41f8-42eb-9083-f4a83ca89548")
+		)
+		(pin "C2"
+			(uuid "cebb8713-b173-4f0e-b2ed-758ae40b8988")
+		)
+		(pin "B2"
+			(uuid "9278d6df-ae7f-4425-96e4-ce72ab12c238")
+		)
+		(pin "E2"
+			(uuid "8da41f79-1fb0-4983-81c9-7bf81a2d929d")
+		)
+		(pin "D2"
+			(uuid "61c41c0d-3d75-4bb3-b6b2-17de065c0c30")
+		)
+		(pin "H2"
+			(uuid "d9d37881-9779-40a2-932b-bdfbda071f73")
+		)
+		(pin "A2"
+			(uuid "531b670f-e79a-4ba2-b84c-e8e0379d4ae3")
+		)
+		(pin "U2"
+			(uuid "f4d0ba3b-f150-4ca4-bc19-9f73e8a15bad")
+		)
+		(pin "V2"
+			(uuid "d326203d-0ddf-4335-8cc6-376a1e9f2234")
+		)
+		(pin "N2"
+			(uuid "4876251c-bd37-40fd-8115-925ea08be1dc")
+		)
+		(pin "K2"
+			(uuid "bf680aab-3102-4ff8-bdfc-bf88ce05b422")
+		)
+		(pin "T2"
+			(uuid "4a6d2eb9-a4a7-44aa-8994-d1cbe50e62ac")
+		)
+		(pin "P2"
+			(uuid "44d46479-0d4f-46df-87a4-fc4efa7012e8")
+		)
+		(pin "M2"
+			(uuid "6f8405ba-6c7f-477b-b98a-25cf8c5819f6")
+		)
+		(pin "R2"
+			(uuid "e7d84fe4-5cb5-4592-9ac3-5a6db7d19f8b")
+		)
+		(pin "S2"
+			(uuid "ce579a1a-143c-4f47-8b08-001428b520ef")
+		)
+		(pin "L2"
+			(uuid "8ecc43cb-c9f6-4820-8429-457fe267d2cf")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 13)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 104.14 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06a3ec3c-1d23-4564-9e24-0c43b2311a16")
+		(property "Reference" "R11"
+			(at 102.6414 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "7.5K"
+			(at 107.442 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 104.14 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6b13a180-bee6-4063-b812-59d928e3e458")
+		)
+		(pin "1"
+			(uuid "2ce85ea8-3fad-48e3-bd54-0fe7d8ab28ef")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 127 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "088f4755-d181-4cc3-a2cd-da1a5b830893")
+		(property "Reference" "R12"
+			(at 125.5014 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1.8K"
+			(at 130.302 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "742dcac5-7543-4d5b-b598-79ba88cc9aab")
+		)
+		(pin "1"
+			(uuid "4f0fffc8-701f-48df-a0a6-e735bb607e33")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 104.14 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a441c1f-844d-49b3-a924-e46a36683e9b")
+		(property "Reference" "#SUPPLY6"
+			(at 104.14 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 100.965 73.279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a503838-744f-4772-9f23-ceeef71f6d42")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 104.14 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9268d9e4-ba76-4782-94d6-c6452f9f5de1")
+		(property "Reference" "#FLG03"
+			(at 104.14 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 104.14 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 104.14 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "451ee043-6118-4aa0-a4c5-9bd26a0a7aaf")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 81.28 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19ee36c8-6d08-4a66-a24c-f17bdb9d0188")
+		(property "Reference" "D3"
+			(at 78.74 46.2026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D662"
+			(at 78.74 43.4086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 81.28 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "e780abaa-6459-427f-a2fa-5da689a79ab8")
+		)
+		(pin "A"
+			(uuid "1d1867f7-c928-4500-b0d2-37d789f1a2c3")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 60.96 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c1ed64c-119a-4beb-afdd-7415037f531e")
+		(property "Reference" "#SUPPLY14"
+			(at 60.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 57.785 126.619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e22a1798-80eb-43a9-82b6-50025280ee16")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 154.94 45.72 0)
+		(unit 9)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1d34a98e-06c1-498b-9dd0-c96527d8a088")
+		(property "Reference" "U$2"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "F2"
+			(uuid "3c6c2750-fea1-4f5b-8b95-7cd8f4ac2550")
+		)
+		(pin "M2"
+			(uuid "4bd0e278-5058-416b-8de2-630675910856")
+		)
+		(pin "T2"
+			(uuid "b0d71d97-76aa-4baf-9d19-63bde53a7d7c")
+		)
+		(pin "E2"
+			(uuid "63aa4896-4ba3-4213-be7b-ff04f1749558")
+		)
+		(pin "H2"
+			(uuid "b81d253b-a4b8-4567-87d4-2b10ef216af5")
+		)
+		(pin "U2"
+			(uuid "b28cea68-7e24-41f0-8fb6-6aadfbebc1d8")
+		)
+		(pin "R2"
+			(uuid "a480203a-7f3c-46a3-bef8-74f5784ee6c7")
+		)
+		(pin "L2"
+			(uuid "a34fb945-5796-4556-81ad-9beffdae083f")
+		)
+		(pin "C2"
+			(uuid "213f3235-dd24-4b37-9c65-bbccbb31c4fd")
+		)
+		(pin "P2"
+			(uuid "c7ec6e47-eb74-43a9-afab-bf9cc6254b3e")
+		)
+		(pin "N2"
+			(uuid "357e2a0f-c668-4657-ad9c-4af09f899b70")
+		)
+		(pin "A2"
+			(uuid "914203ea-82f6-43aa-a837-693b6246811f")
+		)
+		(pin "S2"
+			(uuid "07411a99-1a30-4f86-bd2d-00c86c201c72")
+		)
+		(pin "D2"
+			(uuid "6cc641b3-0bb4-400d-be63-10e603eec60d")
+		)
+		(pin "J2"
+			(uuid "bebf013a-8a5e-4616-95e9-c9b1e2bc0815")
+		)
+		(pin "V2"
+			(uuid "d6948db4-0329-4a63-8fa0-c56f611d1bb2")
+		)
+		(pin "B2"
+			(uuid "4dd4f8f3-a093-4780-963c-dfcb78405e01")
+		)
+		(pin "K2"
+			(uuid "81db4911-70e3-4af2-99f4-3bf0ae0d8880")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 9)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 81.28 99.06 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f08310a-8ff3-4363-bee3-47a933e85a38")
+		(property "Reference" "D11"
+			(at 78.74 99.5426 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D662"
+			(at 78.74 96.7486 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 81.28 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "3c9b63c5-1033-4533-a57f-9c48047bc193")
+		)
+		(pin "C"
+			(uuid "9d4b0707-ccc7-4147-ac53-0bee41a0553f")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 40.64 104.14 0)
+		(unit 15)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24efcf01-6ab8-4e4d-8975-fe5577c895c2")
+		(property "Reference" "U$2"
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "K2"
+			(uuid "931cff41-a4a3-4461-b3e6-01015ca3c45b")
+		)
+		(pin "F2"
+			(uuid "ed0f44f7-a545-408d-a1b3-a4498ab50de3")
+		)
+		(pin "D2"
+			(uuid "f7a527ef-235e-477a-bc6e-5591659d53ca")
+		)
+		(pin "M2"
+			(uuid "a9ffddf6-866a-4d43-87be-4a399b77d23b")
+		)
+		(pin "U2"
+			(uuid "9d90b5d3-30f3-442c-82f5-6965d578e4b7")
+		)
+		(pin "B2"
+			(uuid "0e969901-cf84-4e5a-9103-34f1998b9337")
+		)
+		(pin "R2"
+			(uuid "56dfa387-9991-4f7b-838d-91084f69fd40")
+		)
+		(pin "T2"
+			(uuid "6db08319-2ee7-4c0f-8fc0-6c2ca46a427a")
+		)
+		(pin "S2"
+			(uuid "dd7f56ae-5195-4c38-bdca-83c58e696f8f")
+		)
+		(pin "P2"
+			(uuid "d425337c-a549-4973-b1af-cb4174afed02")
+		)
+		(pin "J2"
+			(uuid "b3182756-7afe-4ec0-8d2d-9979d8528f5b")
+		)
+		(pin "V2"
+			(uuid "656e1c0e-6c34-49e0-88a4-4d3ab052a930")
+		)
+		(pin "N2"
+			(uuid "89d3e96b-a8a5-4b98-aef4-7ddb31279813")
+		)
+		(pin "H2"
+			(uuid "f939c179-80af-405f-9d5a-ed1870462cc7")
+		)
+		(pin "A2"
+			(uuid "5c4a7b1c-7ee5-4319-bb42-b4b2afe1e026")
+		)
+		(pin "L2"
+			(uuid "d688ed82-c9b2-450a-8c7c-8cf6ba8e5554")
+		)
+		(pin "E2"
+			(uuid "826732ae-f1dd-4da5-bf36-2a8a0a2108ca")
+		)
+		(pin "C2"
+			(uuid "79a37a25-43c6-4152-b263-47c8797e7e1f")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 15)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:GND")
+		(at 109.22 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "295c3c32-d764-43cc-98b9-172d8ba80a70")
+		(property "Reference" "#SUPPLY8"
+			(at 109.22 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.315 43.815 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70006140-3d5f-4753-b899-3d9341269e10")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 109.22 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "05039bc8-4897-4c44-aef0-c7113bead3e7")
+		(property "Reference" "#FLG02"
+			(at 109.22 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 109.22 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 109.22 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1969dd57-c884-478d-a081-7af6a6efdb53")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-PNP-TO5")
+		(at 215.9 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2999e888-af11-49b7-b9a8-1643f2a215da")
+		(property "Reference" "Q2"
+			(at 205.74 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "DEC2894"
+			(at 205.74 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:TO5"
+			(at 215.9 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d223e35a-565b-4551-9768-08b102333dfa")
+		)
+		(pin "1"
+			(uuid "fea04492-52ea-4a2c-b86f-931d6c2100fe")
+		)
+		(pin "3"
+			(uuid "1ec943fd-e77d-467f-a0b8-8d8823f81d4d")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 165.1 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a7eb3d0-c8d7-4151-80bd-ac4bed18c8c5")
+		(property "Reference" "D5"
+			(at 167.64 45.2374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D664"
+			(at 167.64 48.0314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 165.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "892ca4fe-f463-43ec-85c6-43a065224b20")
+		)
+		(pin "C"
+			(uuid "c3b60fbe-e7d3-45c3-8597-9c9fe9f5c74d")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 175.26 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2bd54dd4-9c9b-4b85-85b3-5c8528624527")
+		(property "Reference" "#SUPPLY9"
+			(at 175.26 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 172.085 73.279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf81cb1c-3c01-45e4-8b20-61f2ea2a597c")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 218.44 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2fe1e60f-7dd3-42f4-b5ce-4df5e2c62afc")
+		(property "Reference" "R7"
+			(at 216.9414 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "7.5K"
+			(at 221.742 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 218.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3d0afd6-38eb-432a-80a9-02f21ae5a056")
+		)
+		(pin "2"
+			(uuid "6e541d5c-3425-4b75-be63-e357053ac892")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 50.8 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34658629-e132-4f45-9ac1-ee6a7b24f043")
+		(property "Reference" "#SUPPLY3"
+			(at 50.8 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 47.625 187.579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e15d4da5-8565-4979-a7f8-d06d0d7e5a95")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-PNP-TO5")
+		(at 101.6 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "364c841a-3f7a-4ba5-9cb2-6523d846b2f0")
+		(property "Reference" "Q1"
+			(at 91.44 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "DEC2894"
+			(at 91.44 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:TO5"
+			(at 101.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "10fdb351-f232-4db5-9663-7ab351285a2a")
+		)
+		(pin "3"
+			(uuid "f60e8def-720b-4147-91d0-f152d4c81eb0")
+		)
+		(pin "1"
+			(uuid "80f0e445-b43e-4360-a971-7c26b8012627")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:GND")
+		(at 50.8 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b2a8357-9673-44b8-a802-f63c70d433e5")
+		(property "Reference" "#SUPPLY2"
+			(at 50.8 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 48.895 175.895 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2af2f508-e814-4bd3-9865-611f8d6ec48c")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 241.3 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ce5f56a-ce3e-45b5-96dd-2e5a82748b91")
+		(property "Reference" "#SUPPLY12"
+			(at 241.3 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 238.125 73.279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1baa5b9e-dc71-47a1-9d79-ae6220b7f985")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 200.66 38.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e1a89fe-c330-417c-a15b-d9e4bb2aa113")
+		(property "Reference" "R6"
+			(at 199.1614 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100K"
+			(at 203.962 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 200.66 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2d341ea4-b3b6-424b-b10d-fc8b0164a195")
+		)
+		(pin "1"
+			(uuid "76875413-a570-489b-bca4-f0b81e7ed5f1")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 182.88 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47dd2520-1310-4294-ad7d-c9bfb11827b3")
+		(property "Reference" "D6"
+			(at 180.34 46.2026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D662"
+			(at 180.34 43.4086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 182.88 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "62d637e0-bbca-4eeb-ad8b-7b853a9b7df8")
+		)
+		(pin "A"
+			(uuid "6448ba26-e421-4da7-99b4-6dc69fac61c9")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 241.3 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e0dd6b1-3af6-4d13-ab50-b4dd48b24ad9")
+		(property "Reference" "R8"
+			(at 239.8014 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1.8K"
+			(at 244.602 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 241.3 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0692ce60-cb41-4bd7-9cd4-5043a89d62ec")
+		)
+		(pin "1"
+			(uuid "17a616db-c7d3-432f-8e8a-9fe80c1b3cf0")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 111.76 124.46 90)
+		(unit 16)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4fc920a9-16a4-4b87-a62e-a26cfb1ebd13")
+		(property "Reference" "U$2"
+			(at 111.76 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 111.76 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 111.76 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "L2"
+			(uuid "d6b2b6ff-dc92-4542-b2d8-eb9820811af1")
+		)
+		(pin "R2"
+			(uuid "dc53aceb-4683-48fd-a04b-1e898943d38f")
+		)
+		(pin "M2"
+			(uuid "60f0f20e-c542-40c3-8289-18bc4b786448")
+		)
+		(pin "P2"
+			(uuid "2c00e94b-0d70-43be-8c08-14d5c6a3acc6")
+		)
+		(pin "J2"
+			(uuid "d2a0033f-b0ad-479a-b195-df09abdbb604")
+		)
+		(pin "V2"
+			(uuid "0eee99c9-8846-4260-b57f-c0b25e1df584")
+		)
+		(pin "B2"
+			(uuid "71e8654e-2188-468c-81a3-c59363df875d")
+		)
+		(pin "F2"
+			(uuid "2b13b56f-125f-4021-95f1-8aa6ad9d3b6a")
+		)
+		(pin "N2"
+			(uuid "10346470-fd18-4e33-b2af-4171f0cb24b7")
+		)
+		(pin "A2"
+			(uuid "6a3ceacc-3717-4999-ae0f-3835f4e16da4")
+		)
+		(pin "H2"
+			(uuid "b4d4b11c-7c08-440b-b383-a498650aae04")
+		)
+		(pin "T2"
+			(uuid "96a694d1-552c-4904-943a-7c5751cf0e6c")
+		)
+		(pin "C2"
+			(uuid "fc78327e-ce19-4570-acec-11d172915411")
+		)
+		(pin "D2"
+			(uuid "ac47e2f4-febe-4594-a5c7-37d96db50e30")
+		)
+		(pin "E2"
+			(uuid "fd314571-0d7b-42f4-b999-7f073223b7a1")
+		)
+		(pin "K2"
+			(uuid "8230bd70-52ea-48cb-8aaa-c6a27be58526")
+		)
+		(pin "U2"
+			(uuid "e8bf52c8-5560-454e-ad31-b3de883df5a2")
+		)
+		(pin "S2"
+			(uuid "dfe0e710-bad1-41d0-8a9e-22fc1c8812de")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 16)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 127 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "512b87f3-b656-4db0-8fa6-4a24906d619e")
+		(property "Reference" "#SUPPLY7"
+			(at 127 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 123.825 73.279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c1f2fa4-5578-43c4-8b48-94992c43cc8f")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 233.68 53.34 180)
+		(unit 12)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "524a2bb3-5210-4045-9807-48facff978c9")
+		(property "Reference" "U$2"
+			(at 233.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 233.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 233.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "K2"
+			(uuid "f1a9d205-f65f-4d21-8fa1-dad5279d8148")
+		)
+		(pin "A2"
+			(uuid "e2b20d9c-53f0-416d-bf07-b016df69030f")
+		)
+		(pin "M2"
+			(uuid "aac6dc5a-b69b-4f6a-9796-d2093abe8fca")
+		)
+		(pin "L2"
+			(uuid "d360545b-ab69-475e-87aa-e9c4ecf6230a")
+		)
+		(pin "D2"
+			(uuid "7d3c5b2e-75cf-4ecf-8b85-d076800c0ea4")
+		)
+		(pin "J2"
+			(uuid "ea5d0883-50ae-44f9-af7f-e60e8580e246")
+		)
+		(pin "C2"
+			(uuid "e1a4c733-9649-45b0-acf9-b819ca7492bd")
+		)
+		(pin "B2"
+			(uuid "b0dd1dd5-4709-41dc-a6f4-44942e6ba683")
+		)
+		(pin "F2"
+			(uuid "6baa8d03-7ab1-459d-9fa9-e58a9b723084")
+		)
+		(pin "H2"
+			(uuid "e5972c70-84a5-4d44-8f6c-ad7a4bdf6445")
+		)
+		(pin "E2"
+			(uuid "0bc0f483-ccf8-4cbe-b575-a347c656de08")
+		)
+		(pin "N2"
+			(uuid "877057c3-9f14-4855-ba57-106de9058eaf")
+		)
+		(pin "V2"
+			(uuid "5adbad1a-4d69-4724-bf3a-b7d053fb6911")
+		)
+		(pin "S2"
+			(uuid "56583f02-e517-42dd-94fa-4fbec75b7768")
+		)
+		(pin "T2"
+			(uuid "ad6335fa-4cb7-45bb-ae06-35f814d3f56d")
+		)
+		(pin "U2"
+			(uuid "dba7dca4-2d61-4912-925b-e1ac8fb84431")
+		)
+		(pin "P2"
+			(uuid "db248f53-8055-4134-a246-2d66a1e30578")
+		)
+		(pin "R2"
+			(uuid "f8037f28-81ea-4870-82d3-5ddfb44ec681")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 12)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:LETTER_L")
+		(at 22.86 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "526d107a-3006-4782-8038-ddd5b552ebed")
+		(property "Reference" "#FRAME1"
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LETTER_L"
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LAST_DATE_TIME" ""
+			(at 109.22 204.724 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SHEET" ""
+			(at 109.22 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DRAWING_NAME" ""
+			(at 109.22 207.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#FRAME1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:VCC")
+		(at 200.66 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52e2d39c-9536-4885-9aa0-4d0567138f20")
+		(property "Reference" "#SUPPLY15"
+			(at 200.66 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 198.755 27.305 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "695e9494-d6ea-417c-b4b1-e147c742ef6c")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 200.66 33.02 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1f75c9dd-5fef-4eb0-bc7b-26c3a313df42")
+		(property "Reference" "#FLG01"
+			(at 200.66 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 200.66 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 200.66 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ce373d55-e709-465b-8d66-e6cfef03c02c")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 104.14 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59399121-2550-4382-84a4-0aecba5463b9")
+		(property "Reference" "#SUPPLY16"
+			(at 104.14 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 100.965 126.619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29aae06e-e89e-4286-9270-0a3f27c6f6df")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 175.26 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "612fb27e-a6ae-4157-b837-94c6095c5f85")
+		(property "Reference" "R5"
+			(at 173.7614 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "15K"
+			(at 178.562 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 175.26 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8ea1e7de-2257-40fe-b017-e04cb0792c6b")
+		)
+		(pin "1"
+			(uuid "25cebec5-c96a-42a8-9ee8-462348278313")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 43.18 170.18 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "744800e7-87ee-42a2-ab3f-55395caa1a93")
+		(property "Reference" "U$2"
+			(at 43.18 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 43.18 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 43.18 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2"
+			(uuid "b09ea7c8-bfcc-4909-bd20-f914d2a0bde2")
+		)
+		(pin "C2"
+			(uuid "b3ab97e8-cc5c-4471-a0ab-7686f1e28001")
+		)
+		(pin "A2"
+			(uuid "8231f126-4a84-4e64-bb98-74d5d0c33bd9")
+		)
+		(pin "D2"
+			(uuid "841f66ad-27ff-40d7-8979-e81c697c9d7c")
+		)
+		(pin "M2"
+			(uuid "07feb061-342d-4135-9215-f27337520373")
+		)
+		(pin "K2"
+			(uuid "5a725110-d233-4a08-a559-d685e5b04bda")
+		)
+		(pin "N2"
+			(uuid "7c64281d-a54a-4ec6-9499-ebef043b4e83")
+		)
+		(pin "L2"
+			(uuid "25cb875c-3197-465a-9d51-27221acca89a")
+		)
+		(pin "S2"
+			(uuid "a1ee7e77-0690-488a-9c05-8f3eb3ac7b7f")
+		)
+		(pin "J2"
+			(uuid "a7db1c97-e1b4-4010-bce6-745c864e4447")
+		)
+		(pin "H2"
+			(uuid "cc74a256-58eb-49dd-994b-620af52b0e83")
+		)
+		(pin "V2"
+			(uuid "a13c4ce9-94e9-4863-a037-efb6288f1aab")
+		)
+		(pin "P2"
+			(uuid "cd920791-7477-48f7-b442-d62a3a43b335")
+		)
+		(pin "E2"
+			(uuid "c2d51a62-33ba-4768-8bcb-76477316d59b")
+		)
+		(pin "T2"
+			(uuid "815adcdb-1fdf-4080-b65d-47ca469ca6fc")
+		)
+		(pin "U2"
+			(uuid "22e7db3d-6374-44db-ad37-73c3e957fb76")
+		)
+		(pin "R2"
+			(uuid "6520d377-f168-45de-96fb-00db16824baf")
+		)
+		(pin "F2"
+			(uuid "c114ac4f-6324-4e5a-ba99-a02cfe526fc5")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 40.64 50.8 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77afd942-03b4-4663-bf4d-307c27bfe40c")
+		(property "Reference" "U$2"
+			(at 40.64 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 40.64 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 40.64 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "M2"
+			(uuid "5dd2404d-fdca-4170-b449-7f1f85b9b181")
+		)
+		(pin "C2"
+			(uuid "e46aa569-7f9d-48a3-8383-856e6dcf1814")
+		)
+		(pin "F2"
+			(uuid "f3acafa8-5be5-40ad-9353-67d7a81f8bff")
+		)
+		(pin "K2"
+			(uuid "d513869d-73e7-4bed-94ad-9498e347546f")
+		)
+		(pin "J2"
+			(uuid "4afeb3fa-cfa6-40ea-9ec8-3c6722b83ff6")
+		)
+		(pin "L2"
+			(uuid "dc3fa17b-5ed6-486f-b557-e008d9840d16")
+		)
+		(pin "A2"
+			(uuid "f49f8c9c-77d9-4a88-92ef-514172728392")
+		)
+		(pin "D2"
+			(uuid "5c64ea3a-7aac-4df4-9492-4993cac61a20")
+		)
+		(pin "H2"
+			(uuid "2be4ae9a-4153-4442-a713-44abd31292fa")
+		)
+		(pin "E2"
+			(uuid "c8d0cba0-d3c5-482b-8dcd-5b4a9f562242")
+		)
+		(pin "B2"
+			(uuid "ea8ab93e-54d1-414f-84f2-7d4d91612ed5")
+		)
+		(pin "N2"
+			(uuid "658f7515-ad76-43ac-9cd5-248eaa877c90")
+		)
+		(pin "U2"
+			(uuid "527b313d-7b6e-4b50-82e1-caeafadbfc1b")
+		)
+		(pin "R2"
+			(uuid "b10a5ce4-9a95-4b49-852a-9d6398f6edfa")
+		)
+		(pin "T2"
+			(uuid "924bc5d2-08e5-433e-b4c7-183aea16bd70")
+		)
+		(pin "S2"
+			(uuid "76d826ed-49e9-43bc-a0f1-0188a7c425ad")
+		)
+		(pin "P2"
+			(uuid "50ad69ee-07a9-4515-8deb-36b3f4ea89a2")
+		)
+		(pin "V2"
+			(uuid "67e1f297-9ddf-43da-aa71-3834415af7f8")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:GND")
+		(at 109.22 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "789c5e3d-a6d7-4fd3-8e85-a6354d46c903")
+		(property "Reference" "#SUPPLY18"
+			(at 109.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.315 97.155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53842dc9-ad98-4036-8ee2-0c434c196c10")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 60.96 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ddb2905-3ff8-4e5b-8ed5-3fe243b68a1d")
+		(property "Reference" "R1"
+			(at 59.4614 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "15K"
+			(at 64.262 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 60.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d86b852-5e1e-447a-87db-490f3767234e")
+		)
+		(pin "2"
+			(uuid "83641706-5256-4fcf-a572-ecd1af29f13c")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 218.44 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "823cfbb1-4078-4e8c-9ca0-bd287c25cb36")
+		(property "Reference" "#SUPPLY11"
+			(at 218.44 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 215.265 73.279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a41e7da-8c94-41b0-a052-ccc17ee261fc")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 40.64 45.72 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "895a36dd-b36b-4075-9d6a-2b14add20ecf")
+		(property "Reference" "U$2"
+			(at 40.64 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 40.64 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 40.64 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "E2"
+			(uuid "bfcbca5d-887b-44db-90c3-4dd141684ae5")
+		)
+		(pin "B2"
+			(uuid "9ea227e9-17eb-44c1-a87c-2f4d0aecf95d")
+		)
+		(pin "F2"
+			(uuid "7bb4b243-d00b-4ebb-b3ac-9ce356f0fa1f")
+		)
+		(pin "A2"
+			(uuid "cb65b16f-5485-44bb-838f-9d3e6e9b6086")
+		)
+		(pin "H2"
+			(uuid "ce9c4af3-5cb0-4724-9f56-1cb10d177baf")
+		)
+		(pin "C2"
+			(uuid "3a311b99-e47d-4092-b170-b84866284d82")
+		)
+		(pin "D2"
+			(uuid "f19b3ee2-3b06-40b5-b69b-82c51c8c657c")
+		)
+		(pin "U2"
+			(uuid "43da8f92-f875-4252-911e-5c7821bc5c86")
+		)
+		(pin "K2"
+			(uuid "c05e8d47-cdfa-4ee6-ba34-23d1f134f2d1")
+		)
+		(pin "L2"
+			(uuid "c6a99362-2ff3-4774-bcb1-4c783052a5f4")
+		)
+		(pin "R2"
+			(uuid "0b2e1356-65b8-4c64-9f59-c4c88ad90286")
+		)
+		(pin "V2"
+			(uuid "d070840a-369a-4898-bad0-65e7a245fe78")
+		)
+		(pin "N2"
+			(uuid "261a7c73-7930-4f8a-bee2-0af555a30609")
+		)
+		(pin "P2"
+			(uuid "005791a3-da16-4813-859e-28eb2aedef8e")
+		)
+		(pin "S2"
+			(uuid "a32317d8-2b90-4b3a-9d13-0038994b9541")
+		)
+		(pin "J2"
+			(uuid "7a0d3edc-0869-425a-a239-e9864b4f53ee")
+		)
+		(pin "M2"
+			(uuid "5504f871-72e9-4568-ba66-c1614c4ba2a1")
+		)
+		(pin "T2"
+			(uuid "89aa87e6-677d-4f3d-9272-30ec7c638ac8")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 60.96 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c4e1f61-a7d5-4b6a-9f3c-9532a41244c0")
+		(property "Reference" "#SUPPLY4"
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 57.785 73.279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f306e307-73e6-4290-8c80-42472336de33")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 119.38 53.34 180)
+		(unit 7)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e061546-c8f4-4132-abaa-4f9ad5fdff4a")
+		(property "Reference" "U$2"
+			(at 119.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 119.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 119.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2"
+			(uuid "906bd34c-4805-4bd0-b6a9-843c80ee6438")
+		)
+		(pin "T2"
+			(uuid "a0964e94-1fa5-45a0-92da-2a6ce1fe78a7")
+		)
+		(pin "S2"
+			(uuid "b0a4a747-ab24-4284-b2a0-5d595aa64b6b")
+		)
+		(pin "V2"
+			(uuid "61f8afc7-ee9c-46c0-b7b1-5f904029bed1")
+		)
+		(pin "L2"
+			(uuid "632cc4c0-40c3-460e-8249-beaf0c9a2979")
+		)
+		(pin "N2"
+			(uuid "f4d30630-1517-40d2-b892-74c3657cbffa")
+		)
+		(pin "F2"
+			(uuid "4f0631f5-7748-4b9c-8748-a458f360b48f")
+		)
+		(pin "R2"
+			(uuid "a201d381-81e7-4da4-a9b9-0809cd4c4af6")
+		)
+		(pin "C2"
+			(uuid "3b1a652d-e889-4475-b868-79792571db98")
+		)
+		(pin "A2"
+			(uuid "db8ae1f1-7fdc-429e-8edf-6b5e3d8b4b10")
+		)
+		(pin "U2"
+			(uuid "d9e3e1b6-653c-48a8-84c9-253fba975dd5")
+		)
+		(pin "P2"
+			(uuid "bcbec8ba-d6c3-4205-9840-6f9ae29731f7")
+		)
+		(pin "H2"
+			(uuid "f73ee807-ec9b-444c-bb32-b513a9667b10")
+		)
+		(pin "K2"
+			(uuid "8f2fdffa-cde7-4aab-bec3-1e98e922da08")
+		)
+		(pin "D2"
+			(uuid "91bea36d-e0fb-4cf5-9532-f62b71249f85")
+		)
+		(pin "M2"
+			(uuid "99c8bf9b-73b6-485a-9642-69df1188e4ec")
+		)
+		(pin "J2"
+			(uuid "5b74158e-ba16-4b78-ad4c-9183cd09cd46")
+		)
+		(pin "E2"
+			(uuid "52121e7c-56df-445e-94e0-54ca13011445")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 7)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 43.18 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9042dbd3-b38a-495d-a7c0-be6dcc73b382")
+		(property "Reference" "U$2"
+			(at 43.18 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 43.18 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 43.18 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2"
+			(uuid "bf51a8bd-b20e-4229-bf6a-bfb55ea8214b")
+		)
+		(pin "A2"
+			(uuid "27ff9b27-2a2d-4495-be6e-afc28ef455c9")
+		)
+		(pin "T2"
+			(uuid "b0afed56-a8cc-4282-b582-29f26e33f4ac")
+		)
+		(pin "V2"
+			(uuid "0a6cb4cc-5da9-4dbb-987f-99b08b03c20c")
+		)
+		(pin "P2"
+			(uuid "2336daaf-43a3-4058-b26d-cdc1ddd1046d")
+		)
+		(pin "K2"
+			(uuid "c389199c-e604-48ed-8a63-b87d638f6caa")
+		)
+		(pin "C2"
+			(uuid "1db9020e-ab0f-4b57-aa7c-0ede41cbe3fd")
+		)
+		(pin "N2"
+			(uuid "1e805871-4b83-4f34-a65a-83728488de28")
+		)
+		(pin "R2"
+			(uuid "d4f46ce8-6bba-4aae-b41c-85f9e74f2892")
+		)
+		(pin "S2"
+			(uuid "86f8b084-9616-4743-b356-6900baef70a5")
+		)
+		(pin "D2"
+			(uuid "c8611567-eecf-4125-a252-0dd0b39a95f5")
+		)
+		(pin "E2"
+			(uuid "8d9d1d77-dc8d-4914-ac43-54bfa3bec5cd")
+		)
+		(pin "H2"
+			(uuid "83d41a5f-aa6f-45e0-90e4-1aaa9c0edcca")
+		)
+		(pin "M2"
+			(uuid "4f47bbdd-9098-44d1-bc76-ff4ae0409e16")
+		)
+		(pin "L2"
+			(uuid "3a66f1b5-3b92-4429-b904-a1352bbb2f0f")
+		)
+		(pin "J2"
+			(uuid "830d7c10-30c5-4230-acaa-595d9842e2b8")
+		)
+		(pin "F2"
+			(uuid "3dd7bcf6-545b-4f3a-815e-82cb5d5d4bd0")
+		)
+		(pin "U2"
+			(uuid "03abde4f-d32f-4578-8753-3c70be27d60a")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:OUTLINE-SINGLE")
+		(at 59.69 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96227ffa-82e0-4c8f-bd6c-7ea4a7601704")
+		(property "Reference" "U$1"
+			(at 59.69 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OUTLINE-SINGLE"
+			(at 59.69 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:SINGLE"
+			(at 59.69 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 50.8 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa4eac81-663c-4e3a-b324-2f64e87fd5d7")
+		(property "Reference" "D9"
+			(at 53.34 98.5774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D664"
+			(at 53.34 101.3714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 50.8 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "376df9c1-f070-46ff-b54b-86695906f0ae")
+		)
+		(pin "C"
+			(uuid "1dfe34c7-269c-4a20-8a15-3e24b22aad4c")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 132.08 106.68 180)
+		(unit 18)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b012dbb0-7bee-48d9-856e-33ba16a82764")
+		(property "Reference" "U$2"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A2"
+			(uuid "77829715-76b0-47ed-87b6-27d179df342e")
+		)
+		(pin "E2"
+			(uuid "909972a2-cf99-409d-9199-bdb89ad0f984")
+		)
+		(pin "F2"
+			(uuid "bc1889f7-487f-41fe-bdea-cae79ccdcaf4")
+		)
+		(pin "L2"
+			(uuid "859e444a-ba37-472b-aee7-807e7c845f2c")
+		)
+		(pin "K2"
+			(uuid "20983774-7362-4237-a546-d47a923e911c")
+		)
+		(pin "B2"
+			(uuid "525fc2e0-21e6-4cdf-a8f1-a87cdd8aa40d")
+		)
+		(pin "C2"
+			(uuid "c242c660-bc14-4d1c-95e5-565408a5a4ec")
+		)
+		(pin "J2"
+			(uuid "614dedb5-44a7-4ecc-9e51-25e2b2d714c0")
+		)
+		(pin "H2"
+			(uuid "b2959e85-edb5-441f-a96f-c41772ef5ed3")
+		)
+		(pin "D2"
+			(uuid "f9b2402c-e795-4bdf-b853-caa69b630316")
+		)
+		(pin "P2"
+			(uuid "59af48aa-1b73-4393-89bc-def2cc8d48c5")
+		)
+		(pin "M2"
+			(uuid "c1da6676-2ef2-43aa-b784-1d06ca6e3368")
+		)
+		(pin "T2"
+			(uuid "5cff6eb3-83e3-48bb-82e3-24840a29c43c")
+		)
+		(pin "V2"
+			(uuid "2182b191-5403-4bf8-9c68-d2818307a129")
+		)
+		(pin "R2"
+			(uuid "908f9094-f279-4618-809a-ebdd3ee13519")
+		)
+		(pin "N2"
+			(uuid "21091be2-0933-4c8c-926e-4a4887feabe0")
+		)
+		(pin "U2"
+			(uuid "b7d4d490-d092-4e5b-8412-5dac520b7d7f")
+		)
+		(pin "S2"
+			(uuid "85f9845a-cebc-4bee-95ca-53f69632dec6")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 18)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 43.18 180.34 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb4882ea-8535-4adf-aa27-cb722088be30")
+		(property "Reference" "U$2"
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "F2"
+			(uuid "163ef0b2-8399-4403-ae14-acde6d1da7c4")
+		)
+		(pin "D2"
+			(uuid "02bd19d5-0cce-4bb5-b56c-5c54a88bf908")
+		)
+		(pin "E2"
+			(uuid "c779f8a2-d050-4e8e-b5ac-6d22622737b0")
+		)
+		(pin "C2"
+			(uuid "124666c8-8c2f-41e3-b53d-0c5e7356a39a")
+		)
+		(pin "A2"
+			(uuid "69427122-aae7-4da0-8add-cbced72e23a6")
+		)
+		(pin "B2"
+			(uuid "dafa6ae8-07ca-4e9d-8665-f6de48e06f5e")
+		)
+		(pin "H2"
+			(uuid "100b8a64-cf84-4770-a99d-039859aebc2e")
+		)
+		(pin "T2"
+			(uuid "90c72ef5-88d8-4dd9-803f-04baea391d3c")
+		)
+		(pin "L2"
+			(uuid "82d2bf33-0c31-4f57-bc84-a0840c61f412")
+		)
+		(pin "N2"
+			(uuid "c6fe7c3e-21e5-49b1-9395-1242933bb534")
+		)
+		(pin "R2"
+			(uuid "ffbbeccd-02f3-4d4b-966b-5a997627de50")
+		)
+		(pin "U2"
+			(uuid "715e9534-994a-45b6-bf3f-fe62c13fbe9f")
+		)
+		(pin "S2"
+			(uuid "31c4523a-2aee-4b2a-a875-db9ee7a84fc6")
+		)
+		(pin "M2"
+			(uuid "5f217e3c-c054-40e8-8308-3dd0911eda70")
+		)
+		(pin "P2"
+			(uuid "db15bb31-b1c6-4822-925d-76c321878e83")
+		)
+		(pin "K2"
+			(uuid "9b55054d-9944-4185-913e-b0f42342df14")
+		)
+		(pin "J2"
+			(uuid "1176e23c-9968-43d7-8c2c-f612b50f3a1e")
+		)
+		(pin "V2"
+			(uuid "82d3e320-0e6a-4512-a668-22c5cf688140")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-15V")
+		(at 127 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc7b09c4-388f-4790-91d8-25a320c7b3d3")
+		(property "Reference" "#SUPPLY17"
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 123.825 126.619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd9a1056-7a3b-4f17-9347-6b7b1e000a4f")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 50.8 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c1a95487-3fb7-422d-85a5-b8577afe26ae")
+		(property "Reference" "D1"
+			(at 53.34 45.2374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D664"
+			(at 53.34 48.0314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 50.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "5988e17d-b6ca-4aca-81cf-1aae65b611ca")
+		)
+		(pin "A"
+			(uuid "679d0e44-8050-4cca-9724-4cd07241b9ef")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 154.94 50.8 0)
+		(unit 10)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c53fe924-03ee-4e2c-9235-c5f59897e6c1")
+		(property "Reference" "U$2"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "E2"
+			(uuid "ecc4998a-bb25-4f7a-8b01-3caa7e5639d3")
+		)
+		(pin "D2"
+			(uuid "df6d3d02-0784-41c3-98ad-d152a2fdc987")
+		)
+		(pin "F2"
+			(uuid "f7d3289c-bc80-4842-a32e-26e8da8213e6")
+		)
+		(pin "B2"
+			(uuid "104acc1d-39c2-4158-a6c9-c5caf9493e40")
+		)
+		(pin "C2"
+			(uuid "92ed7327-bf90-4b00-a8cd-c56bd767581b")
+		)
+		(pin "A2"
+			(uuid "54f6a55c-3a26-4f96-aca5-ffcb14bd1e1b")
+		)
+		(pin "M2"
+			(uuid "fd30d2b2-3d2a-4dba-8c0b-fed0b96c6375")
+		)
+		(pin "H2"
+			(uuid "128088d7-9ef0-4e57-ae3a-2222204fe904")
+		)
+		(pin "U2"
+			(uuid "bbeb1eef-59f6-4217-a221-935531fbfbc3")
+		)
+		(pin "T2"
+			(uuid "9a055578-68b7-4251-9403-10d723b9aae8")
+		)
+		(pin "S2"
+			(uuid "40892818-d7ff-49a4-b4e1-612bb01a7450")
+		)
+		(pin "N2"
+			(uuid "8f87e9dc-f9a7-4998-9e60-637da3fb6b93")
+		)
+		(pin "V2"
+			(uuid "053f102b-550d-4089-b8f8-73b8cb9eaf26")
+		)
+		(pin "L2"
+			(uuid "7ec3b02b-f715-4486-bfed-b64ec1248611")
+		)
+		(pin "R2"
+			(uuid "ae57e60d-ba6d-413b-a135-332b90c2521c")
+		)
+		(pin "K2"
+			(uuid "2181e9f7-b6c4-435b-a047-2de3c98df0e5")
+		)
+		(pin "J2"
+			(uuid "ae56b52b-db9f-4ab6-85ca-bfeeaa68bb68")
+		)
+		(pin "P2"
+			(uuid "1f6dacb0-6902-4456-8f67-3d2019cb60b4")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 10)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 68.58 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c94cd82b-e6ff-4b4b-9597-46ac7e3cb7d2")
+		(property "Reference" "D2"
+			(at 66.04 46.2026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D662"
+			(at 66.04 43.4086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "05b3b512-7899-4bb1-849f-bed3dedf6a59")
+		)
+		(pin "A"
+			(uuid "60a44ef1-79c2-4e4e-9dfc-46ccafbc00c0")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 226.06 71.12 90)
+		(unit 11)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb8a42b6-0d22-43c1-b372-6bf7734b6636")
+		(property "Reference" "U$2"
+			(at 226.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 226.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 226.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "N2"
+			(uuid "01b2e5b4-d733-4a25-8d75-7c510514822c")
+		)
+		(pin "E2"
+			(uuid "7f766afd-7045-41aa-a2a5-90c5bc9c09ca")
+		)
+		(pin "T2"
+			(uuid "3eaf6780-c666-4765-b751-4987e4bc0d0d")
+		)
+		(pin "L2"
+			(uuid "c1fcbb2f-727d-428c-a2ae-7609fd41c8b7")
+		)
+		(pin "C2"
+			(uuid "71a1dc9c-826e-4ed2-a552-fa2d264a7d32")
+		)
+		(pin "H2"
+			(uuid "15892187-d687-42de-b1da-1826fbcbfb33")
+		)
+		(pin "M2"
+			(uuid "1e07956a-27cb-4fe5-9d70-3573146169e0")
+		)
+		(pin "S2"
+			(uuid "c5d5f05e-c2cb-4817-8ed5-d239169fda08")
+		)
+		(pin "D2"
+			(uuid "6fe130ac-9713-44be-a29c-944c20f36565")
+		)
+		(pin "A2"
+			(uuid "5fe4ef21-4726-4395-b90e-260c1dc4381d")
+		)
+		(pin "F2"
+			(uuid "50724b0b-2e18-4ce3-be91-4d9c31fe9e06")
+		)
+		(pin "K2"
+			(uuid "dc09757f-ac14-48e9-84e5-3f063a9c0f52")
+		)
+		(pin "J2"
+			(uuid "48f4fdcc-9515-44b0-abc0-764415026a90")
+		)
+		(pin "B2"
+			(uuid "a869a9eb-eb19-44c2-942b-a46e2063beee")
+		)
+		(pin "P2"
+			(uuid "b625dadc-ccf6-482b-9c03-594b17a0a2c4")
+		)
+		(pin "R2"
+			(uuid "76a237c8-cd4c-4bd0-9f1e-98c7b7a8562a")
+		)
+		(pin "U2"
+			(uuid "05ef74fb-44fb-4a29-b9e0-e3a1c6279f43")
+		)
+		(pin "V2"
+			(uuid "f43f66f3-1bc1-4d21-8fb3-a0484adcb4a1")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 11)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 86.36 38.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1e2c088-1a43-47fe-9c3a-7bc7de199d46")
+		(property "Reference" "R2"
+			(at 84.8614 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100K"
+			(at 89.662 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 86.36 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f46a0be-4730-4573-a50e-59c54613f03b")
+		)
+		(pin "2"
+			(uuid "310100b0-f85c-4182-aad1-21e406da2380")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 195.58 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2bf83d6-f6c5-4af1-b31d-6f2bd2b87a1b")
+		(property "Reference" "D7"
+			(at 193.04 46.2026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D662"
+			(at 193.04 43.4086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 195.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "52861062-8d99-437c-b2ff-a576d282ef89")
+		)
+		(pin "C"
+			(uuid "cddfaaab-7c5c-421f-8dde-cb0fbd435f32")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:LETTER_L")
+		(at 170.18 203.2 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3c88731-9bbc-4972-91d0-ee829373935f")
+		(property "Reference" "#FRAME1"
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LETTER_L"
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LAST_DATE_TIME" ""
+			(at 256.54 204.724 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SHEET" ""
+			(at 256.54 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DRAWING_NAME" ""
+			(at 256.54 207.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#FRAME1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 111.76 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d597622c-4c0e-49cf-8a02-64ba6af28ced")
+		(property "Reference" "D4"
+			(at 111.2774 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D664"
+			(at 114.0714 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 111.76 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "00dec618-edb5-4ecf-94db-abd35a688322")
+		)
+		(pin "C"
+			(uuid "c090cf8d-9378-4c41-a308-f471e919776c")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:VCC")
+		(at 86.36 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d69f91b7-41b6-4095-8bce-50d05465198a")
+		(property "Reference" "#SUPPLY5"
+			(at 86.36 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 84.455 80.645 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04952eaa-0caf-4f7f-8d65-dbe4137a60ad")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 86.36 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d777372f-55b6-444b-8037-f6cdd25df2a9")
+		(property "Reference" "R10"
+			(at 84.8614 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100K"
+			(at 89.662 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 86.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b7da91f1-eeed-4e5a-b3f7-66995ba32cef")
+		)
+		(pin "1"
+			(uuid "fe579969-ed33-4088-84ff-433c359a19b8")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 104.14 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d946cbce-07d9-4ccd-bb43-6c3a9332a4bf")
+		(property "Reference" "R3"
+			(at 102.6414 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "7.5K"
+			(at 107.442 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "aef783b1-4750-486c-8cad-f682b2932538")
+		)
+		(pin "1"
+			(uuid "5f443218-b6cd-491a-a2a0-bd290f1bd458")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 132.08 53.34 180)
+		(unit 8)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "daa1ff52-b433-4f3a-a877-82d6587d7bb4")
+		(property "Reference" "U$2"
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "K2"
+			(uuid "4ec3892f-8aa3-4d49-8698-b9c7c2adb663")
+		)
+		(pin "F2"
+			(uuid "ba7b4b5d-fc28-4da7-8adb-33c28eb1a7cb")
+		)
+		(pin "C2"
+			(uuid "b882828f-2074-4ce2-a1b1-45e0e5fd58fd")
+		)
+		(pin "S2"
+			(uuid "4d02c9b8-8c57-4865-b4be-e1a3a548d937")
+		)
+		(pin "T2"
+			(uuid "838600db-d712-424c-a875-baa0e49d935b")
+		)
+		(pin "P2"
+			(uuid "01c1af32-f7b5-4383-83c0-125a71d3769b")
+		)
+		(pin "U2"
+			(uuid "1e921796-281e-45de-87a1-ae75736348b7")
+		)
+		(pin "M2"
+			(uuid "94cf9ea6-cd06-4eca-a174-8715ef12bb9d")
+		)
+		(pin "V2"
+			(uuid "4863ab5c-7393-4638-9450-a6e6806c291b")
+		)
+		(pin "E2"
+			(uuid "64d15c81-75a4-4f93-adb0-e2dd96b030b8")
+		)
+		(pin "R2"
+			(uuid "98ee72ca-89f5-4bf5-8213-5b5884f18473")
+		)
+		(pin "A2"
+			(uuid "4a1cfdd0-cff2-42fb-90e7-ead9f6478b00")
+		)
+		(pin "B2"
+			(uuid "3993d888-6472-45e6-8904-9fc3211f0d8a")
+		)
+		(pin "H2"
+			(uuid "2fed43bc-756b-4c72-b76c-f89992b8d2a6")
+		)
+		(pin "D2"
+			(uuid "922c670a-60d4-4600-8c09-ab8aa2010156")
+		)
+		(pin "N2"
+			(uuid "8313db2c-6111-4e19-b929-2708c316e721")
+		)
+		(pin "L2"
+			(uuid "b6d4a221-c173-423d-95d4-dc078fa76db1")
+		)
+		(pin "J2"
+			(uuid "1b5bcd99-3048-42d4-9fcb-e023b3fdaf8b")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 8)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 111.76 71.12 90)
+		(unit 6)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dff220f5-e585-4bef-8cfa-5be00c39fcf5")
+		(property "Reference" "U$2"
+			(at 111.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 111.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 111.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "P2"
+			(uuid "f2e989be-e4ac-4731-9484-10bf0a41faf2")
+		)
+		(pin "M2"
+			(uuid "cea44768-b01a-45cc-be47-b87de025105b")
+		)
+		(pin "A2"
+			(uuid "a827a027-a0af-48cb-bcfe-d4844a3d5517")
+		)
+		(pin "F2"
+			(uuid "7459d3a2-e907-4ca0-acdd-0882b828fb94")
+		)
+		(pin "K2"
+			(uuid "eaf99706-6815-4ac6-9a54-e46f6022442d")
+		)
+		(pin "H2"
+			(uuid "79dc1b78-8024-42b5-a2c6-062a6f2b6c5e")
+		)
+		(pin "C2"
+			(uuid "90fd1c6a-3c37-42de-88f9-b535e3a91151")
+		)
+		(pin "R2"
+			(uuid "b71aa3a0-8d5d-4ef4-bca7-a46f1f3a5921")
+		)
+		(pin "D2"
+			(uuid "2b79cbe5-67b8-4c90-9ff4-d1ec051a8f80")
+		)
+		(pin "E2"
+			(uuid "ea3825e4-6094-46b4-a04b-ac8a080ffb3d")
+		)
+		(pin "N2"
+			(uuid "5514b3bc-8abc-4d5c-b139-39596dc70986")
+		)
+		(pin "L2"
+			(uuid "6bf755af-7919-4442-818d-89b74b9afbb3")
+		)
+		(pin "S2"
+			(uuid "24cbad63-fd6d-45ca-b368-f70bccf9f6a3")
+		)
+		(pin "B2"
+			(uuid "34071001-d2ba-44a9-84ea-face3c2ce9c1")
+		)
+		(pin "J2"
+			(uuid "87aaedf4-3952-4327-9678-68bb5adfebbb")
+		)
+		(pin "U2"
+			(uuid "c03baa9d-0f54-448e-abdc-7c8f9a1d2a6d")
+		)
+		(pin "T2"
+			(uuid "835af43f-1c06-460e-b016-e04fc04b0d47")
+		)
+		(pin "V2"
+			(uuid "2fe386ac-48cb-4fb5-8c65-9af5177678ae")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 6)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:GND")
+		(at 223.52 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0f01553-3d48-4e15-8696-26f911e6f92b")
+		(property "Reference" "#SUPPLY13"
+			(at 223.52 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 221.615 43.815 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abf5ef0b-a6b5-4769-981a-34c7dd756f30")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:-PNP-TO5")
+		(at 101.6 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e371b0e4-beb5-450c-a1c0-3d163432ef7a")
+		(property "Reference" "Q3"
+			(at 91.44 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "DEC2894"
+			(at 91.44 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:TO5"
+			(at 101.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "41c288b4-c5c5-427f-a6f8-ead7fa8781d5")
+		)
+		(pin "1"
+			(uuid "0f5f67bc-0583-4c0a-83fe-bd14afc576dd")
+		)
+		(pin "3"
+			(uuid "bece8172-bd8f-4847-a2f1-242f92d80bca")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:VCC")
+		(at 86.36 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e568b445-a924-46a0-9cd5-6826ea94df36")
+		(property "Reference" "#SUPPLY10"
+			(at 86.36 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 84.455 27.305 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef423b0f-ce19-4f86-8042-2d74922711ac")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 111.76 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecaa9000-5df8-4b56-8390-0265a358eb0b")
+		(property "Reference" "D12"
+			(at 111.2774 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D664"
+			(at 114.0714 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 111.76 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "3ff50e37-d906-4574-afa4-f025e21b5502")
+		)
+		(pin "A"
+			(uuid "1fceab0a-5976-4beb-b8bb-6bb35313a91a")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 127 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "edee053c-74a9-4e23-ae6d-75cdeb924559")
+		(property "Reference" "R4"
+			(at 125.5014 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1.8K"
+			(at 130.302 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 127 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7e32cc43-a25f-43bb-8f68-97e438187141")
+		)
+		(pin "1"
+			(uuid "51a55d16-2c57-49d6-bcb1-9643895267aa")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:R-US_0207/10")
+		(at 60.96 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1c7a7d8-6f63-4b36-8bb3-c0e279822a7b")
+		(property "Reference" "R9"
+			(at 59.4614 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "15K"
+			(at 64.262 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:0207_10"
+			(at 60.96 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f36b2f3f-3959-496c-af4e-4db5dddf8a74")
+		)
+		(pin "1"
+			(uuid "c3420648-a927-4178-aebc-9c3a5d67c7c3")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:VCC")
+		(at 50.8 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f79001e8-ef31-4e03-b726-3129636a49d8")
+		(property "Reference" "#SUPPLY1"
+			(at 50.8 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 48.895 156.845 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7949736-be87-4efe-9c21-e9f7b3828b09")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "#SUPPLY1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 40.64 99.06 0)
+		(unit 14)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f94e412b-cde5-4204-ad75-a26d212eee45")
+		(property "Reference" "U$2"
+			(at 40.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 40.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 40.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A2"
+			(uuid "e5a68ceb-339c-43fe-830d-a938bc5153d2")
+		)
+		(pin "B2"
+			(uuid "edce6974-301a-4eb3-acef-123953439c72")
+		)
+		(pin "D2"
+			(uuid "fd6d919a-b86d-4542-a4ce-059e46e41d0e")
+		)
+		(pin "C2"
+			(uuid "7b38323e-43a4-4f7a-85aa-07f936b33e8c")
+		)
+		(pin "R2"
+			(uuid "7484cb9a-bfa1-4342-b8e2-8127fb2eed95")
+		)
+		(pin "K2"
+			(uuid "93c10f7f-959f-4fbb-ae64-4980c1ce062e")
+		)
+		(pin "V2"
+			(uuid "06af84bd-d6d8-4dd8-b49a-ca3c4ff83eae")
+		)
+		(pin "U2"
+			(uuid "a0f8528a-bba4-48f0-8ae9-5b17c4581739")
+		)
+		(pin "J2"
+			(uuid "077d15c2-eb3b-446a-b34a-e2025f62f47d")
+		)
+		(pin "H2"
+			(uuid "686d76e7-f042-45bf-bb5f-5f2983f95715")
+		)
+		(pin "E2"
+			(uuid "c702e72d-698c-4a3e-ac5e-81af94862088")
+		)
+		(pin "S2"
+			(uuid "a2b584d0-c354-41e4-8125-4a29317815a3")
+		)
+		(pin "L2"
+			(uuid "996b658c-9c38-4b5e-a0aa-a9c14a18a0a5")
+		)
+		(pin "F2"
+			(uuid "d739e000-2271-410a-afc9-46cfc9359284")
+		)
+		(pin "T2"
+			(uuid "d5dc4dc7-dd2f-4780-8aed-48fa0c41a384")
+		)
+		(pin "N2"
+			(uuid "e48c988d-d30d-403c-808c-a87186298b64")
+		)
+		(pin "M2"
+			(uuid "1a91bba6-21ee-45bf-9ce6-032a2f158f6f")
+		)
+		(pin "P2"
+			(uuid "f1629133-d7fa-42d3-809c-4e787724c347")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 14)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:EDGE-1")
+		(at 119.38 106.68 180)
+		(unit 17)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff208851-682d-4e75-8d0f-6bdb9bc4c1aa")
+		(property "Reference" "U$2"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:EDGE-CON1"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C2"
+			(uuid "ed18a94c-d95c-4960-a532-de398b8f5951")
+		)
+		(pin "A2"
+			(uuid "1fb3b1e0-ebd5-480e-8ac8-9480e3689fe5")
+		)
+		(pin "D2"
+			(uuid "aabca367-5af4-450c-b462-61c94d1ae88d")
+		)
+		(pin "L2"
+			(uuid "37d8c6dc-2134-41ba-a728-ea20aadd9e24")
+		)
+		(pin "B2"
+			(uuid "314eab77-622c-441b-9651-8a9df148bc91")
+		)
+		(pin "F2"
+			(uuid "e9e69fd8-bdcb-4b41-a9d4-38d72ed5bb85")
+		)
+		(pin "K2"
+			(uuid "31474fa0-312b-402e-bf7b-e666dd09a9e3")
+		)
+		(pin "N2"
+			(uuid "eeba77c0-b7aa-41b4-aaca-ac7495b5d5c2")
+		)
+		(pin "R2"
+			(uuid "5e304dc7-6ea7-4904-85cb-eb7bb29bbcd0")
+		)
+		(pin "P2"
+			(uuid "72a67d76-8daa-4093-91a0-bdace8b8ea86")
+		)
+		(pin "J2"
+			(uuid "2ced0f8b-8f22-431c-a1d0-7637e8d4e06c")
+		)
+		(pin "M2"
+			(uuid "67f4b52f-dc51-40e9-be0a-53d96cac767c")
+		)
+		(pin "E2"
+			(uuid "3eca10c5-66c8-4c47-9d55-d525d5f6d237")
+		)
+		(pin "H2"
+			(uuid "f671c983-e83c-49df-9866-c6df8f3d7eb9")
+		)
+		(pin "S2"
+			(uuid "8684d29c-0827-4be2-afa4-2a506cd89216")
+		)
+		(pin "T2"
+			(uuid "cac435a4-ea56-4b1b-9d57-c54bb073e0c3")
+		)
+		(pin "U2"
+			(uuid "c7cda5a3-9fb2-4d23-95d1-a870b0ef18bb")
+		)
+		(pin "V2"
+			(uuid "c8453697-ef8b-4c50-a93a-c8a43a0a5491")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "U$2")
+					(unit 17)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "W600A-eagle-import:DIODE-DO35-10")
+		(at 226.06 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff98fef2-142e-4dc4-ae33-02c82ff0e68d")
+		(property "Reference" "D8"
+			(at 225.5774 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D664"
+			(at 228.3714 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "W600A-import-fps:DO35-10"
+			(at 226.06 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "c91fb3c6-ba18-4762-8735-8ec1f695ad70")
+		)
+		(pin "C"
+			(uuid "c0e16471-1f65-4411-8cbb-c48c8d5af397")
+		)
+		(instances
+			(project "W600A"
+				(path "/2057fb46-db9d-424f-ba37-b1cdf54d9e96"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

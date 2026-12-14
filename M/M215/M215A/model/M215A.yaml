@@ -1,0 +1,243 @@
+module: M215A
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M215/M215A/kicad/M215A.kicad_sch
+source_sha256: 352a20cf3c57b71d90b4c5965b1fd4fc9b91397ad8eba7b174142c0098bfb822
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: A1, dir: I}
+  A2: {rail: +5V}
+  B1: {net: B1, dir: I}
+  C1: {net: C1, dir: I}
+  C2: {rail: GND}
+  D1: {net: D1, dir: I}
+  D2: {net: D2, dir: O}
+  E1: {net: E1, dir: I}
+  E2: {net: E2, dir: O}
+  F1: {net: F1, dir: O}
+  F2: {net: F2, dir: O}
+  H1: {net: H1, dir: I}
+  H2: {net: H2, dir: O}
+  J1: {net: J1, dir: I}
+  J2: {net: J2, dir: O}
+  K1: {net: K1, dir: O}
+  K2: {net: K2, dir: O}
+  L1: {net: L1, dir: I}
+  L2: {net: L2, dir: O}
+  M1: {net: M1, dir: I}
+  M2: {net: M2, dir: O}
+  N1: {net: N1, dir: O}
+  N2: {net: N2, dir: O}
+  P1: {net: P1, dir: I}
+  P2: {net: P2, dir: O}
+  R1: {net: R1, dir: I}
+  R2: {net: R2, dir: O}
+  S1: {net: S1, dir: O}
+  S2: {net: S2, dir: O}
+  T1: {rail: GND}
+  T2: {net: T2, dir: I}
+  U1: {net: U1, dir: I}
+  U2: {net: U2, dir: I}
+  V1: {net: V1, dir: O}
+  V2: {net: V2, dir: O}
+nets:
+  A1:
+    finger: A1
+    pads:
+    - {part: E3, gate: B, pin: "CLK", pad: 11}
+    - {part: E3, gate: A, pin: "CLK", pad: 3}
+    - {part: E4, gate: A, pin: "CLK", pad: 3}
+    - {part: E7, gate: B, pin: "CLK", pad: 11}
+  B1:
+    finger: B1
+    pads:
+    - {part: E2, gate: B, pin: "CLK", pad: 11}
+    - {part: E5, gate: B, pin: "CLK", pad: 11}
+    - {part: E5, gate: A, pin: "CLK", pad: 3}
+    - {part: E7, gate: A, pin: "CLK", pad: 3}
+  C1:
+    finger: C1
+    pads:
+    - {part: E2, gate: A, pin: "CLK", pad: 3}
+    - {part: E4, gate: B, pin: "CLK", pad: 11}
+    - {part: E8, gate: B, pin: "CLK", pad: 11}
+    - {part: E8, gate: A, pin: "CLK", pad: 3}
+  D1:
+    finger: D1
+    pads:
+    - {part: E1, gate: E, pin: "A1", pad: 2}
+  D2:
+    finger: D2
+    pads:
+    - {part: E3, gate: B, pin: "Q", pad: 9}
+  E1:
+    finger: E1
+    pads:
+    - {part: E1, gate: E, pin: "B1", pad: 3}
+  E2:
+    finger: E2
+    pads:
+    - {part: E2, gate: B, pin: "Q", pad: 9}
+  F1:
+    finger: F1
+    pads:
+    - {part: E1, gate: E, pin: "S1", pad: 1}
+    - {part: E2, gate: B, pin: "D", pad: 12}
+    - {part: E2, gate: A, pin: "D", pad: 2}
+    - {part: E3, gate: B, pin: "D", pad: 12}
+  F2:
+    finger: F2
+    pads:
+    - {part: E2, gate: A, pin: "Q", pad: 5}
+  H1:
+    finger: H1
+    pads:
+    - {part: E1, gate: E, pin: "A2", pad: 14}
+  H2:
+    finger: H2
+    pads:
+    - {part: E3, gate: A, pin: "Q", pad: 5}
+  J1:
+    finger: J1
+    pads:
+    - {part: E1, gate: E, pin: "B2", pad: 13}
+  J2:
+    finger: J2
+    pads:
+    - {part: E5, gate: B, pin: "Q", pad: 9}
+  K1:
+    finger: K1
+    pads:
+    - {part: E1, gate: E, pin: "S2", pad: 12}
+    - {part: E3, gate: A, pin: "D", pad: 2}
+    - {part: E4, gate: B, pin: "D", pad: 12}
+    - {part: E5, gate: B, pin: "D", pad: 12}
+  K2:
+    finger: K2
+    pads:
+    - {part: E4, gate: B, pin: "Q", pad: 9}
+  L1:
+    finger: L1
+    pads:
+    - {part: E6, gate: E, pin: "A1", pad: 2}
+  L2:
+    finger: L2
+    pads:
+    - {part: E4, gate: A, pin: "Q", pad: 5}
+  M1:
+    finger: M1
+    pads:
+    - {part: E6, gate: E, pin: "B1", pad: 3}
+  M2:
+    finger: M2
+    pads:
+    - {part: E5, gate: A, pin: "Q", pad: 5}
+  N1:
+    finger: N1
+    pads:
+    - {part: E4, gate: A, pin: "D", pad: 2}
+    - {part: E5, gate: A, pin: "D", pad: 2}
+    - {part: E6, gate: E, pin: "S1", pad: 1}
+    - {part: E8, gate: B, pin: "D", pad: 12}
+  N2:
+    finger: N2
+    pads:
+    - {part: E8, gate: B, pin: "Q", pad: 9}
+  P1:
+    finger: P1
+    pads:
+    - {part: E6, gate: E, pin: "A2", pad: 14}
+  P2:
+    finger: P2
+    pads:
+    - {part: E7, gate: B, pin: "Q", pad: 9}
+  R1:
+    finger: R1
+    pads:
+    - {part: E6, gate: E, pin: "B2", pad: 13}
+  R2:
+    finger: R2
+    pads:
+    - {part: E7, gate: A, pin: "Q", pad: 5}
+  S1:
+    finger: S1
+    pads:
+    - {part: E6, gate: E, pin: "S2", pad: 12}
+    - {part: E7, gate: B, pin: "D", pad: 12}
+    - {part: E7, gate: A, pin: "D", pad: 2}
+    - {part: E8, gate: A, pin: "D", pad: 2}
+  S2:
+    finger: S2
+    pads:
+    - {part: E8, gate: A, pin: "Q", pad: 5}
+  T2:
+    finger: T2
+    pads:
+    - {part: E2, gate: B, pin: "CLR", pad: 13}
+    - {part: E5, gate: A, pin: "CLR", pad: 1}
+    - {part: E5, gate: B, pin: "CLR", pad: 13}
+    - {part: E7, gate: A, pin: "CLR", pad: 1}
+  U1:
+    finger: U1
+    pads:
+    - {part: E1, gate: E, pin: "C0", pad: 5}
+  U2:
+    finger: U2
+    pads:
+    - {part: E2, gate: A, pin: "CLR", pad: 1}
+    - {part: E4, gate: B, pin: "CLR", pad: 13}
+    - {part: E8, gate: A, pin: "CLR", pad: 1}
+    - {part: E8, gate: B, pin: "CLR", pad: 13}
+  V1:
+    finger: V1
+    pads:
+    - {part: E1, gate: E, pin: "C2", pad: 10}
+    - {part: E6, gate: E, pin: "C0", pad: 5}
+  V2:
+    finger: V2
+    pads:
+    - {part: E6, gate: E, pin: "C2", pad: 10}
+parts:
+  E1: {device: 7482, package: DIL14}
+  E2: {device: 7474, package: DIL14}
+  E3: {device: 7474, package: DIL14}
+  E4: {device: 7474, package: DIL14}
+  E5: {device: 7474, package: DIL14}
+  E6: {device: 7482, package: DIL14}
+  E7: {device: 7474, package: DIL14}
+  E8: {device: 7474, package: DIL14}
+components:
+  7474: {model: parts/std/7474/7474.v, model_fingerprint: ba228454b7815964a5f1eeddc1a95b601d5ce85723c8f4398976c018c3c8f225, digest_sha256: 008730faa6d3b0e17884972e9f9776588b31f3c8fae37130b82e1d336b79a049}
+  7482: {model: parts/std/7482/7482.v, model_fingerprint: 86e7b20b2d01b02153b27e7d86a3dac5b5c3087dbe19d692faf8a77c57a33abc, digest_sha256: 622099cccf51033afeebf5f713983568595afe4e8287fd929b601492d1f960e1}
+instances: 14
+verified: none
+warnings:
+  - "E2.A: 7474 pin !PRE unconnected"
+  - "E2.A: 7474 pin !Q unconnected"
+  - "E2.B: 7474 pin !PRE unconnected"
+  - "E2.B: 7474 pin !Q unconnected"
+  - "E3.A: 7474 pin !PRE unconnected"
+  - "E3.A: 7474 pin !CLR unconnected"
+  - "E3.A: 7474 pin !Q unconnected"
+  - "E3.B: 7474 pin !PRE unconnected"
+  - "E3.B: 7474 pin !CLR unconnected"
+  - "E3.B: 7474 pin !Q unconnected"
+  - "E4.A: 7474 pin !PRE unconnected"
+  - "E4.A: 7474 pin !CLR unconnected"
+  - "E4.A: 7474 pin !Q unconnected"
+  - "E4.B: 7474 pin !PRE unconnected"
+  - "E4.B: 7474 pin !Q unconnected"
+  - "E5.A: 7474 pin !PRE unconnected"
+  - "E5.A: 7474 pin !Q unconnected"
+  - "E5.B: 7474 pin !PRE unconnected"
+  - "E5.B: 7474 pin !Q unconnected"
+  - "E7.A: 7474 pin !PRE unconnected"
+  - "E7.A: 7474 pin !Q unconnected"
+  - "E7.B: 7474 pin !PRE unconnected"
+  - "E7.B: 7474 pin !CLR unconnected"
+  - "E7.B: 7474 pin !Q unconnected"
+  - "E8.A: 7474 pin !PRE unconnected"
+  - "E8.A: 7474 pin !Q unconnected"
+  - "E8.B: 7474 pin !PRE unconnected"
+  - "E8.B: 7474 pin !Q unconnected"

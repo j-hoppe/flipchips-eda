@@ -1,0 +1,212 @@
+module: M311A
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M311/M311A/kicad/M311A.kicad_sch
+source_sha256: 4e660b3f79454fe03a307d09fcfc737e5613fdae40d44faf43c8a7ddb2ee67f4
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A2: {rail: +5V}
+  C1: {net: "Net-(E2B-I0)", dir: I}
+  C2: {rail: GND}
+  D1: {net: "Net-(E2B-I1)", dir: I}
+  D2: {net: "Net-(E2A-I0)", dir: I}
+  E1: {net: "Net-(E2B-I2)", dir: I}
+  E2: {net: "Net-(E2A-I1)", dir: I}
+  F1: {net: "Net-(E2B-I3)", dir: I}
+  F2: {net: "Net-(E2A-I2)", dir: I}
+  H1: {net: "Net-(DL2-0)", dir: O, pullup: true}
+  H2: {net: "Net-(E2A-I3)", dir: I}
+  J1: {net: "Net-(DL2-5)", dir: I}
+  J2: {net: "Net-(DL1-0)", dir: O, pullup: true}
+  K1: {net: "Net-(DL2-10)", dir: I}
+  K2: {net: "Net-(DL1-5)", dir: I}
+  L1: {net: "Net-(DL2-15)", dir: I}
+  L2: {net: "Net-(DL1-10)", dir: I}
+  M1: {net: "Net-(DL2-20)", dir: I}
+  M2: {net: "Net-(DL1-15)", dir: I}
+  N1: {net: "Net-(DL2-25)", dir: I}
+  N2: {net: "Net-(DL1-20)", dir: I}
+  P1: {net: "Net-(DL2-30)", dir: I}
+  P2: {net: "Net-(DL1-25)", dir: I}
+  R1: {net: "Net-(DL2-35)", dir: I}
+  R2: {net: "Net-(DL1-30)", dir: I}
+  S1: {net: "Net-(DL2-40)", dir: I}
+  S2: {net: "Net-(DL1-35)", dir: I}
+  T1: {rail: GND}
+  T2: {net: "Net-(DL1-40)", dir: I}
+  U1: {net: "Net-(DL2-45)", dir: I}
+  U2: {net: "Net-(DL1-45)", dir: I}
+  V1: {net: "Net-(DL2-50)", dir: I}
+  V2: {net: "Net-(DL1-50)", dir: I}
+nets:
+  C1:
+    label: "Net-(E2B-I0)"
+    finger: C1
+    pads:
+    - {part: E2, gate: B, pin: "I0", pad: 9}
+  D1:
+    label: "Net-(E2B-I1)"
+    finger: D1
+    pads:
+    - {part: E2, gate: B, pin: "I1", pad: 10}
+  D2:
+    label: "Net-(E2A-I0)"
+    finger: D2
+    pads:
+    - {part: E2, gate: A, pin: "I0", pad: 1}
+  E1:
+    label: "Net-(E2B-I2)"
+    finger: E1
+    pads:
+    - {part: E2, gate: B, pin: "I2", pad: 12}
+  E2:
+    label: "Net-(E2A-I1)"
+    finger: E2
+    pads:
+    - {part: E2, gate: A, pin: "I1", pad: 2}
+  F1:
+    label: "Net-(E2B-I3)"
+    finger: F1
+    pads:
+    - {part: E2, gate: B, pin: "I3", pad: 13}
+  F2:
+    label: "Net-(E2A-I2)"
+    finger: F2
+    pads:
+    - {part: E2, gate: A, pin: "I2", pad: 4}
+  H1:
+    label: "Net-(DL2-0)"
+    finger: H1
+    pullup: true
+    pads:
+    - {part: DL2, gate: A, pin: "0", pad: 1}
+    - {part: E2, gate: B, pin: "O", pad: 8}
+    - {part: R17, gate: A, pin: "1", pad: 1}
+  H2:
+    label: "Net-(E2A-I3)"
+    finger: H2
+    pads:
+    - {part: E2, gate: A, pin: "I3", pad: 5}
+  J1:
+    label: "Net-(DL2-5)"
+    finger: J1
+    pads:
+    - {part: DL2, gate: A, pin: "5", pad: 2}
+  J2:
+    label: "Net-(DL1-0)"
+    finger: J2
+    pullup: true
+    pads:
+    - {part: DL1, gate: A, pin: "0", pad: 1}
+    - {part: E2, gate: A, pin: "O", pad: 6}
+    - {part: R9, gate: A, pin: "1", pad: 1}
+  K1:
+    label: "Net-(DL2-10)"
+    finger: K1
+    pads:
+    - {part: DL2, gate: A, pin: "10", pad: 3}
+  K2:
+    label: "Net-(DL1-5)"
+    finger: K2
+    pads:
+    - {part: DL1, gate: A, pin: "5", pad: 2}
+  L1:
+    label: "Net-(DL2-15)"
+    finger: L1
+    pads:
+    - {part: DL2, gate: A, pin: "15", pad: 4}
+  L2:
+    label: "Net-(DL1-10)"
+    finger: L2
+    pads:
+    - {part: DL1, gate: A, pin: "10", pad: 3}
+  M1:
+    label: "Net-(DL2-20)"
+    finger: M1
+    pads:
+    - {part: DL2, gate: A, pin: "20", pad: 5}
+  M2:
+    label: "Net-(DL1-15)"
+    finger: M2
+    pads:
+    - {part: DL1, gate: A, pin: "15", pad: 4}
+  N1:
+    label: "Net-(DL2-25)"
+    finger: N1
+    pads:
+    - {part: DL2, gate: A, pin: "25", pad: 6}
+  N2:
+    label: "Net-(DL1-20)"
+    finger: N2
+    pads:
+    - {part: DL1, gate: A, pin: "20", pad: 5}
+  P1:
+    label: "Net-(DL2-30)"
+    finger: P1
+    pads:
+    - {part: DL2, gate: A, pin: "30", pad: 7}
+  P2:
+    label: "Net-(DL1-25)"
+    finger: P2
+    pads:
+    - {part: DL1, gate: A, pin: "25", pad: 6}
+  R1:
+    label: "Net-(DL2-35)"
+    finger: R1
+    pads:
+    - {part: DL2, gate: A, pin: "35", pad: 8}
+  R2:
+    label: "Net-(DL1-30)"
+    finger: R2
+    pads:
+    - {part: DL1, gate: A, pin: "30", pad: 7}
+  S1:
+    label: "Net-(DL2-40)"
+    finger: S1
+    pads:
+    - {part: DL2, gate: A, pin: "40", pad: 9}
+  S2:
+    label: "Net-(DL1-35)"
+    finger: S2
+    pads:
+    - {part: DL1, gate: A, pin: "35", pad: 8}
+  T2:
+    label: "Net-(DL1-40)"
+    finger: T2
+    pads:
+    - {part: DL1, gate: A, pin: "40", pad: 9}
+  U1:
+    label: "Net-(DL2-45)"
+    finger: U1
+    pads:
+    - {part: DL2, gate: A, pin: "45", pad: 10}
+  U2:
+    label: "Net-(DL1-45)"
+    finger: U2
+    pads:
+    - {part: DL1, gate: A, pin: "45", pad: 10}
+  V1:
+    label: "Net-(DL2-50)"
+    finger: V1
+    pads:
+    - {part: DL2, gate: A, pin: "50", pad: 11}
+    - {part: R18, gate: A, pin: "2", pad: 2}
+  V2:
+    label: "Net-(DL1-50)"
+    finger: V2
+    pads:
+    - {part: DL1, gate: A, pin: "50", pad: 11}
+    - {part: R14, gate: A, pin: "2", pad: 2}
+parts:
+  E2: {device: 7420, package: DIL14}
+  R14: {device: 100, package: 0207_10}
+  R17: {device: 100, package: 0207_10}
+  R18: {device: 100, package: 0207_10}
+  R9: {device: 100, package: 0207_10}
+components:
+  7420: {model: parts/std/7420/7420.v, model_fingerprint: 8abe283a8317de1167a1426b48e4e038c0ce2a375f2a51082e563e1ac035fa91, digest_sha256: b04019f5b4c915f2f8e9bbf1ab5c620ff173865c2d4a13a2470671afa7ec65c3}
+instances: 2
+verified: none
+warnings:
+  - "unmodeled parts: ['DL1 (kicad-import/16-05529)', 'DL2 (kicad-import/16-05529)']"

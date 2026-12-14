@@ -1,0 +1,289 @@
+module: G851B
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/G/G851/G851B/kicad/G851B.kicad_sch
+source_sha256: 6b98a1d9360e5187d8a92133fa25658e924b315172fb58b0ff0f4b62df634b36
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  AB2: {net: "-15V", dir: I}
+  AC2: {rail: GND}
+  AD2: {net: "Net-(U$1H-1)", dir: I}
+  AE2: {net: "Net-(U$1J-1)", dir: I}
+  AF2: {net: "Net-(K1B-P)", dir: I}
+  AH2: {net: "Net-(K1C-P)", dir: I}
+  AJ2: {net: "Net-(K1D-P)", dir: I}
+  AK2: {net: "Net-(U$1AD-1)", dir: I}
+  AN2: {net: "Net-(K2B-P)", dir: I}
+  AP2: {net: "Net-(K2C-P)", dir: I}
+  AR2: {net: "Net-(K2D-P)", dir: I}
+  AS2: {net: "Net-(U$1AD-1)", dir: I}
+  AT2: {net: "Net-(U$1AF-1)", dir: I}
+  AU2: {net: "Net-(K3B-P)", dir: I}
+  AV2: {net: "Net-(K3C-P)", dir: I}
+  BD2: {net: "Net-(K3D-P)", dir: I}
+  BE2: {net: "Net-(U$1AF-1)", dir: I}
+  BF2: {net: "Net-(K4B-P)", dir: I}
+  BH2: {net: "Net-(K4C-P)", dir: I}
+  BJ2: {net: "Net-(K4D-P)", dir: I}
+  BL2: {net: "Net-(U$1AF-1)", dir: I}
+  BM2: {net: "Net-(K5B-P)", dir: I}
+  BN2: {net: "Net-(K5C-P)", dir: I}
+  BP2: {net: "Net-(K5D-P)", dir: I}
+nets:
+  AB2:
+    label: "-15V"
+    finger: AB2
+    pads:
+    - {part: K1, gate: A, pin: "2", pad: 2}
+    - {part: K2, gate: A, pin: "2", pad: 2}
+    - {part: K3, gate: A, pin: "2", pad: 2}
+    - {part: K4, gate: A, pin: "2", pad: 2}
+    - {part: K5, gate: A, pin: "2", pad: 2}
+  AD2:
+    label: "Net-(U$1H-1)"
+    finger: AD2
+    pads:
+    - {part: U1, gate: A, pin: "P$2", pad: A1}
+    - {part: U1, gate: B, pin: "P$2", pad: A2}
+  AE2:
+    label: "Net-(U$1J-1)"
+    finger: AE2
+    pads:
+    - {part: K1, gate: A, pin: "1", pad: 1}
+    - {part: K2, gate: A, pin: "1", pad: 1}
+    - {part: K3, gate: A, pin: "1", pad: 1}
+    - {part: K4, gate: A, pin: "1", pad: 1}
+    - {part: K5, gate: A, pin: "1", pad: 1}
+  AF2:
+    label: "Net-(K1B-P)"
+    finger: AF2
+    pads:
+    - {part: K1, gate: B, pin: "P", pad: P1}
+  AH2:
+    label: "Net-(K1C-P)"
+    finger: AH2
+    pads:
+    - {part: K1, gate: C, pin: "P", pad: P2}
+  AJ2:
+    label: "Net-(K1D-P)"
+    finger: AJ2
+    pads:
+    - {part: K1, gate: D, pin: "P", pad: P3}
+  AK2:
+    label: "Net-(U$1AD-1)"
+    finger: AK2
+    pads:
+    - {part: U1, gate: I, pin: "P$2", pad: E1}
+    - {part: U1, gate: J, pin: "P$2", pad: E2}
+    - {part: U1, gate: Q, pin: "P$2", pad: K1}
+    - {part: U1, gate: R, pin: "P$2", pad: K2}
+  AN2:
+    label: "Net-(K2B-P)"
+    finger: AN2
+    pads:
+    - {part: K2, gate: B, pin: "P", pad: P1}
+  AP2:
+    label: "Net-(K2C-P)"
+    finger: AP2
+    pads:
+    - {part: K2, gate: C, pin: "P", pad: P2}
+  AR2:
+    label: "Net-(K2D-P)"
+    finger: AR2
+    pads:
+    - {part: K2, gate: D, pin: "P", pad: P3}
+  AS2:
+    label: "Net-(U$1AD-1)"
+    finger: AS2
+    pads:
+    - {part: U1, gate: I, pin: "P$2", pad: E1}
+    - {part: U1, gate: J, pin: "P$2", pad: E2}
+    - {part: U1, gate: Q, pin: "P$2", pad: K1}
+    - {part: U1, gate: R, pin: "P$2", pad: K2}
+  AT2:
+    label: "Net-(U$1AF-1)"
+    finger: AT2
+    pads:
+    - {part: U1, gate: U, pin: "P$2", pad: M1}
+    - {part: U1, gate: V, pin: "P$2", pad: M2}
+    - {part: U1, gate: AC, pin: "P$2", pad: S1}
+    - {part: U1, gate: AD, pin: "P$2", pad: S2}
+    - {part: U1, gate: AK, pin: "P$2", pad: W1}
+    - {part: U1, gate: AL, pin: "P$2", pad: W2}
+  AU2:
+    label: "Net-(K3B-P)"
+    finger: AU2
+    pads:
+    - {part: K3, gate: B, pin: "P", pad: P1}
+  AV2:
+    label: "Net-(K3C-P)"
+    finger: AV2
+    pads:
+    - {part: K3, gate: C, pin: "P", pad: P2}
+  BD2:
+    label: "Net-(K3D-P)"
+    finger: BD2
+    pads:
+    - {part: K3, gate: D, pin: "P", pad: P3}
+  BE2:
+    label: "Net-(U$1AF-1)"
+    finger: BE2
+    pads:
+    - {part: U1, gate: U, pin: "P$2", pad: M1}
+    - {part: U1, gate: V, pin: "P$2", pad: M2}
+    - {part: U1, gate: AC, pin: "P$2", pad: S1}
+    - {part: U1, gate: AD, pin: "P$2", pad: S2}
+    - {part: U1, gate: AK, pin: "P$2", pad: W1}
+    - {part: U1, gate: AL, pin: "P$2", pad: W2}
+  BF2:
+    label: "Net-(K4B-P)"
+    finger: BF2
+    pads:
+    - {part: K4, gate: B, pin: "P", pad: P1}
+  BH2:
+    label: "Net-(K4C-P)"
+    finger: BH2
+    pads:
+    - {part: K4, gate: C, pin: "P", pad: P2}
+  BJ2:
+    label: "Net-(K4D-P)"
+    finger: BJ2
+    pads:
+    - {part: K4, gate: D, pin: "P", pad: P3}
+  BL2:
+    label: "Net-(U$1AF-1)"
+    finger: BL2
+    pads:
+    - {part: U1, gate: U, pin: "P$2", pad: M1}
+    - {part: U1, gate: V, pin: "P$2", pad: M2}
+    - {part: U1, gate: AC, pin: "P$2", pad: S1}
+    - {part: U1, gate: AD, pin: "P$2", pad: S2}
+    - {part: U1, gate: AK, pin: "P$2", pad: W1}
+    - {part: U1, gate: AL, pin: "P$2", pad: W2}
+  BM2:
+    label: "Net-(K5B-P)"
+    finger: BM2
+    pads:
+    - {part: K5, gate: B, pin: "P", pad: P1}
+  BN2:
+    label: "Net-(K5C-P)"
+    finger: BN2
+    pads:
+    - {part: K5, gate: C, pin: "P", pad: P2}
+  BP2:
+    label: "Net-(K5D-P)"
+    finger: BP2
+    pads:
+    - {part: K5, gate: D, pin: "P", pad: P3}
+  "Net-(K1B-S)":
+    tied: "1"
+    pads:
+    - {part: K1, gate: B, pin: "S", pad: S1}
+    - {part: U1, gate: C, pin: "P$2", pad: B1}
+    - {part: U1, gate: D, pin: "P$2", pad: B2}
+  "Net-(K1C-S)":
+    tied: "1"
+    pads:
+    - {part: K1, gate: C, pin: "S", pad: S2}
+    - {part: U1, gate: E, pin: "P$2", pad: C1}
+    - {part: U1, gate: F, pin: "P$2", pad: C2}
+  "Net-(K1D-S)":
+    tied: "1"
+    pads:
+    - {part: K1, gate: D, pin: "S", pad: S3}
+    - {part: U1, gate: G, pin: "P$2", pad: D1}
+    - {part: U1, gate: H, pin: "P$2", pad: D2}
+  "Net-(K2B-S)":
+    tied: "1"
+    pads:
+    - {part: K2, gate: B, pin: "S", pad: S1}
+    - {part: U1, gate: K, pin: "P$2", pad: F1}
+    - {part: U1, gate: L, pin: "P$2", pad: F2}
+  "Net-(K2C-S)":
+    tied: "1"
+    pads:
+    - {part: K2, gate: C, pin: "S", pad: S2}
+    - {part: U1, gate: M, pin: "P$2", pad: H1}
+    - {part: U1, gate: N, pin: "P$2", pad: H2}
+  "Net-(K2D-S)":
+    tied: "1"
+    pads:
+    - {part: K2, gate: D, pin: "S", pad: S3}
+    - {part: U1, gate: O, pin: "P$2", pad: J1}
+    - {part: U1, gate: P, pin: "P$2", pad: J2}
+  "Net-(K3B-S)":
+    tied: "1"
+    pads:
+    - {part: K3, gate: B, pin: "S", pad: S1}
+    - {part: U1, gate: W, pin: "P$2", pad: N1}
+    - {part: U1, gate: X, pin: "P$2", pad: N2}
+  "Net-(K3C-S)":
+    tied: "1"
+    pads:
+    - {part: K3, gate: C, pin: "S", pad: S2}
+    - {part: U1, gate: Y, pin: "P$2", pad: P1}
+    - {part: U1, gate: Z, pin: "P$2", pad: P2}
+  "Net-(K3D-S)":
+    tied: "1"
+    pads:
+    - {part: K3, gate: D, pin: "S", pad: S3}
+    - {part: U1, gate: AA, pin: "P$2", pad: R1}
+    - {part: U1, gate: AB, pin: "P$2", pad: R2}
+  "Net-(K4B-S)":
+    tied: "1"
+    pads:
+    - {part: K4, gate: B, pin: "S", pad: S1}
+    - {part: U1, gate: AE, pin: "P$2", pad: T1}
+    - {part: U1, gate: AF, pin: "P$2", pad: T2}
+  "Net-(K4C-S)":
+    tied: "1"
+    pads:
+    - {part: K4, gate: C, pin: "S", pad: S2}
+    - {part: U1, gate: AG, pin: "P$2", pad: U1}
+    - {part: U1, gate: AH, pin: "P$2", pad: U2}
+  "Net-(K4D-S)":
+    tied: "1"
+    pads:
+    - {part: K4, gate: D, pin: "S", pad: S3}
+    - {part: U1, gate: AI, pin: "P$2", pad: V1}
+    - {part: U1, gate: AJ, pin: "P$2", pad: V2}
+  "Net-(K5B-S)":
+    tied: "1"
+    pads:
+    - {part: K5, gate: B, pin: "S", pad: S1}
+    - {part: U1, gate: AM, pin: "P$2", pad: X1}
+    - {part: U1, gate: AN, pin: "P$2", pad: X2}
+  "Net-(K5C-S)":
+    tied: "1"
+    pads:
+    - {part: K5, gate: C, pin: "S", pad: S2}
+    - {part: U1, gate: AO, pin: "P$2", pad: Y1}
+    - {part: U1, gate: AP, pin: "P$2", pad: Y2}
+  "Net-(K5D-S)":
+    tied: "1"
+    pads:
+    - {part: K5, gate: D, pin: "S", pad: S3}
+    - {part: U1, gate: AQ, pin: "P$2", pad: Z1}
+    - {part: U1, gate: AR, pin: "P$2", pad: Z2}
+parts:
+components:
+instances: 0
+verified: none
+warnings:
+  - "unmodeled parts: ['K1 (kicad-import/260-3A-12)', 'K2 (kicad-import/260-3A-12)', 'K3 (kicad-import/260-3A-12)', 'K4 (kicad-import/260-3A-12)', 'K5 (kicad-import/260-3A-12)', 'U1 (kicad-import/133-022-03)']"
+  - "net Net-(K1B-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K1C-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K1D-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K2B-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K2C-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K2D-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K3B-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K3C-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K3D-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K4B-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K4C-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K4D-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K5B-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K5C-S): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(K5D-S): undriven -> tied high (TTL floating-input rule)"

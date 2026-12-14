@@ -1,0 +1,305 @@
+module: M708B
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M708/M708B/kicad/M708B.kicad_sch
+source_sha256: fc406fe4d6fff88ad014fb0e4916557ef33f3b30b0cc64575ce333b905d0fb1d
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: MB11, dir: I}
+  A2: {rail: +5V}
+  C1: {net: "~{IO_IRQ}", dir: O, oc: true}
+  C2: {rail: GND}
+  D1: {net: FLAG, dir: O}
+  D2: {net: CLOCK, dir: I}
+  E1: {net: IRQ_ENB, dir: O}
+  F2: {net: "~{IOP4}", dir: I}
+  H1: {net: "~{IO_SKIP}", dir: O, oc: true}
+  J2: {net: CLOCK_ENABLE, dir: O}
+  K1: {net: FLAG_BUFFER, dir: O}
+  K2: {net: IOP4, dir: O}
+  L1: {net: MB10, dir: I}
+  L2: {net: "~{IOP1}", dir: I}
+  M2: {net: MB8, dir: I}
+  N1: {net: "~{MB9}", dir: I}
+  N2: {net: MB7, dir: I}
+  P1: {net: INITIALIZE, dir: I}
+  P2: {net: "~{MB6}", dir: I}
+  R1: {net: "~{IOP2}", dir: I}
+  R2: {net: MB5, dir: I}
+  S1: {net: CLOCK_IOT, dir: O}
+  S2: {net: "~{MB4}", dir: I}
+  T1: {rail: GND}
+  T2: {net: "~{MB3}", dir: I}
+  U2: {net: MB9, dir: I}
+  V1: {net: OVERFLOW, dir: I, pullup: true}
+  V2: {net: LOAD_COUNTER, dir: O}
+nets:
+  A1:
+    label: MB11
+    finger: A1
+    pads:
+    - {part: E4, gate: A, pin: "I0", pad: 1}
+    - {part: E7, gate: D, pin: "I1", pad: 13}
+  C1:
+    label: "~{IO_IRQ}"
+    finger: C1
+    oc: true
+    idiom: {name: oc_wired_and, instance: oc_E1_A, drivers: [E1.1], pullup: tester}
+    pads:
+    - {part: E1, gate: A, pin: "O", pad: 1}
+  D1:
+    label: FLAG
+    finger: D1
+    pads:
+    - {part: E1, gate: A, pin: "I0", pad: 2}
+    - {part: E2, gate: A, pin: "D", pad: 2}
+    - {part: E2, gate: B, pin: "Q", pad: 9}
+  D2:
+    label: CLOCK
+    finger: D2
+    pads:
+    - {part: E2, gate: B, pin: "CLK", pad: 11}
+  E1:
+    label: IRQ_ENB
+    finger: E1
+    pads:
+    - {part: E1, gate: A, pin: "I1", pad: 3}
+    - {part: E3, gate: B, pin: "Q", pad: 9}
+  F2:
+    label: "~{IOP4}"
+    finger: F2
+    pads:
+    - {part: E5, gate: D, pin: "I0", pad: 12}
+  H1:
+    label: "~{IO_SKIP}"
+    finger: H1
+    oc: true
+    idiom: {name: oc_wired_and, instance: oc_E1_B, drivers: [E1.4], pullup: tester}
+    pads:
+    - {part: E1, gate: B, pin: "O", pad: 4}
+  J2:
+    label: CLOCK_ENABLE
+    finger: J2
+    pads:
+    - {part: E3, gate: A, pin: "!Q", pad: 6}
+  K1:
+    label: FLAG_BUFFER
+    finger: K1
+    pads:
+    - {part: E1, gate: B, pin: "I0", pad: 5}
+    - {part: E1, gate: C, pin: "I1", pad: 9}
+    - {part: E2, gate: A, pin: "Q", pad: 5}
+  K2:
+    label: IOP4
+    finger: K2
+    pads:
+    - {part: E5, gate: D, pin: "O", pad: 11}
+  L1:
+    label: MB10
+    finger: L1
+    pads:
+    - {part: E8, gate: A, pin: "I2", pad: 4}
+  L2:
+    label: "~{IOP1}"
+    finger: L2
+    pads:
+    - {part: E5, gate: C, pin: "I0", pad: 9}
+  M2:
+    label: MB8
+    finger: M2
+    pads:
+    - {part: E6, gate: A, pin: "I5", pad: 6}
+  N1:
+    label: "~{MB9}"
+    finger: N1
+    pads:
+    - {part: E7, gate: D, pin: "I0", pad: 12}
+    - {part: E8, gate: A, pin: "I3", pad: 5}
+  N2:
+    label: MB7
+    finger: N2
+    pads:
+    - {part: E6, gate: A, pin: "I4", pad: 5}
+  P1:
+    label: INITIALIZE
+    finger: P1
+    pads:
+    - {part: E9, gate: C, pin: "I1", pad: 10}
+  P2:
+    label: "~{MB6}"
+    finger: P2
+    pads:
+    - {part: E6, gate: A, pin: "I3", pad: 4}
+  R1:
+    label: "~{IOP2}"
+    finger: R1
+    pads:
+    - {part: E7, gate: B, pin: "I1", pad: 5}
+  R2:
+    label: MB5
+    finger: R2
+    pads:
+    - {part: E6, gate: A, pin: "I2", pad: 3}
+  S1:
+    label: CLOCK_IOT
+    finger: S1
+    pads:
+    - {part: E7, gate: A, pin: "I0", pad: 1}
+    - {part: E7, gate: C, pin: "O", pad: 8}
+    - {part: E8, gate: A, pin: "I0", pad: 1}
+    - {part: E8, gate: B, pin: "I2", pad: 12}
+  S2:
+    label: "~{MB4}"
+    finger: S2
+    pads:
+    - {part: E6, gate: A, pin: "I1", pad: 2}
+  T2:
+    label: "~{MB3}"
+    finger: T2
+    pads:
+    - {part: E6, gate: A, pin: "I0", pad: 1}
+  U2:
+    label: MB9
+    finger: U2
+    pads:
+    - {part: E9, gate: B, pin: "I1", pad: 5}
+  V1:
+    label: OVERFLOW
+    finger: V1
+    pullup: true
+    pads:
+    - {part: E4, gate: C, pin: "I1", pad: 10}
+    - {part: R3, gate: A, pin: "1", pad: 1}
+    - {part: R6, gate: A, pin: "2", pad: 2}
+  V2:
+    label: LOAD_COUNTER
+    finger: V2
+    pads:
+    - {part: E4, gate: A, pin: "I1", pad: 2}
+    - {part: E9, gate: D, pin: "O", pad: 11}
+    - {part: E9, gate: B, pin: "I0", pad: 4}
+  IOP1:
+    pads:
+    - {part: E5, gate: C, pin: "O", pad: 8}
+    - {part: E8, gate: A, pin: "I1", pad: 2}
+  IOP2:
+    pads:
+    - {part: E7, gate: A, pin: "I1", pad: 2}
+    - {part: E7, gate: B, pin: "O", pad: 6}
+    - {part: E8, gate: B, pin: "I3", pad: 13}
+  "Net-(E1B-I1)":
+    pads:
+    - {part: E1, gate: B, pin: "I1", pad: 6}
+    - {part: E1, gate: C, pin: "I0", pad: 8}
+    - {part: E2, gate: A, pin: "CLK", pad: 3}
+    - {part: E9, gate: A, pin: "O", pad: 3}
+  "Net-(E1D-I0)":
+    pads:
+    - {part: E1, gate: D, pin: "I0", pad: 11}
+    - {part: E1, gate: D, pin: "I1", pad: 12}
+    - {part: E3, gate: B, pin: "CLK", pad: 11}
+    - {part: E3, gate: A, pin: "CLK", pad: 3}
+    - {part: E9, gate: C, pin: "O", pad: 8}
+  "Net-(E2A-CLR)":
+    pads:
+    - {part: E2, gate: A, pin: "CLR", pad: 1}
+    - {part: E7, gate: A, pin: "O", pad: 3}
+  "Net-(E2B-D)":
+    pads:
+    - {part: E2, gate: B, pin: "D", pad: 12}
+    - {part: E4, gate: B, pin: "O", pad: 6}
+  "Net-(E3A-PRE)":
+    pads:
+    - {part: E3, gate: A, pin: "PRE", pad: 4}
+    - {part: E9, gate: B, pin: "O", pad: 6}
+  "Net-(E3A-Q)":
+    pads:
+    - {part: E3, gate: A, pin: "Q", pad: 5}
+    - {part: E4, gate: C, pin: "I0", pad: 9}
+  "Net-(E3B-PRE)":
+    pads:
+    - {part: E3, gate: B, pin: "PRE", pad: 10}
+    - {part: E4, gate: A, pin: "O", pad: 3}
+  "Net-(E4B-I0)":
+    pads:
+    - {part: E4, gate: B, pin: "I0", pad: 4}
+    - {part: E4, gate: B, pin: "I1", pad: 5}
+    - {part: E4, gate: C, pin: "O", pad: 8}
+  "Net-(E6A-O)":
+    pads:
+    - {part: E6, gate: A, pin: "O", pad: 8}
+    - {part: E7, gate: C, pin: "I1", pad: 10}
+    - {part: E7, gate: C, pin: "I0", pad: 9}
+  "Net-(E7D-O)":
+    pads:
+    - {part: E7, gate: D, pin: "O", pad: 11}
+    - {part: E8, gate: B, pin: "I1", pad: 10}
+    - {part: E8, gate: B, pin: "I0", pad: 9}
+  "Net-(E8A-O)":
+    pads:
+    - {part: E8, gate: A, pin: "O", pad: 6}
+    - {part: E9, gate: A, pin: "I0", pad: 1}
+    - {part: E9, gate: A, pin: "I1", pad: 2}
+  "Net-(E8B-O)":
+    pads:
+    - {part: E8, gate: B, pin: "O", pad: 8}
+    - {part: E9, gate: D, pin: "I0", pad: 12}
+    - {part: E9, gate: D, pin: "I1", pad: 13}
+    - {part: E9, gate: C, pin: "I0", pad: 9}
+  "~{CLR_FLAG}":
+    oc: true
+    pullup: true
+    idiom: {name: oc_wired_and, instance: oc_E1_C, drivers: [E1.10, E1.13], pullup: {R2: 750}}
+    pads:
+    - {part: E1, gate: C, pin: "O", pad: 10}
+    - {part: E1, gate: D, pin: "O", pad: 13}
+    - {part: E2, gate: B, pin: "CLR", pad: 13}
+    - {part: R2, gate: A, pin: "1", pad: 1}
+    - {part: R4, gate: A, pin: "2", pad: 2}
+  "+3V1":
+    tied: "1"
+    pads:
+    - {part: E5, gate: C, pin: "I1", pad: 10}
+    - {part: E5, gate: D, pin: "I1", pad: 13}
+    - {part: E6, gate: A, pin: "I6", pad: 11}
+    - {part: E6, gate: A, pin: "I7", pad: 12}
+    - {part: E7, gate: B, pin: "I0", pad: 4}
+    - {part: R1, gate: A, pin: "1", pad: 1}
+    - {part: R5, gate: A, pin: "2", pad: 2}
+parts:
+  E1: {device: 7401, package: DIL14}
+  E2: {device: 7474, package: DIL14}
+  E3: {device: 7474, package: DIL14}
+  E4: {device: 7400, package: DIL14}
+  E5: {device: 7400, package: DIL14}
+  E6: {device: 7430, package: DIL14}
+  E7: {device: 7400, package: DIL14}
+  E8: {device: 7420, package: DIL14}
+  E9: {device: 7400, package: DIL14}
+  R1: {device: 750, package: 0207_10}
+  R2: {device: 750, package: 0207_10}
+  R3: {device: 750, package: 0207_10}
+  R4: {device: 1.5K, package: 0207_10}
+  R5: {device: 1.5K, package: 0207_10}
+  R6: {device: 1.5K, package: 0207_10}
+components:
+  7400: {model: parts/std/7400/7400.v, model_fingerprint: d8c93941edebebc5df0dda9e5442e11554ee67e1ebaaf2bdce17cb8ecf2aaee8, digest_sha256: 11f1bda98ce7a88a2392359de26218cbc0783792b8f02c2e0abcf3f57b08628d}
+  7401: {model: parts/std/7401/7401.v, model_fingerprint: abe2625caf1d2556db8b59f8db8080bb8004a753e024c6006e01f21d91bae800, digest_sha256: b6343635494c5928312541a976894e5ca1437111c16c149e012c254e04b67972}
+  7420: {model: parts/std/7420/7420.v, model_fingerprint: 8abe283a8317de1167a1426b48e4e038c0ce2a375f2a51082e563e1ac035fa91, digest_sha256: b04019f5b4c915f2f8e9bbf1ab5c620ff173865c2d4a13a2470671afa7ec65c3}
+  7430: {model: parts/std/7430/7430.v, model_fingerprint: 9002789cf965844e07b10c28cfd9629fef78d9f9e03f6b84f65ac5ddc92cd317, digest_sha256: 2132e8edcc776a1cc8ae7e46ba55ecb3326be437eedfa2cb1437d7fae6315983}
+  7474: {model: parts/std/7474/7474.v, model_fingerprint: ba228454b7815964a5f1eeddc1a95b601d5ce85723c8f4398976c018c3c8f225, digest_sha256: 008730faa6d3b0e17884972e9f9776588b31f3c8fae37130b82e1d336b79a049}
+  oc_wired_and: {model: parts/idiom/oc_wired_and/oc_wired_and.v, model_fingerprint: 9b47bc20fec9aa6a2eb663865632be71185ceefc2951f7c02ba2be341c02c8cf, digest_sha256: 9c981c273af0f286388f243bbc43b9feb6fc3eac31a39b0bf8d79f495a12c550}
+instances: 24
+idioms: {oc_wired_and: 3}
+verified: none
+warnings:
+  - "net +3V1: undriven -> tied high (TTL floating-input rule)"
+  - "unlabeled internal nets (auto-names; a label would read better): Net-(E1B-I1), Net-(E1D-I0), Net-(E2A-CLR), Net-(E2B-D), Net-(E3A-PRE), Net-(E3A-Q), Net-(E3B-PRE), Net-(E4B-I0), Net-(E6A-O), Net-(E7D-O), Net-(E8A-O), Net-(E8B-O)"
+  - "E2.A: 7474 pin !PRE unconnected"
+  - "E2.A: 7474 pin !Q unconnected"
+  - "E2.B: 7474 pin !PRE unconnected"
+  - "E2.B: 7474 pin !Q unconnected"
+  - "E3.A: 7474 pin !CLR unconnected"
+  - "E3.B: 7474 pin !CLR unconnected"
+  - "E3.B: 7474 pin !Q unconnected"

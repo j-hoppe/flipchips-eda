@@ -1,0 +1,291 @@
+module: M903B
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M903/M903B/kicad/M903B.kicad_sch
+source_sha256: d1d54ab3e9d1f00221bfd45319c79e1775d0eb4a15f2f44f57b3884dfde38d7b
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: GND1, dir: I}
+  B1: {net: "Net-(TFLEX0J-1)", dir: I}
+  C1: {net: GND1, dir: I}
+  C2: {net: GND2, dir: I}
+  D1: {net: "Net-(TFLEX0H-1)", dir: I}
+  D2: {net: "Net-(BFLEX0J-1)", dir: I}
+  E1: {net: "Net-(TFLEX0F-1)", dir: I}
+  E2: {net: "Net-(BFLEX0H-1)", dir: I}
+  F1: {net: GND1, dir: I}
+  F2: {net: GND2, dir: I}
+  H1: {net: "Net-(TFLEX0D-1)", dir: I}
+  H2: {net: "Net-(BFLEX0F-1)", dir: I}
+  J1: {net: "Net-(TFLEX0B-1)", dir: I}
+  J2: {net: GND2, dir: I}
+  K1: {net: GND1, dir: I}
+  K2: {net: "Net-(BFLEX0D-1)", dir: I}
+  L1: {net: "Net-(TFLEX0R-1)", dir: I}
+  L2: {net: GND2, dir: I}
+  M1: {net: "Net-(TFLEX0P-1)", dir: I}
+  M2: {net: "Net-(BFLEX0B-1)", dir: I}
+  N1: {net: GND1, dir: I}
+  N2: {net: GND2, dir: I}
+  P1: {net: "Net-(TFLEX0N-1)", dir: I}
+  P2: {net: "Net-(BFLEX0R-1)", dir: I}
+  R1: {net: GND1, dir: I}
+  R2: {net: GND2, dir: I}
+  S1: {net: "Net-(TFLEX0L-1)", dir: I}
+  S2: {net: "Net-(BFLEX0P-1)", dir: I}
+  T1: {net: GND1, dir: I}
+  T2: {net: "Net-(BFLEX0N-1)", dir: I}
+  U2: {net: GND2, dir: I}
+  V2: {net: "Net-(BFLEX0L-1)", dir: I}
+nets:
+  A1:
+    label: GND1
+    finger: A1
+    pads:
+    - {part: TFLEX0, gate: A, pin: "1", pad: 1}
+    - {part: TFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: TFLEX0, gate: I, pin: "1", pad: 17}
+    - {part: TFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: TFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: TFLEX0, gate: O, pin: "1", pad: 5}
+    - {part: TFLEX0, gate: S, pin: "1", pad: 9}
+  B1:
+    label: "Net-(TFLEX0J-1)"
+    finger: B1
+    pads:
+    - {part: TFLEX0, gate: J, pin: "1", pad: 18}
+  C1:
+    label: GND1
+    finger: C1
+    pads:
+    - {part: TFLEX0, gate: A, pin: "1", pad: 1}
+    - {part: TFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: TFLEX0, gate: I, pin: "1", pad: 17}
+    - {part: TFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: TFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: TFLEX0, gate: O, pin: "1", pad: 5}
+    - {part: TFLEX0, gate: S, pin: "1", pad: 9}
+  C2:
+    label: GND2
+    finger: C2
+    pads:
+    - {part: BFLEX0, gate: C, pin: "1", pad: 11}
+    - {part: BFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: BFLEX0, gate: G, pin: "1", pad: 15}
+    - {part: BFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: BFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: BFLEX0, gate: Q, pin: "1", pad: 7}
+    - {part: BFLEX0, gate: S, pin: "1", pad: 9}
+  D1:
+    label: "Net-(TFLEX0H-1)"
+    finger: D1
+    pads:
+    - {part: TFLEX0, gate: H, pin: "1", pad: 16}
+  D2:
+    label: "Net-(BFLEX0J-1)"
+    finger: D2
+    pads:
+    - {part: BFLEX0, gate: J, pin: "1", pad: 18}
+  E1:
+    label: "Net-(TFLEX0F-1)"
+    finger: E1
+    pads:
+    - {part: TFLEX0, gate: F, pin: "1", pad: 14}
+  E2:
+    label: "Net-(BFLEX0H-1)"
+    finger: E2
+    pads:
+    - {part: BFLEX0, gate: H, pin: "1", pad: 16}
+  F1:
+    label: GND1
+    finger: F1
+    pads:
+    - {part: TFLEX0, gate: A, pin: "1", pad: 1}
+    - {part: TFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: TFLEX0, gate: I, pin: "1", pad: 17}
+    - {part: TFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: TFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: TFLEX0, gate: O, pin: "1", pad: 5}
+    - {part: TFLEX0, gate: S, pin: "1", pad: 9}
+  F2:
+    label: GND2
+    finger: F2
+    pads:
+    - {part: BFLEX0, gate: C, pin: "1", pad: 11}
+    - {part: BFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: BFLEX0, gate: G, pin: "1", pad: 15}
+    - {part: BFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: BFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: BFLEX0, gate: Q, pin: "1", pad: 7}
+    - {part: BFLEX0, gate: S, pin: "1", pad: 9}
+  H1:
+    label: "Net-(TFLEX0D-1)"
+    finger: H1
+    pads:
+    - {part: TFLEX0, gate: D, pin: "1", pad: 12}
+  H2:
+    label: "Net-(BFLEX0F-1)"
+    finger: H2
+    pads:
+    - {part: BFLEX0, gate: F, pin: "1", pad: 14}
+  J1:
+    label: "Net-(TFLEX0B-1)"
+    finger: J1
+    pads:
+    - {part: TFLEX0, gate: B, pin: "1", pad: 10}
+  J2:
+    label: GND2
+    finger: J2
+    pads:
+    - {part: BFLEX0, gate: C, pin: "1", pad: 11}
+    - {part: BFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: BFLEX0, gate: G, pin: "1", pad: 15}
+    - {part: BFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: BFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: BFLEX0, gate: Q, pin: "1", pad: 7}
+    - {part: BFLEX0, gate: S, pin: "1", pad: 9}
+  K1:
+    label: GND1
+    finger: K1
+    pads:
+    - {part: TFLEX0, gate: A, pin: "1", pad: 1}
+    - {part: TFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: TFLEX0, gate: I, pin: "1", pad: 17}
+    - {part: TFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: TFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: TFLEX0, gate: O, pin: "1", pad: 5}
+    - {part: TFLEX0, gate: S, pin: "1", pad: 9}
+  K2:
+    label: "Net-(BFLEX0D-1)"
+    finger: K2
+    pads:
+    - {part: BFLEX0, gate: D, pin: "1", pad: 12}
+  L1:
+    label: "Net-(TFLEX0R-1)"
+    finger: L1
+    pads:
+    - {part: TFLEX0, gate: R, pin: "1", pad: 8}
+  L2:
+    label: GND2
+    finger: L2
+    pads:
+    - {part: BFLEX0, gate: C, pin: "1", pad: 11}
+    - {part: BFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: BFLEX0, gate: G, pin: "1", pad: 15}
+    - {part: BFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: BFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: BFLEX0, gate: Q, pin: "1", pad: 7}
+    - {part: BFLEX0, gate: S, pin: "1", pad: 9}
+  M1:
+    label: "Net-(TFLEX0P-1)"
+    finger: M1
+    pads:
+    - {part: TFLEX0, gate: P, pin: "1", pad: 6}
+  M2:
+    label: "Net-(BFLEX0B-1)"
+    finger: M2
+    pads:
+    - {part: BFLEX0, gate: B, pin: "1", pad: 10}
+  N1:
+    label: GND1
+    finger: N1
+    pads:
+    - {part: TFLEX0, gate: A, pin: "1", pad: 1}
+    - {part: TFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: TFLEX0, gate: I, pin: "1", pad: 17}
+    - {part: TFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: TFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: TFLEX0, gate: O, pin: "1", pad: 5}
+    - {part: TFLEX0, gate: S, pin: "1", pad: 9}
+  N2:
+    label: GND2
+    finger: N2
+    pads:
+    - {part: BFLEX0, gate: C, pin: "1", pad: 11}
+    - {part: BFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: BFLEX0, gate: G, pin: "1", pad: 15}
+    - {part: BFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: BFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: BFLEX0, gate: Q, pin: "1", pad: 7}
+    - {part: BFLEX0, gate: S, pin: "1", pad: 9}
+  P1:
+    label: "Net-(TFLEX0N-1)"
+    finger: P1
+    pads:
+    - {part: TFLEX0, gate: N, pin: "1", pad: 4}
+  P2:
+    label: "Net-(BFLEX0R-1)"
+    finger: P2
+    pads:
+    - {part: BFLEX0, gate: R, pin: "1", pad: 8}
+  R1:
+    label: GND1
+    finger: R1
+    pads:
+    - {part: TFLEX0, gate: A, pin: "1", pad: 1}
+    - {part: TFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: TFLEX0, gate: I, pin: "1", pad: 17}
+    - {part: TFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: TFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: TFLEX0, gate: O, pin: "1", pad: 5}
+    - {part: TFLEX0, gate: S, pin: "1", pad: 9}
+  R2:
+    label: GND2
+    finger: R2
+    pads:
+    - {part: BFLEX0, gate: C, pin: "1", pad: 11}
+    - {part: BFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: BFLEX0, gate: G, pin: "1", pad: 15}
+    - {part: BFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: BFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: BFLEX0, gate: Q, pin: "1", pad: 7}
+    - {part: BFLEX0, gate: S, pin: "1", pad: 9}
+  S1:
+    label: "Net-(TFLEX0L-1)"
+    finger: S1
+    pads:
+    - {part: TFLEX0, gate: L, pin: "1", pad: 2}
+  S2:
+    label: "Net-(BFLEX0P-1)"
+    finger: S2
+    pads:
+    - {part: BFLEX0, gate: P, pin: "1", pad: 6}
+  T1:
+    label: GND1
+    finger: T1
+    pads:
+    - {part: TFLEX0, gate: A, pin: "1", pad: 1}
+    - {part: TFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: TFLEX0, gate: I, pin: "1", pad: 17}
+    - {part: TFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: TFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: TFLEX0, gate: O, pin: "1", pad: 5}
+    - {part: TFLEX0, gate: S, pin: "1", pad: 9}
+  T2:
+    label: "Net-(BFLEX0N-1)"
+    finger: T2
+    pads:
+    - {part: BFLEX0, gate: N, pin: "1", pad: 4}
+  U2:
+    label: GND2
+    finger: U2
+    pads:
+    - {part: BFLEX0, gate: C, pin: "1", pad: 11}
+    - {part: BFLEX0, gate: E, pin: "1", pad: 13}
+    - {part: BFLEX0, gate: G, pin: "1", pad: 15}
+    - {part: BFLEX0, gate: K, pin: "1", pad: 19}
+    - {part: BFLEX0, gate: M, pin: "1", pad: 3}
+    - {part: BFLEX0, gate: Q, pin: "1", pad: 7}
+    - {part: BFLEX0, gate: S, pin: "1", pad: 9}
+  V2:
+    label: "Net-(BFLEX0L-1)"
+    finger: V2
+    pads:
+    - {part: BFLEX0, gate: L, pin: "1", pad: 2}
+parts:
+components:
+instances: 0
+verified: none
+warnings:
+  - "unmodeled parts: ['BFLEX0 (kicad-import/FLEX19)', 'TFLEX0 (kicad-import/FLEX19)']"

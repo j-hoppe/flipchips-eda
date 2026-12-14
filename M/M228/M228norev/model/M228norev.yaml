@@ -1,0 +1,534 @@
+module: M228norev
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M228/M228norev/kicad/M228.kicad_sch
+source_sha256: 157c3142958dc6092cec567bf7aba611e9b24d1d9f97023ea5e261c4d0f70223
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  AA2: {rail: +5V}
+  AC2: {rail: GND}
+  AD2: {net: "~{MK_BLK_MK}", dir: O}
+  AE2: {net: MK_BLK_MK, dir: O}
+  AF1: {net: "~{MK_BLK_START}", dir: O}
+  AF2: {net: MK_END, dir: O}
+  AH1: {net: MK_DATA_SYNC, dir: O}
+  AH2: {net: "~{MK_END}", dir: O}
+  AJ1: {net: "~{MK_DATA_SYNC}", dir: O}
+  AJ2: {net: MK_BLK_START, dir: O}
+  AK1: {net: "W1*W5", dir: O}
+  AK2: {net: W7, dir: O}
+  AL1: {net: W8, dir: O}
+  AM1: {net: SH_ST, dir: O}
+  AM2: {net: W6, dir: O}
+  AN1: {net: "~{TP0}", dir: I}
+  AN2: {net: ST_IDLE, dir: O}
+  AP2: {net: SHIFT_I, dir: I}
+  AR2: {net: ST_BLK_MK, dir: O}
+  AS2: {net: AS2, dir: I}
+  AT1: {rail: GND}
+  AT2: {net: W4, dir: O}
+  AU1: {net: AU1, dir: O}
+  AU2: {net: "~{MK_DATA}", dir: O}
+  AV2: {net: "~{0_TO_STATE}", dir: I}
+  BA2: {rail: +5V}
+  BC1: {net: SH_ST, dir: O}
+  BC2: {rail: GND}
+  BD2: {net: ST_IDLE, dir: O}
+  BE2: {net: W3, dir: O}
+  BF1: {net: TP1, dir: I}
+  BF2: {net: W9, dir: O}
+  BH1: {net: BH1, dir: I}
+  BH2: {net: "~{0_TO_W}", dir: I}
+  BJ2: {net: W1, dir: O}
+  BK2: {net: DATA, dir: O}
+  BL2: {net: ST_FINAL, dir: O}
+  BM2: {net: "~{SYNC}", dir: O}
+  BN2: {net: SYNC, dir: O}
+  BP2: {net: MK_DATA, dir: O}
+  BR1: {net: ST_CK, dir: O}
+  BR2: {net: SHIFT_CK, dir: I}
+  BS1: {net: ST_REV_CK, dir: O}
+  BS2: {net: MK_BLK_SYNC, dir: O}
+  BT1: {rail: GND}
+  BT2: {net: "~{MK_BLK_SYNC}", dir: O}
+  BU1: {net: MK_BLK_END, dir: O}
+  BU2: {net: W5, dir: O}
+  BV1: {net: "~{MK_BLK_END}", dir: O}
+  BV2: {net: W2, dir: O}
+nets:
+  AD2:
+    label: "~{MK_BLK_MK}"
+    finger: AD2
+    pads:
+    - {part: E1, gate: D, pin: "I0", pad: 12}
+    - {part: E1, gate: D, pin: "I1", pad: 13}
+    - {part: E2, gate: A, pin: "O", pad: 8}
+  AE2:
+    label: MK_BLK_MK
+    finger: AE2
+    pads:
+    - {part: E1, gate: D, pin: "O", pad: 11}
+  AF1:
+    label: "~{MK_BLK_START}"
+    finger: AF1
+    pads:
+    - {part: E1, gate: B, pin: "I0", pad: 4}
+    - {part: E1, gate: B, pin: "I1", pad: 5}
+    - {part: E9, gate: A, pin: "O", pad: 8}
+  AF2:
+    label: MK_END
+    finger: AF2
+    pads:
+    - {part: E1, gate: C, pin: "O", pad: 8}
+  AH1:
+    label: MK_DATA_SYNC
+    finger: AH1
+    pads:
+    - {part: E1, gate: A, pin: "O", pad: 3}
+  AH2:
+    label: "~{MK_END}"
+    finger: AH2
+    pads:
+    - {part: E1, gate: C, pin: "I1", pad: 10}
+    - {part: E1, gate: C, pin: "I0", pad: 9}
+    - {part: E3, gate: A, pin: "O", pad: 8}
+  AJ1:
+    label: "~{MK_DATA_SYNC}"
+    finger: AJ1
+    pads:
+    - {part: E1, gate: A, pin: "I0", pad: 1}
+    - {part: E1, gate: A, pin: "I1", pad: 2}
+    - {part: E6, gate: A, pin: "O", pad: 8}
+  AJ2:
+    label: MK_BLK_START
+    finger: AJ2
+    pads:
+    - {part: E1, gate: B, pin: "O", pad: 6}
+    - {part: E19, gate: A, pin: "I1", pad: 4}
+    - {part: E7, gate: A, pin: "I4", pad: 1}
+  AK1:
+    label: "W1*W5"
+    finger: AK1
+    pads:
+    - {part: E12, gate: A, pin: "I5", pad: 6}
+    - {part: E15, gate: A, pin: "I5", pad: 6}
+    - {part: E2, gate: A, pin: "I0", pad: 1}
+    - {part: E3, gate: A, pin: "I6", pad: 11}
+    - {part: E4, gate: C, pin: "O", pad: 10}
+    - {part: E6, gate: A, pin: "I6", pad: 11}
+  AK2:
+    label: W7
+    finger: AK2
+    pads:
+    - {part: E15, gate: A, pin: "I4", pad: 5}
+    - {part: E2, gate: A, pin: "I2", pad: 3}
+    - {part: E5, gate: A, pin: "D", pad: 2}
+    - {part: E5, gate: B, pin: "Q", pad: 9}
+  AL1:
+    label: W8
+    finger: AL1
+    pads:
+    - {part: E11, gate: A, pin: "Q", pad: 5}
+    - {part: E18, gate: A, pin: "I4", pad: 5}
+    - {part: E2, gate: A, pin: "I5", pad: 6}
+    - {part: E3, gate: A, pin: "I4", pad: 5}
+    - {part: E4, gate: A, pin: "I0", pad: 2}
+    - {part: E5, gate: B, pin: "D", pad: 12}
+    - {part: E6, gate: A, pin: "I4", pad: 5}
+  AM1:
+    label: SH_ST
+    finger: AM1
+    pads:
+    - {part: E10, gate: B, pin: "CLK", pad: 11}
+    - {part: E10, gate: A, pin: "CLK", pad: 3}
+    - {part: E13, gate: B, pin: "CLK", pad: 11}
+    - {part: E13, gate: A, pin: "CLK", pad: 3}
+    - {part: E16, gate: B, pin: "CLK", pad: 11}
+    - {part: E16, gate: A, pin: "CLK", pad: 3}
+    - {part: E4, gate: B, pin: "O", pad: 4}
+  AM2:
+    label: W6
+    finger: AM2
+    pads:
+    - {part: E12, gate: A, pin: "I7", pad: 12}
+    - {part: E17, gate: A, pin: "D", pad: 2}
+    - {part: E18, gate: A, pin: "I2", pad: 3}
+    - {part: E21, gate: A, pin: "I7", pad: 12}
+    - {part: E5, gate: A, pin: "Q", pad: 5}
+    - {part: E6, gate: A, pin: "I2", pad: 3}
+    - {part: E9, gate: A, pin: "I2", pad: 3}
+  AN1:
+    label: "~{TP0}"
+    finger: AN1
+    pads:
+    - {part: E4, gate: B, pin: "I1", pad: 6}
+  AN2:
+    label: ST_IDLE
+    finger: AN2
+    pads:
+    - {part: E10, gate: A, pin: "D", pad: 2}
+    - {part: E10, gate: B, pin: "Q", pad: 9}
+    - {part: E7, gate: A, pin: "I1", pad: 10}
+  AP2:
+    label: SHIFT_I
+    finger: AP2
+    pads:
+    - {part: E7, gate: A, pin: "I2", pad: 9}
+  AR2:
+    label: ST_BLK_MK
+    finger: AR2
+    pads:
+    - {part: E10, gate: A, pin: "Q", pad: 5}
+    - {part: E13, gate: B, pin: "D", pad: 12}
+    - {part: E7, gate: A, pin: "I3", pad: 13}
+  AS2:
+    finger: AS2
+    pads:
+    - {part: E8, gate: A, pin: "D", pad: 2}
+  AT2:
+    label: W4
+    finger: AT2
+    pads:
+    - {part: E12, gate: A, pin: "I6", pad: 11}
+    - {part: E14, gate: B, pin: "D", pad: 12}
+    - {part: E18, gate: A, pin: "I1", pad: 2}
+    - {part: E21, gate: A, pin: "I1", pad: 2}
+    - {part: E8, gate: B, pin: "Q", pad: 9}
+  AU1:
+    finger: AU1
+    pads:
+    - {part: E21, gate: A, pin: "I5", pad: 6}
+    - {part: E4, gate: A, pin: "O", pad: 1}
+  AU2:
+    label: "~{MK_DATA}"
+    finger: AU2
+    pads:
+    - {part: E12, gate: A, pin: "O", pad: 8}
+    - {part: E20, gate: C, pin: "I1", pad: 10}
+    - {part: E20, gate: C, pin: "I0", pad: 9}
+  AV2:
+    label: "~{0_TO_STATE}"
+    finger: AV2
+    pads:
+    - {part: E10, gate: A, pin: "CLR", pad: 1}
+    - {part: E10, gate: B, pin: "PRE", pad: 10}
+    - {part: E13, gate: A, pin: "CLR", pad: 1}
+    - {part: E13, gate: B, pin: "CLR", pad: 13}
+    - {part: E16, gate: A, pin: "CLR", pad: 1}
+    - {part: E16, gate: B, pin: "CLR", pad: 13}
+    - {part: E5, gate: A, pin: "CLR", pad: 1}
+    - {part: E5, gate: B, pin: "CLR", pad: 13}
+    - {part: E8, gate: B, pin: "CLR", pad: 13}
+  BC1:
+    label: SH_ST
+    finger: BC1
+    pads:
+    - {part: E10, gate: B, pin: "CLK", pad: 11}
+    - {part: E10, gate: A, pin: "CLK", pad: 3}
+    - {part: E13, gate: B, pin: "CLK", pad: 11}
+    - {part: E13, gate: A, pin: "CLK", pad: 3}
+    - {part: E16, gate: B, pin: "CLK", pad: 11}
+    - {part: E16, gate: A, pin: "CLK", pad: 3}
+    - {part: E4, gate: B, pin: "O", pad: 4}
+  BD2:
+    label: ST_IDLE
+    finger: BD2
+    pads:
+    - {part: E10, gate: A, pin: "D", pad: 2}
+    - {part: E10, gate: B, pin: "Q", pad: 9}
+    - {part: E7, gate: A, pin: "I1", pad: 10}
+  BE2:
+    label: W3
+    finger: BE2
+    pads:
+    - {part: E14, gate: A, pin: "D", pad: 2}
+    - {part: E14, gate: B, pin: "Q", pad: 9}
+    - {part: E15, gate: A, pin: "I1", pad: 2}
+    - {part: E2, gate: A, pin: "I1", pad: 2}
+    - {part: E21, gate: A, pin: "I4", pad: 5}
+  BF1:
+    label: TP1
+    finger: BF1
+    pads:
+    - {part: E11, gate: A, pin: "CLK", pad: 3}
+    - {part: E14, gate: B, pin: "CLK", pad: 11}
+    - {part: E14, gate: A, pin: "CLK", pad: 3}
+    - {part: E17, gate: A, pin: "CLK", pad: 3}
+    - {part: E5, gate: B, pin: "CLK", pad: 11}
+    - {part: E5, gate: A, pin: "CLK", pad: 3}
+    - {part: E8, gate: B, pin: "CLK", pad: 11}
+    - {part: E8, gate: A, pin: "CLK", pad: 3}
+  BF2:
+    label: W9
+    finger: BF2
+    pads:
+    - {part: E11, gate: A, pin: "D", pad: 2}
+    - {part: E15, gate: A, pin: "I3", pad: 4}
+    - {part: E18, gate: A, pin: "I6", pad: 11}
+    - {part: E18, gate: A, pin: "I7", pad: 12}
+    - {part: E8, gate: A, pin: "Q", pad: 5}
+  BH1:
+    finger: BH1
+    pads:
+    - {part: E15, gate: A, pin: "I0", pad: 1}
+  BH2:
+    label: "~{0_TO_W}"
+    finger: BH2
+    pads:
+    - {part: E11, gate: A, pin: "CLR", pad: 1}
+    - {part: E14, gate: A, pin: "CLR", pad: 1}
+    - {part: E14, gate: B, pin: "CLR", pad: 13}
+    - {part: E17, gate: A, pin: "CLR", pad: 1}
+    - {part: E17, gate: B, pin: "CLR", pad: 13}
+    - {part: E8, gate: A, pin: "CLR", pad: 1}
+  BJ2:
+    label: W1
+    finger: BJ2
+    pads:
+    - {part: E17, gate: B, pin: "Q", pad: 9}
+    - {part: E18, gate: A, pin: "I0", pad: 1}
+    - {part: E21, gate: A, pin: "I0", pad: 1}
+    - {part: E9, gate: A, pin: "I7", pad: 12}
+  BK2:
+    label: DATA
+    finger: BK2
+    pads:
+    - {part: E13, gate: A, pin: "Q", pad: 5}
+    - {part: E16, gate: B, pin: "D", pad: 12}
+    - {part: E19, gate: A, pin: "I3", pad: 13}
+  BL2:
+    label: ST_FINAL
+    finger: BL2
+    pads:
+    - {part: E16, gate: A, pin: "D", pad: 2}
+    - {part: E16, gate: B, pin: "Q", pad: 9}
+    - {part: E19, gate: A, pin: "I6", pad: 3}
+  BM2:
+    label: "~{SYNC}"
+    finger: BM2
+    pads:
+    - {part: E15, gate: A, pin: "O", pad: 8}
+    - {part: E20, gate: D, pin: "I0", pad: 12}
+    - {part: E20, gate: D, pin: "I1", pad: 13}
+  BN2:
+    label: SYNC
+    finger: BN2
+    pads:
+    - {part: E20, gate: D, pin: "O", pad: 11}
+  BP2:
+    label: MK_DATA
+    finger: BP2
+    pads:
+    - {part: E20, gate: C, pin: "O", pad: 8}
+  BR1:
+    label: ST_CK
+    finger: BR1
+    pads:
+    - {part: E10, gate: B, pin: "D", pad: 12}
+    - {part: E16, gate: A, pin: "Q", pad: 5}
+    - {part: E19, gate: A, pin: "I7", pad: 10}
+  BR2:
+    label: SHIFT_CK
+    finger: BR2
+    pads:
+    - {part: E19, gate: A, pin: "I8", pad: 9}
+  BS1:
+    label: ST_REV_CK
+    finger: BS1
+    pads:
+    - {part: E13, gate: A, pin: "D", pad: 2}
+    - {part: E13, gate: B, pin: "Q", pad: 9}
+    - {part: E19, gate: A, pin: "I2", pad: 5}
+  BS2:
+    label: MK_BLK_SYNC
+    finger: BS2
+    pads:
+    - {part: E20, gate: B, pin: "O", pad: 6}
+  BT2:
+    label: "~{MK_BLK_SYNC}"
+    finger: BT2
+    pads:
+    - {part: E20, gate: B, pin: "I0", pad: 4}
+    - {part: E20, gate: B, pin: "I1", pad: 5}
+    - {part: E21, gate: A, pin: "O", pad: 8}
+  BU1:
+    label: MK_BLK_END
+    finger: BU1
+    pads:
+    - {part: E19, gate: A, pin: "I4", pad: 1}
+    - {part: E19, gate: A, pin: "I5", pad: 2}
+    - {part: E20, gate: A, pin: "O", pad: 3}
+  BU2:
+    label: W5
+    finger: BU2
+    pads:
+    - {part: E17, gate: A, pin: "Q", pad: 5}
+    - {part: E18, gate: A, pin: "I5", pad: 6}
+    - {part: E8, gate: B, pin: "D", pad: 12}
+  BV1:
+    label: "~{MK_BLK_END}"
+    finger: BV1
+    pads:
+    - {part: E18, gate: A, pin: "O", pad: 8}
+    - {part: E20, gate: A, pin: "I0", pad: 1}
+    - {part: E20, gate: A, pin: "I1", pad: 2}
+  BV2:
+    label: W2
+    finger: BV2
+    pads:
+    - {part: E14, gate: A, pin: "Q", pad: 5}
+    - {part: E17, gate: B, pin: "CLK", pad: 11}
+    - {part: E21, gate: A, pin: "I2", pad: 3}
+    - {part: E3, gate: A, pin: "I7", pad: 12}
+    - {part: E6, gate: A, pin: "I7", pad: 12}
+  "Net-(E19A-I10)":
+    expander: {node: "X", hosts: [E19.A, E7.A], sections: []}
+    pads:
+    - {part: E19, gate: A, pin: "I10", pad: 11}
+    - {part: E7, gate: A, pin: "I6", pad: 11}
+  "Net-(E19A-I9)":
+    expander: {node: "!X", hosts: [E19.A, E7.A], sections: []}
+    pads:
+    - {part: E19, gate: A, pin: "I9", pad: 12}
+    - {part: E7, gate: A, pin: "I5", pad: 12}
+  "Net-(E19A-O)":
+    pads:
+    - {part: E19, gate: A, pin: "O", pad: 8}
+    - {part: E4, gate: B, pin: "I0", pad: 5}
+    - {part: E7, gate: A, pin: "O", pad: 8}
+  "~{W1}":
+    pads:
+    - {part: E17, gate: B, pin: "!Q", pad: 8}
+    - {part: E4, gate: C, pin: "I1", pad: 9}
+  "~{W2}":
+    pads:
+    - {part: E12, gate: A, pin: "I2", pad: 3}
+    - {part: E14, gate: A, pin: "!Q", pad: 6}
+    - {part: E2, gate: A, pin: "I3", pad: 4}
+  "~{W3}":
+    pads:
+    - {part: E12, gate: A, pin: "I0", pad: 1}
+    - {part: E14, gate: B, pin: "!Q", pad: 8}
+    - {part: E3, gate: A, pin: "I0", pad: 1}
+    - {part: E6, gate: A, pin: "I0", pad: 1}
+    - {part: E9, gate: A, pin: "I0", pad: 1}
+  "~{W4}":
+    pads:
+    - {part: E15, gate: A, pin: "I7", pad: 12}
+    - {part: E2, gate: A, pin: "I7", pad: 12}
+    - {part: E3, gate: A, pin: "I2", pad: 3}
+    - {part: E6, gate: A, pin: "I1", pad: 2}
+    - {part: E8, gate: B, pin: "!Q", pad: 8}
+    - {part: E9, gate: A, pin: "I6", pad: 11}
+  "~{W5}":
+    pads:
+    - {part: E17, gate: A, pin: "!Q", pad: 6}
+    - {part: E21, gate: A, pin: "I3", pad: 4}
+    - {part: E4, gate: C, pin: "I0", pad: 8}
+    - {part: E9, gate: A, pin: "I4", pad: 5}
+  "~{W6}":
+    pads:
+    - {part: E15, gate: A, pin: "I2", pad: 3}
+    - {part: E2, gate: A, pin: "I6", pad: 11}
+    - {part: E3, gate: A, pin: "I1", pad: 2}
+    - {part: E5, gate: A, pin: "!Q", pad: 6}
+  "~{W7}":
+    pads:
+    - {part: E12, gate: A, pin: "I3", pad: 4}
+    - {part: E18, gate: A, pin: "I3", pad: 4}
+    - {part: E21, gate: A, pin: "I6", pad: 11}
+    - {part: E3, gate: A, pin: "I3", pad: 4}
+    - {part: E5, gate: B, pin: "!Q", pad: 8}
+    - {part: E6, gate: A, pin: "I3", pad: 4}
+    - {part: E9, gate: A, pin: "I3", pad: 4}
+  "~{W8}":
+    pads:
+    - {part: E11, gate: A, pin: "!Q", pad: 6}
+    - {part: E12, gate: A, pin: "I1", pad: 2}
+    - {part: E15, gate: A, pin: "I6", pad: 11}
+    - {part: E9, gate: A, pin: "I1", pad: 2}
+  "~{W9}":
+    pads:
+    - {part: E12, gate: A, pin: "I4", pad: 5}
+    - {part: E2, gate: A, pin: "I4", pad: 5}
+    - {part: E3, gate: A, pin: "I5", pad: 6}
+    - {part: E4, gate: A, pin: "I1", pad: 3}
+    - {part: E6, gate: A, pin: "I5", pad: 6}
+    - {part: E8, gate: A, pin: "!Q", pad: 6}
+    - {part: E9, gate: A, pin: "I5", pad: 6}
+  "+3V@R1":
+    tied: "1"
+    pads:
+    - {part: C23, gate: A, pin: "1", pad: 1}
+    - {part: E11, gate: A, pin: "PRE", pad: 4}
+    - {part: E14, gate: B, pin: "PRE", pad: 10}
+    - {part: E14, gate: A, pin: "PRE", pad: 4}
+    - {part: E17, gate: B, pin: "PRE", pad: 10}
+    - {part: E17, gate: B, pin: "D", pad: 12}
+    - {part: E17, gate: A, pin: "PRE", pad: 4}
+    - {part: E5, gate: B, pin: "PRE", pad: 10}
+    - {part: E5, gate: A, pin: "PRE", pad: 4}
+    - {part: E8, gate: B, pin: "PRE", pad: 10}
+    - {part: E8, gate: A, pin: "PRE", pad: 4}
+    - {part: R1, gate: A, pin: "1", pad: 1}
+    - {part: R2, gate: A, pin: "2", pad: 2}
+  "+3V@R3":
+    tied: "1"
+    pads:
+    - {part: C22, gate: A, pin: "1", pad: 1}
+    - {part: E10, gate: B, pin: "CLR", pad: 13}
+    - {part: E10, gate: A, pin: "PRE", pad: 4}
+    - {part: E13, gate: B, pin: "PRE", pad: 10}
+    - {part: E13, gate: A, pin: "PRE", pad: 4}
+    - {part: E16, gate: B, pin: "PRE", pad: 10}
+    - {part: E16, gate: A, pin: "PRE", pad: 4}
+    - {part: R3, gate: A, pin: "1", pad: 1}
+    - {part: R4, gate: A, pin: "2", pad: 2}
+parts:
+  C22: {device: ".01uf", package: C050-025X075}
+  C23: {device: ".01uf", package: C050-025X075}
+  E1: {device: 7400, package: DIL14}
+  E10: {device: 7474, package: DIL14}
+  E11: {device: 7474, package: DIL14}
+  E12: {device: 7430, package: DIL14}
+  E13: {device: 7474, package: DIL14}
+  E14: {device: 7474, package: DIL14}
+  E15: {device: 7430, package: DIL14}
+  E16: {device: 7474, package: DIL14}
+  E17: {device: 7474, package: DIL14}
+  E18: {device: 7430, package: DIL14}
+  E19: {device: 7453, package: DIL14}
+  E2: {device: 7430, package: DIL14}
+  E20: {device: 7400, package: DIL14}
+  E21: {device: 7430, package: DIL14}
+  E3: {device: 7430, package: DIL14}
+  E4: {device: 7402, package: DIL14}
+  E5: {device: 7474, package: DIL14}
+  E6: {device: 7430, package: DIL14}
+  E7: {device: 7450, package: DIL14}
+  E8: {device: 7474, package: DIL14}
+  E9: {device: 7430, package: DIL14}
+  R1: {device: 330, package: 0207_10}
+  R2: {device: 750, package: 0207_10}
+  R3: {device: 330, package: 0207_10}
+  R4: {device: 750, package: 0207_10}
+components:
+  7400: {model: parts/std/7400/7400.v, model_fingerprint: d8c93941edebebc5df0dda9e5442e11554ee67e1ebaaf2bdce17cb8ecf2aaee8, digest_sha256: 11f1bda98ce7a88a2392359de26218cbc0783792b8f02c2e0abcf3f57b08628d}
+  7402: {model: parts/std/7402/7402.v, model_fingerprint: d1f1b21c7548419cfc66e701eba689badb1260ae3e95b8899ec199f546ea9b94, digest_sha256: 05839fac16f77443978d8e02a6059e4b8de409f085b96690b0bf37da9e4d40de}
+  7430: {model: parts/std/7430/7430.v, model_fingerprint: 9002789cf965844e07b10c28cfd9629fef78d9f9e03f6b84f65ac5ddc92cd317, digest_sha256: 2132e8edcc776a1cc8ae7e46ba55ecb3326be437eedfa2cb1437d7fae6315983}
+  7450: {model: parts/std/7450/7450.v, model_fingerprint: 0f172e6161cd7c1d3fa178f9345f8743cda3af5e825b299aa1423bf3aa777814, digest_sha256: 2a49fd4251ee3cc4daf2e83143f4f624e6681a7af66f1a364187643adb1acc42}
+  7453: {model: parts/std/7453/7453.v, model_fingerprint: 6ff29d1991959ca52982b0dc8670b1cc3adecc199d64683b1961e8b9dea32903, digest_sha256: 37c9f8545acef26495946b5d8f66bb670b20332d9c7f1925979027bdee5eade4}
+  7474: {model: parts/std/7474/7474.v, model_fingerprint: ba228454b7815964a5f1eeddc1a95b601d5ce85723c8f4398976c018c3c8f225, digest_sha256: 008730faa6d3b0e17884972e9f9776588b31f3c8fae37130b82e1d336b79a049}
+instances: 36
+verified: none
+warnings:
+  - "net +3V@R1: undriven -> tied high (TTL floating-input rule)"
+  - "net +3V@R3: undriven -> tied high (TTL floating-input rule)"
+  - "unlabeled internal nets (auto-names; a label would read better): Net-(E19A-I10), Net-(E19A-I9), Net-(E19A-O)"
+  - "E10.A: 7474 pin !Q unconnected"
+  - "E10.B: 7474 pin !Q unconnected"
+  - "E13.A: 7474 pin !Q unconnected"
+  - "E13.B: 7474 pin !Q unconnected"
+  - "E16.A: 7474 pin !Q unconnected"
+  - "E16.B: 7474 pin !Q unconnected"

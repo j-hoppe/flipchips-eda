@@ -1,0 +1,447 @@
+module: W975norev
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/W/W975/W975norev/kicad/W975.kicad_sch
+source_sha256: 9f4323521fb4160959a5dd3bfdd8fa90c617dab8e1b199b7dac67c73a7a867b4
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  AA1: {net: "Net-(A0A-P$1)", dir: I}
+  AA2: {net: "Net-(A0B-P$1)", dir: I}
+  AB1: {net: "Net-(A0C-P$1)", dir: I}
+  AB2: {net: "Net-(A0D-P$1)", dir: I}
+  AC1: {net: "Net-(A0E-P$1)", dir: I}
+  AC2: {net: "Net-(A0F-P$1)", dir: I}
+  AD1: {net: "Net-(A0G-P$1)", dir: I}
+  AD2: {net: "Net-(A0H-P$1)", dir: I}
+  AE1: {net: "Net-(A0I-P$1)", dir: I}
+  AE2: {net: "Net-(A0J-P$1)", dir: I}
+  AF1: {net: "Net-(A0K-P$1)", dir: I}
+  AF2: {net: "Net-(A0L-P$1)", dir: I}
+  AH1: {net: "Net-(A0M-P$1)", dir: I}
+  AH2: {net: "Net-(A0N-P$1)", dir: I}
+  AJ1: {net: "Net-(A0O-P$1)", dir: I}
+  AJ2: {net: "Net-(A0P-P$1)", dir: I}
+  AK1: {net: "Net-(A0Q-P$1)", dir: I}
+  AK2: {net: "Net-(A0R-P$1)", dir: I}
+  AL1: {net: "Net-(A0S-P$1)", dir: I}
+  AL2: {net: "Net-(A0T-P$1)", dir: I}
+  AM1: {net: "Net-(A0U-P$1)", dir: I}
+  AM2: {net: "Net-(A0V-P$1)", dir: I}
+  AN1: {net: "Net-(A0W-P$1)", dir: I}
+  AN2: {net: "Net-(A0X-P$1)", dir: I}
+  AP1: {net: "Net-(A0Y-P$1)", dir: I}
+  AP2: {net: "Net-(A0Z-P$1)", dir: I}
+  AR1: {net: "Net-(A0AA-P$1)", dir: I}
+  AR2: {net: "Net-(A0AB-P$1)", dir: I}
+  AS1: {net: "Net-(A0AC-P$1)", dir: I}
+  AS2: {net: "Net-(A0AD-P$1)", dir: I}
+  AT1: {net: "Net-(A0AE-P$1)", dir: I}
+  AT2: {net: "Net-(A0AF-P$1)", dir: I}
+  AU1: {net: "Net-(A0AG-P$1)", dir: I}
+  AU2: {net: "Net-(A0AH-P$1)", dir: I}
+  AV1: {net: "Net-(A0AI-P$1)", dir: I}
+  AV2: {net: "Net-(A0AJ-P$1)", dir: I}
+  BA1: {net: "Net-(B0A-P$1)", dir: I}
+  BA2: {net: "Net-(B0B-P$1)", dir: I}
+  BB1: {net: "Net-(B0C-P$1)", dir: I}
+  BB2: {net: "Net-(B0D-P$1)", dir: I}
+  BC1: {net: "Net-(B0E-P$1)", dir: I}
+  BC2: {net: "Net-(B0F-P$1)", dir: I}
+  BD1: {net: "Net-(B0G-P$1)", dir: I}
+  BD2: {net: "Net-(B0H-P$1)", dir: I}
+  BE1: {net: "Net-(B0I-P$1)", dir: I}
+  BE2: {net: "Net-(B0J-P$1)", dir: I}
+  BF1: {net: "Net-(B0K-P$1)", dir: I}
+  BF2: {net: "Net-(B0L-P$1)", dir: I}
+  BH1: {net: "Net-(B0M-P$1)", dir: I}
+  BH2: {net: "Net-(B0N-P$1)", dir: I}
+  BJ1: {net: "Net-(B0O-P$1)", dir: I}
+  BJ2: {net: "Net-(B0P-P$1)", dir: I}
+  BK1: {net: "Net-(B0Q-P$1)", dir: I}
+  BK2: {net: "Net-(B0R-P$1)", dir: I}
+  BL1: {net: "Net-(B0S-P$1)", dir: I}
+  BL2: {net: "Net-(B0T-P$1)", dir: I}
+  BM1: {net: "Net-(B0U-P$1)", dir: I}
+  BM2: {net: "Net-(B0V-P$1)", dir: I}
+  BN1: {net: "Net-(B0W-P$1)", dir: I}
+  BN2: {net: "Net-(B0X-P$1)", dir: I}
+  BP1: {net: "Net-(B0Y-P$1)", dir: I}
+  BP2: {net: "Net-(B0Z-P$1)", dir: I}
+  BR1: {net: "Net-(B0AA-P$1)", dir: I}
+  BR2: {net: "Net-(B0AB-P$1)", dir: I}
+  BS1: {net: "Net-(B0AC-P$1)", dir: I}
+  BS2: {net: "Net-(B0AD-P$1)", dir: I}
+  BT1: {net: "Net-(B0AE-P$1)", dir: I}
+  BT2: {net: "Net-(B0AF-P$1)", dir: I}
+  BU1: {net: "Net-(B0AG-P$1)", dir: I}
+  BU2: {net: "Net-(B0AH-P$1)", dir: I}
+  BV1: {net: "Net-(B0AI-P$1)", dir: I}
+  BV2: {net: "Net-(B0AJ-P$1)", dir: I}
+nets:
+  AA1:
+    label: "Net-(A0A-P$1)"
+    finger: AA1
+    pads:
+    - {part: A0, gate: A, pin: "P$1", pad: A1}
+  AA2:
+    label: "Net-(A0B-P$1)"
+    finger: AA2
+    pads:
+    - {part: A0, gate: B, pin: "P$1", pad: A2}
+  AB1:
+    label: "Net-(A0C-P$1)"
+    finger: AB1
+    pads:
+    - {part: A0, gate: C, pin: "P$1", pad: B1}
+  AB2:
+    label: "Net-(A0D-P$1)"
+    finger: AB2
+    pads:
+    - {part: A0, gate: D, pin: "P$1", pad: B2}
+  AC1:
+    label: "Net-(A0E-P$1)"
+    finger: AC1
+    pads:
+    - {part: A0, gate: E, pin: "P$1", pad: C1}
+  AC2:
+    label: "Net-(A0F-P$1)"
+    finger: AC2
+    pads:
+    - {part: A0, gate: F, pin: "P$1", pad: C2}
+  AD1:
+    label: "Net-(A0G-P$1)"
+    finger: AD1
+    pads:
+    - {part: A0, gate: G, pin: "P$1", pad: D1}
+  AD2:
+    label: "Net-(A0H-P$1)"
+    finger: AD2
+    pads:
+    - {part: A0, gate: H, pin: "P$1", pad: D2}
+  AE1:
+    label: "Net-(A0I-P$1)"
+    finger: AE1
+    pads:
+    - {part: A0, gate: I, pin: "P$1", pad: E1}
+  AE2:
+    label: "Net-(A0J-P$1)"
+    finger: AE2
+    pads:
+    - {part: A0, gate: J, pin: "P$1", pad: E2}
+  AF1:
+    label: "Net-(A0K-P$1)"
+    finger: AF1
+    pads:
+    - {part: A0, gate: K, pin: "P$1", pad: F1}
+  AF2:
+    label: "Net-(A0L-P$1)"
+    finger: AF2
+    pads:
+    - {part: A0, gate: L, pin: "P$1", pad: F2}
+  AH1:
+    label: "Net-(A0M-P$1)"
+    finger: AH1
+    pads:
+    - {part: A0, gate: M, pin: "P$1", pad: H1}
+  AH2:
+    label: "Net-(A0N-P$1)"
+    finger: AH2
+    pads:
+    - {part: A0, gate: N, pin: "P$1", pad: H2}
+  AJ1:
+    label: "Net-(A0O-P$1)"
+    finger: AJ1
+    pads:
+    - {part: A0, gate: O, pin: "P$1", pad: J1}
+  AJ2:
+    label: "Net-(A0P-P$1)"
+    finger: AJ2
+    pads:
+    - {part: A0, gate: P, pin: "P$1", pad: J2}
+  AK1:
+    label: "Net-(A0Q-P$1)"
+    finger: AK1
+    pads:
+    - {part: A0, gate: Q, pin: "P$1", pad: K1}
+  AK2:
+    label: "Net-(A0R-P$1)"
+    finger: AK2
+    pads:
+    - {part: A0, gate: R, pin: "P$1", pad: K2}
+  AL1:
+    label: "Net-(A0S-P$1)"
+    finger: AL1
+    pads:
+    - {part: A0, gate: S, pin: "P$1", pad: L1}
+  AL2:
+    label: "Net-(A0T-P$1)"
+    finger: AL2
+    pads:
+    - {part: A0, gate: T, pin: "P$1", pad: L2}
+  AM1:
+    label: "Net-(A0U-P$1)"
+    finger: AM1
+    pads:
+    - {part: A0, gate: U, pin: "P$1", pad: M1}
+  AM2:
+    label: "Net-(A0V-P$1)"
+    finger: AM2
+    pads:
+    - {part: A0, gate: V, pin: "P$1", pad: M2}
+  AN1:
+    label: "Net-(A0W-P$1)"
+    finger: AN1
+    pads:
+    - {part: A0, gate: W, pin: "P$1", pad: N1}
+  AN2:
+    label: "Net-(A0X-P$1)"
+    finger: AN2
+    pads:
+    - {part: A0, gate: X, pin: "P$1", pad: N2}
+  AP1:
+    label: "Net-(A0Y-P$1)"
+    finger: AP1
+    pads:
+    - {part: A0, gate: Y, pin: "P$1", pad: P1}
+  AP2:
+    label: "Net-(A0Z-P$1)"
+    finger: AP2
+    pads:
+    - {part: A0, gate: Z, pin: "P$1", pad: P2}
+  AR1:
+    label: "Net-(A0AA-P$1)"
+    finger: AR1
+    pads:
+    - {part: A0, gate: AA, pin: "P$1", pad: R1}
+  AR2:
+    label: "Net-(A0AB-P$1)"
+    finger: AR2
+    pads:
+    - {part: A0, gate: AB, pin: "P$1", pad: R2}
+  AS1:
+    label: "Net-(A0AC-P$1)"
+    finger: AS1
+    pads:
+    - {part: A0, gate: AC, pin: "P$1", pad: S1}
+  AS2:
+    label: "Net-(A0AD-P$1)"
+    finger: AS2
+    pads:
+    - {part: A0, gate: AD, pin: "P$1", pad: S2}
+  AT1:
+    label: "Net-(A0AE-P$1)"
+    finger: AT1
+    pads:
+    - {part: A0, gate: AE, pin: "P$1", pad: T1}
+  AT2:
+    label: "Net-(A0AF-P$1)"
+    finger: AT2
+    pads:
+    - {part: A0, gate: AF, pin: "P$1", pad: T2}
+  AU1:
+    label: "Net-(A0AG-P$1)"
+    finger: AU1
+    pads:
+    - {part: A0, gate: AG, pin: "P$1", pad: U1}
+  AU2:
+    label: "Net-(A0AH-P$1)"
+    finger: AU2
+    pads:
+    - {part: A0, gate: AH, pin: "P$1", pad: U2}
+  AV1:
+    label: "Net-(A0AI-P$1)"
+    finger: AV1
+    pads:
+    - {part: A0, gate: AI, pin: "P$1", pad: V1}
+  AV2:
+    label: "Net-(A0AJ-P$1)"
+    finger: AV2
+    pads:
+    - {part: A0, gate: AJ, pin: "P$1", pad: V2}
+  BA1:
+    label: "Net-(B0A-P$1)"
+    finger: BA1
+    pads:
+    - {part: B0, gate: A, pin: "P$1", pad: A1}
+  BA2:
+    label: "Net-(B0B-P$1)"
+    finger: BA2
+    pads:
+    - {part: B0, gate: B, pin: "P$1", pad: A2}
+  BB1:
+    label: "Net-(B0C-P$1)"
+    finger: BB1
+    pads:
+    - {part: B0, gate: C, pin: "P$1", pad: B1}
+  BB2:
+    label: "Net-(B0D-P$1)"
+    finger: BB2
+    pads:
+    - {part: B0, gate: D, pin: "P$1", pad: B2}
+  BC1:
+    label: "Net-(B0E-P$1)"
+    finger: BC1
+    pads:
+    - {part: B0, gate: E, pin: "P$1", pad: C1}
+  BC2:
+    label: "Net-(B0F-P$1)"
+    finger: BC2
+    pads:
+    - {part: B0, gate: F, pin: "P$1", pad: C2}
+  BD1:
+    label: "Net-(B0G-P$1)"
+    finger: BD1
+    pads:
+    - {part: B0, gate: G, pin: "P$1", pad: D1}
+  BD2:
+    label: "Net-(B0H-P$1)"
+    finger: BD2
+    pads:
+    - {part: B0, gate: H, pin: "P$1", pad: D2}
+  BE1:
+    label: "Net-(B0I-P$1)"
+    finger: BE1
+    pads:
+    - {part: B0, gate: I, pin: "P$1", pad: E1}
+  BE2:
+    label: "Net-(B0J-P$1)"
+    finger: BE2
+    pads:
+    - {part: B0, gate: J, pin: "P$1", pad: E2}
+  BF1:
+    label: "Net-(B0K-P$1)"
+    finger: BF1
+    pads:
+    - {part: B0, gate: K, pin: "P$1", pad: F1}
+  BF2:
+    label: "Net-(B0L-P$1)"
+    finger: BF2
+    pads:
+    - {part: B0, gate: L, pin: "P$1", pad: F2}
+  BH1:
+    label: "Net-(B0M-P$1)"
+    finger: BH1
+    pads:
+    - {part: B0, gate: M, pin: "P$1", pad: H1}
+  BH2:
+    label: "Net-(B0N-P$1)"
+    finger: BH2
+    pads:
+    - {part: B0, gate: N, pin: "P$1", pad: H2}
+  BJ1:
+    label: "Net-(B0O-P$1)"
+    finger: BJ1
+    pads:
+    - {part: B0, gate: O, pin: "P$1", pad: J1}
+  BJ2:
+    label: "Net-(B0P-P$1)"
+    finger: BJ2
+    pads:
+    - {part: B0, gate: P, pin: "P$1", pad: J2}
+  BK1:
+    label: "Net-(B0Q-P$1)"
+    finger: BK1
+    pads:
+    - {part: B0, gate: Q, pin: "P$1", pad: K1}
+  BK2:
+    label: "Net-(B0R-P$1)"
+    finger: BK2
+    pads:
+    - {part: B0, gate: R, pin: "P$1", pad: K2}
+  BL1:
+    label: "Net-(B0S-P$1)"
+    finger: BL1
+    pads:
+    - {part: B0, gate: S, pin: "P$1", pad: L1}
+  BL2:
+    label: "Net-(B0T-P$1)"
+    finger: BL2
+    pads:
+    - {part: B0, gate: T, pin: "P$1", pad: L2}
+  BM1:
+    label: "Net-(B0U-P$1)"
+    finger: BM1
+    pads:
+    - {part: B0, gate: U, pin: "P$1", pad: M1}
+  BM2:
+    label: "Net-(B0V-P$1)"
+    finger: BM2
+    pads:
+    - {part: B0, gate: V, pin: "P$1", pad: M2}
+  BN1:
+    label: "Net-(B0W-P$1)"
+    finger: BN1
+    pads:
+    - {part: B0, gate: W, pin: "P$1", pad: N1}
+  BN2:
+    label: "Net-(B0X-P$1)"
+    finger: BN2
+    pads:
+    - {part: B0, gate: X, pin: "P$1", pad: N2}
+  BP1:
+    label: "Net-(B0Y-P$1)"
+    finger: BP1
+    pads:
+    - {part: B0, gate: Y, pin: "P$1", pad: P1}
+  BP2:
+    label: "Net-(B0Z-P$1)"
+    finger: BP2
+    pads:
+    - {part: B0, gate: Z, pin: "P$1", pad: P2}
+  BR1:
+    label: "Net-(B0AA-P$1)"
+    finger: BR1
+    pads:
+    - {part: B0, gate: AA, pin: "P$1", pad: R1}
+  BR2:
+    label: "Net-(B0AB-P$1)"
+    finger: BR2
+    pads:
+    - {part: B0, gate: AB, pin: "P$1", pad: R2}
+  BS1:
+    label: "Net-(B0AC-P$1)"
+    finger: BS1
+    pads:
+    - {part: B0, gate: AC, pin: "P$1", pad: S1}
+  BS2:
+    label: "Net-(B0AD-P$1)"
+    finger: BS2
+    pads:
+    - {part: B0, gate: AD, pin: "P$1", pad: S2}
+  BT1:
+    label: "Net-(B0AE-P$1)"
+    finger: BT1
+    pads:
+    - {part: B0, gate: AE, pin: "P$1", pad: T1}
+  BT2:
+    label: "Net-(B0AF-P$1)"
+    finger: BT2
+    pads:
+    - {part: B0, gate: AF, pin: "P$1", pad: T2}
+  BU1:
+    label: "Net-(B0AG-P$1)"
+    finger: BU1
+    pads:
+    - {part: B0, gate: AG, pin: "P$1", pad: U1}
+  BU2:
+    label: "Net-(B0AH-P$1)"
+    finger: BU2
+    pads:
+    - {part: B0, gate: AH, pin: "P$1", pad: U2}
+  BV1:
+    label: "Net-(B0AI-P$1)"
+    finger: BV1
+    pads:
+    - {part: B0, gate: AI, pin: "P$1", pad: V1}
+  BV2:
+    label: "Net-(B0AJ-P$1)"
+    finger: BV2
+    pads:
+    - {part: B0, gate: AJ, pin: "P$1", pad: V2}
+parts:
+components:
+instances: 0
+verified: none
+warnings:
+  - "unmodeled parts: ['A0 (kicad-import/THRU-HOLE2W)', 'B0 (kicad-import/THRU-HOLE2W)']"

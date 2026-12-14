@@ -1,0 +1,76 @@
+module: W021B
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/W/W021/W021B/kicad/W021B.kicad_sch
+source_sha256: c59341cf1d080b9f983b93f8d57e3e88af9b1422ece869b64baee1b5c811d759
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  C2: {rail: GND}
+  D2: {net: "Net-(BRN1-P)", dir: I}
+  E2: {net: "Net-(ORN1-P)", dir: I}
+  F2: {rail: GND}
+  H2: {net: "Net-(GRN1-P)", dir: I}
+  J2: {rail: GND}
+  K2: {net: "Net-(U$2I-1)", dir: I}
+  L2: {rail: GND}
+  M2: {net: "Net-(U$2K-1)", dir: I}
+  N2: {rail: GND}
+  P2: {net: "Net-(BRN2-P)", dir: I}
+  R2: {rail: GND}
+  S2: {net: "Net-(ORN2-P)", dir: I}
+  T2: {net: "Net-(GRN2-P)", dir: I}
+  U2: {rail: GND}
+  V2: {net: "Net-(U$2R-1)", dir: I}
+nets:
+  D2:
+    label: "Net-(BRN1-P)"
+    finger: D2
+    pads:
+    - {part: BRN1, gate: A, pin: "P", pad: P$1}
+  E2:
+    label: "Net-(ORN1-P)"
+    finger: E2
+    pads:
+    - {part: ORN1, gate: A, pin: "P", pad: P$1}
+  H2:
+    label: "Net-(GRN1-P)"
+    finger: H2
+    pads:
+    - {part: GRN1, gate: A, pin: "P", pad: P$1}
+  K2:
+    label: "Net-(U$2I-1)"
+    finger: K2
+    pads:
+    - {part: VIO1, gate: A, pin: "P", pad: P$1}
+  M2:
+    label: "Net-(U$2K-1)"
+    finger: M2
+    pads:
+    - {part: WHT1, gate: A, pin: "P", pad: P$1}
+  P2:
+    label: "Net-(BRN2-P)"
+    finger: P2
+    pads:
+    - {part: BRN2, gate: A, pin: "P", pad: P$1}
+  S2:
+    label: "Net-(ORN2-P)"
+    finger: S2
+    pads:
+    - {part: ORN2, gate: A, pin: "P", pad: P$1}
+  T2:
+    label: "Net-(GRN2-P)"
+    finger: T2
+    pads:
+    - {part: GRN2, gate: A, pin: "P", pad: P$1}
+  V2:
+    label: "Net-(U$2R-1)"
+    finger: V2
+    pads:
+    - {part: VIO2, gate: A, pin: "P", pad: P$1}
+parts:
+components:
+instances: 0
+verified: none
+warnings:
+  - "unmodeled parts: ['BLK1 (kicad-import/PAD-0465)', 'BLK2 (kicad-import/PAD-0465)', 'BLU1 (kicad-import/PAD-0465)', 'BLU2 (kicad-import/PAD-0465)', 'BRN1 (kicad-import/PAD-0465)', 'BRN2 (kicad-import/PAD-0465)', 'GRN1 (kicad-import/PAD-0465)', 'GRN2 (kicad-import/PAD-0465)', 'GRY1 (kicad-import/PAD-0465)', 'GRY2 (kicad-import/PAD-0465)', 'ORN1 (kicad-import/PAD-0465)', 'ORN2 (kicad-import/PAD-0465)', 'RED1 (kicad-import/PAD-0465)', 'RED2 (kicad-import/PAD-0465)', 'VIO1 (kicad-import/PAD-0465)', 'VIO2 (kicad-import/PAD-0465)', 'WHT1 (kicad-import/PAD-0465)', 'YEL1 (kicad-import/PAD-0465)', 'YEL2 (kicad-import/PAD-0465)']"

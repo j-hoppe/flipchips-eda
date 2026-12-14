@@ -1,0 +1,6 @@
+file_or_subdir;timestamp;kind;source;prerequisites
+eagle;2026-11-16T08:47:59;primary;migrate_rev_split.py;
+kicad;2026-12-04T10:57:10;derived;eagle-exhumer 0.9.21 (github.com/z2labs/eagle-exhumer) + kicad-cli 10.0.8 sch export pdf + eagle2kicad outline fix (Edge.Cuts deduplicated and closed);database/M/M206/M206norev/eagle/M206.sch,database/M/M206/M206norev/eagle/M206.brd
+model;2026-12-04T09:10:22;derived;verify_batch.py;
+M206norev.coverage.txt;2026-12-12T00:02:49;derived;module_tests/tools/stuckat.py;database/M/M206/M206norev/model/M206norev.v,database/M/M206/M206norev/model/M206norev.yaml
+M206norev.fctest;2026-12-12T00:02:49;derived;"stuckat2cocotb.py -> lockstep on flipchiptestgen 2026-12-12 00:01, slot A, M206C with both A1 jumpers closed and both K2 jumpers open, zero divergences -> trace2fctest.py; fctrun --dev slot A 2026-12-12 00:02, 76/76 passed";database/M/M206/M206norev/model/M206norev.v,database/M/M206/M206norev/model/M206norev.yaml,database/M/M206/M206norev/kicad/M206.kicad_sch

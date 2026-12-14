@@ -1,0 +1,250 @@
+module: M160C
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M160/M160C/kicad/M160C.kicad_sch
+source_sha256: 179197e4e168d250086bec16f239feb541504af57d6f7a19d624fa8a3c4df06a
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: "Net-(E2A-A)", dir: I}
+  A2: {rail: +5V}
+  B1: {net: "Net-(E2A-B)", dir: I}
+  C1: {net: "Net-(E2A-C)", dir: I}
+  C2: {rail: GND}
+  D1: {net: "Net-(E2A-D)", dir: I}
+  D2: {net: "Net-(E4A-A)", dir: I}
+  E1: {net: "Net-(E1A-I3)", dir: I}
+  E2: {net: "Net-(E4A-B)", dir: I}
+  F1: {net: "Net-(E1A-I4)", dir: I}
+  F2: {net: "Net-(E4A-C)", dir: I}
+  H1: {net: "Net-(E1A-I5)", dir: I}
+  H2: {net: "Net-(E4A-D)", dir: I}
+  J1: {net: "Net-(E1A-I6)", dir: I}
+  J2: {net: "Net-(E3A-I4)", dir: I}
+  K1: {net: "Net-(E1A-I1)", dir: I}
+  K2: {net: "Net-(E3A-I3)", dir: I}
+  L1: {net: "Net-(E1A-I2)", dir: I}
+  L2: {net: "Net-(E3A-I1)", dir: I}
+  M1: {net: "Net-(E2B-A)", dir: I}
+  M2: {net: "Net-(E3A-I2)", dir: I}
+  N1: {net: "Net-(E2B-B)", dir: I}
+  N2: {net: "Net-(E4B-A)", dir: I}
+  P1: {net: "Net-(E2B-C)", dir: I}
+  P2: {net: "Net-(E4B-B)", dir: I}
+  R1: {net: "Net-(E1A-O)", dir: O}
+  R2: {net: "Net-(E4B-C)", dir: I}
+  S1: {net: "Net-(E3B-I1)", dir: I}
+  S2: {net: "Net-(E4B-D)", dir: I}
+  T1: {rail: GND}
+  T2: {net: "Net-(E3A-O)", dir: O}
+  U1: {net: "Net-(E3B-I2)", dir: I}
+  U2: {net: "Net-(E3B-I4)", dir: I}
+  V1: {net: "Net-(E3B-I3)", dir: I}
+  V2: {net: "Net-(E3B-O)", dir: O}
+nets:
+  A1:
+    label: "Net-(E2A-A)"
+    finger: A1
+    pads:
+    - {part: E2, gate: A, pin: "A", pad: 1}
+  B1:
+    label: "Net-(E2A-B)"
+    finger: B1
+    pads:
+    - {part: E2, gate: A, pin: "B", pad: 2}
+  C1:
+    label: "Net-(E2A-C)"
+    finger: C1
+    pads:
+    - {part: E2, gate: A, pin: "C", pad: 3}
+  D1:
+    label: "Net-(E2A-D)"
+    finger: D1
+    pads:
+    - {part: E2, gate: A, pin: "D", pad: 13}
+  D2:
+    label: "Net-(E4A-A)"
+    finger: D2
+    pads:
+    - {part: E4, gate: A, pin: "A", pad: 1}
+  E1:
+    label: "Net-(E1A-I3)"
+    finger: E1
+    pads:
+    - {part: E1, gate: A, pin: "I3", pad: 13}
+  E2:
+    label: "Net-(E4A-B)"
+    finger: E2
+    pads:
+    - {part: E4, gate: A, pin: "B", pad: 2}
+  F1:
+    label: "Net-(E1A-I4)"
+    finger: F1
+    pads:
+    - {part: E1, gate: A, pin: "I4", pad: 1}
+  F2:
+    label: "Net-(E4A-C)"
+    finger: F2
+    pads:
+    - {part: E4, gate: A, pin: "C", pad: 3}
+  H1:
+    label: "Net-(E1A-I5)"
+    finger: H1
+    pads:
+    - {part: E1, gate: A, pin: "I5", pad: 2}
+  H2:
+    label: "Net-(E4A-D)"
+    finger: H2
+    pads:
+    - {part: E4, gate: A, pin: "D", pad: 13}
+  J1:
+    label: "Net-(E1A-I6)"
+    finger: J1
+    pads:
+    - {part: E1, gate: A, pin: "I6", pad: 3}
+  J2:
+    label: "Net-(E3A-I4)"
+    finger: J2
+    pads:
+    - {part: E3, gate: A, pin: "I4", pad: 1}
+  K1:
+    label: "Net-(E1A-I1)"
+    finger: K1
+    pads:
+    - {part: E1, gate: A, pin: "I1", pad: 4}
+  K2:
+    label: "Net-(E3A-I3)"
+    finger: K2
+    pads:
+    - {part: E3, gate: A, pin: "I3", pad: 13}
+  L1:
+    label: "Net-(E1A-I2)"
+    finger: L1
+    pads:
+    - {part: E1, gate: A, pin: "I2", pad: 5}
+  L2:
+    label: "Net-(E3A-I1)"
+    finger: L2
+    pads:
+    - {part: E3, gate: A, pin: "I1", pad: 10}
+  M1:
+    label: "Net-(E2B-A)"
+    finger: M1
+    pads:
+    - {part: E2, gate: B, pin: "A", pad: 4}
+  M2:
+    label: "Net-(E3A-I2)"
+    finger: M2
+    pads:
+    - {part: E3, gate: A, pin: "I2", pad: 9}
+  N1:
+    label: "Net-(E2B-B)"
+    finger: N1
+    pads:
+    - {part: E2, gate: B, pin: "B", pad: 5}
+  N2:
+    label: "Net-(E4B-A)"
+    finger: N2
+    pads:
+    - {part: E4, gate: B, pin: "A", pad: 4}
+  P1:
+    label: "Net-(E2B-C)"
+    finger: P1
+    pads:
+    - {part: E2, gate: B, pin: "C", pad: 6}
+  P2:
+    label: "Net-(E4B-B)"
+    finger: P2
+    pads:
+    - {part: E4, gate: B, pin: "B", pad: 5}
+  R1:
+    label: "Net-(E1A-O)"
+    finger: R1
+    pads:
+    - {part: E1, gate: A, pin: "O", pad: 8}
+  R2:
+    label: "Net-(E4B-C)"
+    finger: R2
+    pads:
+    - {part: E4, gate: B, pin: "C", pad: 6}
+  S1:
+    label: "Net-(E3B-I1)"
+    finger: S1
+    pads:
+    - {part: E3, gate: B, pin: "I1", pad: 2}
+  S2:
+    label: "Net-(E4B-D)"
+    finger: S2
+    pads:
+    - {part: E4, gate: B, pin: "D", pad: 8}
+  T2:
+    label: "Net-(E3A-O)"
+    finger: T2
+    pads:
+    - {part: E3, gate: A, pin: "O", pad: 8}
+  U1:
+    label: "Net-(E3B-I2)"
+    finger: U1
+    pads:
+    - {part: E3, gate: B, pin: "I2", pad: 3}
+  U2:
+    label: "Net-(E3B-I4)"
+    finger: U2
+    pads:
+    - {part: E3, gate: B, pin: "I4", pad: 5}
+  V1:
+    label: "Net-(E3B-I3)"
+    finger: V1
+    pads:
+    - {part: E3, gate: B, pin: "I3", pad: 4}
+  V2:
+    label: "Net-(E3B-O)"
+    finger: V2
+    pads:
+    - {part: E3, gate: B, pin: "O", pad: 6}
+  "Net-(E1A-I10)":
+    expander: {node: "X", hosts: [E1.A], sections: [E2.A, E2.B]}
+    pads:
+    - {part: E1, gate: A, pin: "I10", pad: 11}
+    - {part: E2, gate: B, pin: "X", pad: 10}
+    - {part: E2, gate: A, pin: "X", pad: 11}
+  "Net-(E1A-I9)":
+    expander: {node: "!X", hosts: [E1.A], sections: [E2.A, E2.B]}
+    pads:
+    - {part: E1, gate: A, pin: "I9", pad: 12}
+    - {part: E2, gate: A, pin: "!X", pad: 12}
+    - {part: E2, gate: B, pin: "!X", pad: 9}
+  "Net-(E3A-I5)":
+    expander: {node: "!X", hosts: [E3.A], sections: [E4.A, E4.B]}
+    pads:
+    - {part: E3, gate: A, pin: "I5", pad: 12}
+    - {part: E4, gate: A, pin: "!X", pad: 12}
+    - {part: E4, gate: B, pin: "!X", pad: 9}
+  "Net-(E3A-I6)":
+    expander: {node: "X", hosts: [E3.A], sections: [E4.A, E4.B]}
+    pads:
+    - {part: E3, gate: A, pin: "I6", pad: 11}
+    - {part: E4, gate: B, pin: "X", pad: 10}
+    - {part: E4, gate: A, pin: "X", pad: 11}
+  "+3V":
+    tied: "1"
+    pads:
+    - {part: E2, gate: B, pin: "D", pad: 8}
+    - {part: R1, gate: A, pin: "2", pad: 2}
+    - {part: R2, gate: A, pin: "1", pad: 1}
+parts:
+  E1: {device: 7453, package: DIL14}
+  E2: {device: 7460, package: DIL14}
+  E3: {device: 7450, package: DIL14}
+  E4: {device: 7460, package: DIL14}
+  R1: {device: 6.8K, package: 0207_10}
+  R2: {device: 4.7K, package: 0207_10}
+components:
+  7450: {model: parts/std/7450/7450.v, model_fingerprint: 0f172e6161cd7c1d3fa178f9345f8743cda3af5e825b299aa1423bf3aa777814, digest_sha256: 2a49fd4251ee3cc4daf2e83143f4f624e6681a7af66f1a364187643adb1acc42}
+  7453: {model: parts/std/7453/7453.v, model_fingerprint: 6ff29d1991959ca52982b0dc8670b1cc3adecc199d64683b1961e8b9dea32903, digest_sha256: 37c9f8545acef26495946b5d8f66bb670b20332d9c7f1925979027bdee5eade4}
+  7460: {model: parts/std/7460/7460.v, model_fingerprint: a8141736558395c980736737784b76e4b62019026b6decb65040ea9a42a358be, digest_sha256: b34909115db3d51647dd0164c7312763fcfd8d4b194cfeeac77a01422065fe1e}
+instances: 7
+verified: simulated-vs-tst  # M160.TST, 92 steps, 0 errors, evidence: flipchiptester/kicad2verilog/data/M/M160/M160C/sim.log
+warnings:
+  - "net +3V: undriven -> tied high (TTL floating-input rule)"
+  - "unlabeled internal nets (auto-names; a label would read better): Net-(E1A-I10), Net-(E1A-I9), Net-(E3A-I5), Net-(E3A-I6)"

@@ -1,0 +1,9 @@
+file_or_subdir;timestamp;kind;source;prerequisites
+M204D.TST;2026-12-04T16:58:30;primary;"https://raw.githubusercontent.com/ricomputermuseum/Warrens_Flipchip_Tester/main/tests/M204D.TST (PINS numbering 29,29,30,31 -> 29..32 and duplicate blank line before the direction line corrected 2026-12-04, JH; vector data unchanged)";
+M204D.coverage.txt;2026-12-12T19:54:48;derived;stuckat.py (ATE vector discipline rule 3 since decision 026);database/M/M204/M204D/model/M204D.v,database/M/M204/M204D/model/M204D.yaml,database/M/M204/M204D/kicad/M204D.kicad_sch
+M204D.fctest;2026-12-12T19:54:48;derived;"stuckat2cocotb.py -> cocotb_diag lockstep on flipchiptestgen 2026-12-12 (model with the master-slave 7472 cell, decision 026 D5), PCB 2.0 slot A, specimen 2 (cleaned fingers), 0 divergences, fctest_lint clean -> trace2fctest.py (first filing; the 2026-12-11 generation diverged on hardware)";database/M/M204/M204D/model/M204D.v,database/M/M204/M204D/model/M204D.yaml,database/M/M204/M204D/kicad/M204D.kicad_sch
+eagle;2026-11-16T08:47:59;primary;migrate_rev_split.py;
+kicad;2026-12-04T10:57:10;derived;eagle-exhumer 0.9.21 (github.com/z2labs/eagle-exhumer) + kicad-cli 10.0.8 sch export pdf + eagle2kicad outline fix (Edge.Cuts deduplicated and closed);database/M/M204/M204D/eagle/M204D.sch,database/M/M204/M204D/eagle/M204D.brd
+model;2026-12-04T16:51:05;derived;verify_batch.py;
+so-much-stuff-M204Dback.jpg;2026-10-31T08:45:50;primary;https://so-much-stuff.com/pdp8/trunk/Eagle/projects/DEC/Mxxx/M204/M204Dback.jpg;
+so-much-stuff-M204Dfront.jpg;2026-10-31T08:45:50;primary;https://so-much-stuff.com/pdp8/trunk/Eagle/projects/DEC/Mxxx/M204/M204Dfront.jpg;

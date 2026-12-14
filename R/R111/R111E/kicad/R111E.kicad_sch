@@ -1,0 +1,10431 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e3df9df0-d485-414c-acb4-a14cb4030439")
+	(paper "User" 297.0022 223.5708)
+	(lib_symbols
+		(symbol "R111E-eagle-import:+10V"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#SUPPLY"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at -2.54 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SUPPLY SYMBOL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+10V_1_0"
+				(polyline
+					(pts
+						(xy -0.635 1.27)
+						(xy 0.635 1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.635)
+						(xy 0 1.905)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "+10V"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:-15V"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#SUPPLY"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at -3.175 -4.699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SUPPLY SYMBOL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "-15V_1_0"
+				(polyline
+					(pts
+						(xy -0.635 -1.27)
+						(xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "-15V"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:1N4148DO35-10"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 0.4826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 2.54 -2.3114 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "R111E-import-fps:DO35-10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DIODE\n\nhigh speed (Philips)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1N4148DO35-10_1_0"
+				(polyline
+					(pts
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27)
+						(xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27)
+						(xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "SpiceOrder 1"
+					(at -2.54 0 0)
+					(effects
+						(font
+							(size 0.4064 0.3454)
+						)
+					)
+				)
+				(text "SpiceOrder 2"
+					(at 2.54 0 0)
+					(effects
+						(font
+							(size 0.4064 0.3454)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "C"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:2N3637"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at -10.16 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at -10.16 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "R111E-import-fps:TO39"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PNP Transistror"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2N3637_1_0"
+				(rectangle
+					(start -0.254 -2.54)
+					(end 0.508 2.54)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.516 1.478)
+						(xy 2.086 1.678)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.651)
+						(xy 1.778 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 1.905)
+						(xy 1.524 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 2.413)
+						(xy 0.762 1.651)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 2.159)
+						(xy 1.143 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.578 2.594)
+						(xy 0.516 1.478)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.778)
+						(xy 1.524 2.159)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.778)
+						(xy 1.524 2.413)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.086 1.678)
+						(xy 1.578 2.594)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 1.808 2.124)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 0.508 -1.524)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:C-US150-054X183"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 1.016 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 1.016 -4.191 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "R111E-import-fps:C150-054X183"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CAPACITOR, American symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C-US150-054X183_1_0"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1)
+					(mid 1.3158 -1.2195)
+					(end 2.4892 -1.8541)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.4668 -1.8504)
+					(mid -1.302 -1.2303)
+					(end 0 -1.0161)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.016)
+						(xy 0 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:EDGE-1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "R111E-import-fps:EDGE-CON1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single-Sided DEC Edge Connector -- (side 2)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "EDGE-1_1_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_2_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_3_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "C2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_4_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "D2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_5_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "E2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_6_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "F2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_7_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "H2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_8_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "J2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_9_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "K2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_10_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "L2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_11_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "M2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_12_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "N2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_13_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "P2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_14_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "R2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_15_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_16_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "T2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_17_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "U2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EDGE-1_18_0"
+				(rectangle
+					(start -5.08 -1.27)
+					(end -2.54 1.27)
+					(stroke
+						(width -0.0001)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 0 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "V2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:GND"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#SUPPLY"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at -1.905 -3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SUPPLY SYMBOL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_1_0"
+				(polyline
+					(pts
+						(xy -1.27 0)
+						(xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27)
+						(xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:LETTER_L"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FRAME"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "FRAME\n\nLETTER landscape"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LAST_DATE_TIME" ""
+				(at 12.7 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 2.54 2.159)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "SHEET" ""
+				(at 86.36 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 2.54 2.159)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "DRAWING_NAME" ""
+				(at 17.78 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 2.54 2.159)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LETTER_L_1_0"
+				(polyline
+					(pts
+						(xy 0 185.42)
+						(xy 248.92 185.42)
+						(xy 248.92 0)
+						(xy 0 0)
+						(xy 0 185.42)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LETTER_L_2_0"
+				(polyline
+					(pts
+						(xy 0 22.86)
+						(xy 0 35.56)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 22.86)
+						(xy 101.6 22.86)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 15.24)
+						(xy 0 22.86)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08)
+						(xy 0 15.24)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08)
+						(xy 71.12 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 71.12 0)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 71.12 5.08)
+						(xy 71.12 0)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 71.12 5.08)
+						(xy 87.63 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 71.12 0)
+						(xy 101.6 0)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 87.63 15.24)
+						(xy 0 15.24)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 87.63 15.24)
+						(xy 87.63 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 87.63 5.08)
+						(xy 101.6 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 35.56)
+						(xy 0 35.56)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 35.56)
+						(xy 101.6 22.86)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 22.86)
+						(xy 101.6 15.24)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 15.24)
+						(xy 87.63 15.24)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 15.24)
+						(xy 101.6 5.08)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 101.6 5.08)
+						(xy 101.6 0)
+					)
+					(stroke
+						(width 0.1016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "TITLE:"
+					(at 1.27 19.05 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "Document Number:"
+					(at 1.27 11.43 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "Date:"
+					(at 1.27 1.27 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "Sheet:"
+					(at 72.39 1.27 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+				(text "REV:"
+					(at 88.9 11.43 0)
+					(effects
+						(font
+							(size 2.54 2.159)
+						)
+						(justify left bottom)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:OUTLINE-SINGLE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "R111E-import-fps:SINGLE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Board outlines for DEC boards."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R111E-eagle-import:R-US_0207/10"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -3.81 1.4986 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at -3.81 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "R111E-import-fps:0207_10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RESISTOR, American symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R-US_0207/10_1_0"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy -2.159 1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 1.016)
+						(xy -1.524 -1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -1.016)
+						(xy -0.889 1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.889 1.016)
+						(xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -1.016)
+						(xy 0.381 1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.381 1.016)
+						(xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.016)
+						(xy 1.651 1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 1.016)
+						(xy 2.286 -1.016)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.016)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "F"
+		(exclude_from_sim no)
+		(at 264.16 195.58 0)
+		(effects
+			(font
+				(size 2.54 2.159)
+			)
+			(justify left bottom)
+		)
+		(uuid "4913b85b-d606-47a1-9796-4507eac3c4d8")
+	)
+	(text "B-CS-R111-0-1"
+		(exclude_from_sim no)
+		(at 187.96 195.58 0)
+		(effects
+			(font
+				(size 2.54 2.159)
+			)
+			(justify left bottom)
+		)
+		(uuid "514f7b46-8909-4973-b246-38c6a736daba")
+	)
+	(text "-3V Reference"
+		(exclude_from_sim no)
+		(at 243.84 114.3 0)
+		(effects
+			(font
+				(size 1.778 1.5113)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5e11e40-32fc-4f27-beb1-33010bde4f1a")
+	)
+	(text "Diode Gate R111"
+		(exclude_from_sim no)
+		(at 187.96 175.26 0)
+		(effects
+			(font
+				(size 2.54 2.159)
+			)
+			(justify left bottom)
+		)
+		(uuid "e210cd70-a757-4703-a50d-b6df537eb118")
+	)
+	(junction
+		(at 73.66 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12c222ca-cba2-49b4-964f-bbbbbc2d8fe8")
+	)
+	(junction
+		(at 101.6 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21dcd9d1-a22f-48d5-bf46-19c0fc8e4360")
+	)
+	(junction
+		(at 129.54 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "432de927-eb70-4140-8827-a093b284116f")
+	)
+	(junction
+		(at 73.66 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "531c0cb6-6a32-4630-be72-cc4ddda488e3")
+	)
+	(junction
+		(at 101.6 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6a5aea32-2172-475b-85cb-9f48069a99e5")
+	)
+	(junction
+		(at 251.46 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b59a982-507b-4801-b911-dc1c09dab9a6")
+	)
+	(junction
+		(at 73.66 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b65e440-e198-46ea-8556-3b755f94b9f4")
+	)
+	(junction
+		(at 101.6 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86c9e19f-e13d-45b8-ae5c-fac0828f5a69")
+	)
+	(junction
+		(at 251.46 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9018b6be-6db8-4ba3-ba2b-eb7979bafeab")
+	)
+	(junction
+		(at 129.54 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91097689-2cbd-46ce-bf72-59741f917c40")
+	)
+	(junction
+		(at 73.66 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b40ef60d-13a1-4061-a706-c9caf6fe8cf5")
+	)
+	(junction
+		(at 73.66 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de989dc7-fb50-4aa0-aab1-d57defd65ffb")
+	)
+	(junction
+		(at 73.66 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebd421c5-67d0-406e-aac5-c5701d1915ba")
+	)
+	(junction
+		(at 129.54 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed498779-fcc3-4033-95b0-48ec4ab1c36b")
+	)
+	(junction
+		(at 238.76 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fab1b5b5-cfdc-42cc-a304-c61ec2cc15db")
+	)
+	(wire
+		(pts
+			(xy 58.42 27.94)
+			(xy 73.66 27.94)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "00007bc7-c37e-476c-ac0a-3a5ce0c1d18e")
+	)
+	(wire
+		(pts
+			(xy 129.54 58.42)
+			(xy 129.54 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "01c27355-070c-4ac5-a747-d084d0262c45")
+	)
+	(wire
+		(pts
+			(xy 134.62 40.64)
+			(xy 124.46 40.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "038242a6-ed86-48e7-b25a-b3e3e0c4b146")
+	)
+	(wire
+		(pts
+			(xy 134.62 147.32)
+			(xy 124.46 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "08332c97-2c04-4d09-8414-d933b0383751")
+	)
+	(wire
+		(pts
+			(xy 81.28 43.18)
+			(xy 73.66 43.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0fdc89b3-c87a-4deb-bd82-6149bf14392e")
+	)
+	(wire
+		(pts
+			(xy 101.6 149.86)
+			(xy 101.6 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "11cb09bc-bf21-4938-abd5-a17da20f0e93")
+	)
+	(wire
+		(pts
+			(xy 73.66 27.94)
+			(xy 73.66 35.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "13bd907f-9efa-4b5e-ab81-2da3f1d3377e")
+	)
+	(wire
+		(pts
+			(xy 73.66 43.18)
+			(xy 63.5 43.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "141d56dd-7d5b-42e5-8e59-42a95364fac4")
+	)
+	(wire
+		(pts
+			(xy 73.66 142.24)
+			(xy 73.66 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "148aebc6-3c5d-4db8-b0bc-2230353a2602")
+	)
+	(wire
+		(pts
+			(xy 124.46 101.6)
+			(xy 119.38 101.6)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1726944f-cab4-490b-8ba4-3e98a6a9e790")
+	)
+	(wire
+		(pts
+			(xy 129.54 111.76)
+			(xy 129.54 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "188dc2b8-0074-4a13-8faf-9f779239565d")
+	)
+	(wire
+		(pts
+			(xy 63.5 142.24)
+			(xy 73.66 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1a78d32f-4d34-49bf-9fb0-f9725067d706")
+	)
+	(wire
+		(pts
+			(xy 73.66 50.8)
+			(xy 73.66 43.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1e871756-80d4-4be1-8fc0-eb9ab7966573")
+	)
+	(wire
+		(pts
+			(xy 119.38 50.8)
+			(xy 119.38 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1f461fed-a46c-435c-a1ec-a4ee3d03e066")
+	)
+	(wire
+		(pts
+			(xy 119.38 139.7)
+			(xy 119.38 144.78)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "230c16a2-3f86-4225-b7dc-1981b53703e0")
+	)
+	(wire
+		(pts
+			(xy 124.46 86.36)
+			(xy 119.38 86.36)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "287bceae-3705-466f-b73b-5eed420bb925")
+	)
+	(wire
+		(pts
+			(xy 124.46 93.98)
+			(xy 124.46 101.6)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2a7cf9d5-3e6e-453e-aa6a-c16007d19bf6")
+	)
+	(wire
+		(pts
+			(xy 81.28 96.52)
+			(xy 73.66 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2c34940f-f13c-4ee6-b93c-c864cd68f350")
+	)
+	(wire
+		(pts
+			(xy 119.38 157.48)
+			(xy 119.38 160.02)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2c454e21-082e-4588-b7d4-ec055f7745de")
+	)
+	(wire
+		(pts
+			(xy 129.54 157.48)
+			(xy 134.62 157.48)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2f45c5a1-072c-4918-96d8-1b165b79c03c")
+	)
+	(wire
+		(pts
+			(xy 73.66 35.56)
+			(xy 73.66 43.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "36031f0f-1ea1-4be1-9adb-5d10423aa329")
+	)
+	(wire
+		(pts
+			(xy 238.76 35.56)
+			(xy 238.76 60.96)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "39ea7c6e-7d9a-43fe-ae6c-517666c5bfc8")
+	)
+	(wire
+		(pts
+			(xy 220.98 71.12)
+			(xy 238.76 71.12)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3dab7ab4-1ce3-45ee-b4d6-c6dc312b6100")
+	)
+	(wire
+		(pts
+			(xy 129.54 104.14)
+			(xy 119.38 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3ff680b0-3eb1-49ab-ab73-9aea8afd7dc2")
+	)
+	(wire
+		(pts
+			(xy 114.3 43.18)
+			(xy 101.6 43.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "485ceeeb-44f0-42ec-b2d4-f2b18a1e9fea")
+	)
+	(wire
+		(pts
+			(xy 73.66 101.6)
+			(xy 73.66 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "494acae8-6a26-41f1-b232-251ded21612f")
+	)
+	(wire
+		(pts
+			(xy 73.66 81.28)
+			(xy 73.66 88.9)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4da3970f-1be1-4f85-846f-d916dcd9036d")
+	)
+	(wire
+		(pts
+			(xy 86.36 43.18)
+			(xy 93.98 43.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5308b0c1-2ba4-41f5-a4e9-f3b7a75fbe8c")
+	)
+	(wire
+		(pts
+			(xy 73.66 88.9)
+			(xy 73.66 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5366240c-e89b-4440-a876-834023910701")
+	)
+	(wire
+		(pts
+			(xy 114.3 96.52)
+			(xy 101.6 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5404310e-519f-47b3-91e2-d786e91a78a3")
+	)
+	(wire
+		(pts
+			(xy 119.38 33.02)
+			(xy 119.38 38.1)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "55d17b4b-8f16-41c3-8281-bbb6ae603bee")
+	)
+	(wire
+		(pts
+			(xy 124.46 58.42)
+			(xy 129.54 58.42)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "562ee351-4b9b-4cd6-844f-82f6ff51bf56")
+	)
+	(wire
+		(pts
+			(xy 124.46 111.76)
+			(xy 129.54 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5773be27-b2a8-454c-8d5c-d8e5c01d4463")
+	)
+	(wire
+		(pts
+			(xy 261.62 91.44)
+			(xy 251.46 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "57b15989-c769-458a-96d3-efa262ca7a34")
+	)
+	(wire
+		(pts
+			(xy 251.46 91.44)
+			(xy 238.76 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "597afd8f-3a70-475a-aa97-426cd5375d3f")
+	)
+	(wire
+		(pts
+			(xy 238.76 71.12)
+			(xy 238.76 68.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5f3cbc38-8528-4fdf-bfdf-75674613966b")
+	)
+	(wire
+		(pts
+			(xy 259.08 35.56)
+			(xy 251.46 35.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "61511c68-cbcc-4ab3-9155-30a9603bff8e")
+	)
+	(wire
+		(pts
+			(xy 101.6 149.86)
+			(xy 99.06 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "69a734f4-39e9-4c7c-a44f-190a26a7efa7")
+	)
+	(wire
+		(pts
+			(xy 63.5 88.9)
+			(xy 73.66 88.9)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "6a79c302-d5be-4ac8-a9bd-a75c008bc36e")
+	)
+	(wire
+		(pts
+			(xy 129.54 165.1)
+			(xy 129.54 162.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7043c0c0-b57e-4286-b784-38a90abac834")
+	)
+	(wire
+		(pts
+			(xy 81.28 149.86)
+			(xy 73.66 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "73c3aeca-d1aa-4d84-aef0-eaa30ef51f4e")
+	)
+	(wire
+		(pts
+			(xy 124.46 147.32)
+			(xy 124.46 154.94)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "742ac278-82d9-4397-851c-87dd6f8adb4a")
+	)
+	(wire
+		(pts
+			(xy 63.5 35.56)
+			(xy 73.66 35.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7895577b-ce8a-4324-9bad-d250c95a9039")
+	)
+	(wire
+		(pts
+			(xy 101.6 96.52)
+			(xy 101.6 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "78bd4dbd-2f0d-4be8-9f2a-c6b910f34faa")
+	)
+	(wire
+		(pts
+			(xy 251.46 35.56)
+			(xy 238.76 35.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "791abfb3-5250-4814-a0f0-7c7ad612442d")
+	)
+	(wire
+		(pts
+			(xy 124.46 165.1)
+			(xy 129.54 165.1)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "79bafb64-abf1-4469-9f0c-e5597d7e66c6")
+	)
+	(wire
+		(pts
+			(xy 251.46 71.12)
+			(xy 251.46 78.74)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "81848e2f-4f55-47fa-b317-9b793cbc0e6d")
+	)
+	(wire
+		(pts
+			(xy 124.46 40.64)
+			(xy 124.46 48.26)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "81cdddb4-be6d-4249-ae76-48fa4911d35e")
+	)
+	(wire
+		(pts
+			(xy 124.46 154.94)
+			(xy 119.38 154.94)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "823e8a1b-0401-43e8-ada0-afac65bac4e3")
+	)
+	(wire
+		(pts
+			(xy 86.36 96.52)
+			(xy 93.98 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "876366c8-f450-4bde-a179-815b7138a9ee")
+	)
+	(wire
+		(pts
+			(xy 73.66 149.86)
+			(xy 63.5 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8c2ea2d0-01ef-4147-b088-52b8539b456b")
+	)
+	(wire
+		(pts
+			(xy 238.76 91.44)
+			(xy 238.76 71.12)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "96a1131f-f4dc-4364-a516-bf0278253bdf")
+	)
+	(wire
+		(pts
+			(xy 58.42 134.62)
+			(xy 73.66 134.62)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9ed1e83e-03da-4237-b194-5f90a6a40502")
+	)
+	(wire
+		(pts
+			(xy 119.38 50.8)
+			(xy 129.54 50.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a28ab8c1-bc0f-40b4-8434-839c9ad4db4d")
+	)
+	(wire
+		(pts
+			(xy 134.62 93.98)
+			(xy 124.46 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a3163d05-1f09-4e09-a187-98f8f5887a52")
+	)
+	(wire
+		(pts
+			(xy 119.38 104.14)
+			(xy 119.38 106.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a479e5a9-2cf6-4405-bfde-dad8e847af61")
+	)
+	(wire
+		(pts
+			(xy 114.3 149.86)
+			(xy 101.6 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a60c8bed-4dc3-4f86-8cab-c5518aa5f1ce")
+	)
+	(wire
+		(pts
+			(xy 243.84 139.7)
+			(xy 251.46 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ae7110c1-753e-4bbb-941d-236b54c30a56")
+	)
+	(wire
+		(pts
+			(xy 101.6 43.18)
+			(xy 99.06 43.18)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b2a62a87-967a-49f6-b716-d7b9f3961d36")
+	)
+	(wire
+		(pts
+			(xy 251.46 83.82)
+			(xy 251.46 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b77daf3b-7325-4113-a602-bad1e028d65b")
+	)
+	(wire
+		(pts
+			(xy 58.42 81.28)
+			(xy 73.66 81.28)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "bb813743-5ed3-4996-a829-aac67adef9be")
+	)
+	(wire
+		(pts
+			(xy 124.46 33.02)
+			(xy 119.38 33.02)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c870f2a8-029f-4baf-b1cd-5f8d487758d0")
+	)
+	(wire
+		(pts
+			(xy 119.38 86.36)
+			(xy 119.38 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "caf2045b-42c7-4daa-998b-34814ef1dc10")
+	)
+	(wire
+		(pts
+			(xy 101.6 96.52)
+			(xy 99.06 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "cd7a22d6-093b-4a1a-9c45-847d19d5b140")
+	)
+	(wire
+		(pts
+			(xy 251.46 58.42)
+			(xy 251.46 66.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d4e2709f-aeed-4bc6-84cf-afeff588c0b2")
+	)
+	(wire
+		(pts
+			(xy 86.36 149.86)
+			(xy 93.98 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d8d766fc-abc7-45ae-9c3b-f7c2412e95bf")
+	)
+	(wire
+		(pts
+			(xy 101.6 43.18)
+			(xy 101.6 40.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "da95cb05-916f-4d92-a133-0c18ed450468")
+	)
+	(wire
+		(pts
+			(xy 73.66 134.62)
+			(xy 73.66 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "df5d6f8f-4b30-4694-9ca0-3e22aface68e")
+	)
+	(wire
+		(pts
+			(xy 124.46 48.26)
+			(xy 119.38 48.26)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e82cf212-9c6d-4740-99b7-72f7656eb353")
+	)
+	(wire
+		(pts
+			(xy 134.62 50.8)
+			(xy 129.54 50.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e8b8128a-c2de-433d-9213-db2107225590")
+	)
+	(wire
+		(pts
+			(xy 73.66 96.52)
+			(xy 63.5 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ef40173b-0ba8-4641-abad-6dd410c6999e")
+	)
+	(wire
+		(pts
+			(xy 73.66 154.94)
+			(xy 73.66 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f1be4053-cb38-4bae-98c9-0d662f4436d7")
+	)
+	(wire
+		(pts
+			(xy 251.46 35.56)
+			(xy 251.46 40.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f2be8f85-b0ff-414d-a945-98178cfa86ea")
+	)
+	(wire
+		(pts
+			(xy 251.46 45.72)
+			(xy 251.46 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f3e74b85-0d0b-4b55-b10d-ed2ae1b9a342")
+	)
+	(wire
+		(pts
+			(xy 124.46 139.7)
+			(xy 119.38 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f4f8083f-42a2-47d0-b05e-d2b43194ada1")
+	)
+	(wire
+		(pts
+			(xy 119.38 157.48)
+			(xy 129.54 157.48)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f76b7a4b-f45c-4932-b952-018477ec69e2")
+	)
+	(wire
+		(pts
+			(xy 129.54 104.14)
+			(xy 134.62 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fb04cc61-7896-45e5-a621-978b7eea5017")
+	)
+	(global_label "-3V"
+		(shape bidirectional)
+		(at 124.46 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "20f240f9-f1d0-4479-8cb8-78d431f2ec8d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.2672 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "-3V"
+		(shape bidirectional)
+		(at 124.46 165.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "2c612f15-7072-4f1e-8a59-6a821ba40ca5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.2672 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "-3V"
+		(shape bidirectional)
+		(at 124.46 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "87480bbe-95c7-4523-bc00-62e725846818")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.2672 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "-3V"
+		(shape bidirectional)
+		(at 220.98 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "f26e02c3-6858-42dd-99f6-35340f95efdb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.7872 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "-3V"
+		(shape bidirectional)
+		(at 261.62 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "fbff583d-b073-4f45-be67-eca2ea32b03c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.427 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 241.3 147.32 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0313f321-54b6-4377-b2f5-efff814ef898")
+		(property "Reference" "U$2"
+			(at 241.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 241.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 241.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "D2"
+			(uuid "bdd63c0f-8d87-42d1-bec2-ed135a54facd")
+		)
+		(pin "L2"
+			(uuid "ca3a585b-51c6-4a48-9257-7b12b0ddfe7c")
+		)
+		(pin "A2"
+			(uuid "dd7c7a5f-af14-41b1-9604-250e918240c8")
+		)
+		(pin "H2"
+			(uuid "9a12fe80-c2c1-4f9c-92b2-703f12599b6e")
+		)
+		(pin "F2"
+			(uuid "f459378c-1511-469e-a768-2fdc49b1866f")
+		)
+		(pin "E2"
+			(uuid "ad8d15c3-198b-4d61-bd2f-9c8944f16d94")
+		)
+		(pin "C2"
+			(uuid "6bffb730-49d1-4e2f-b493-b203972d0d9b")
+		)
+		(pin "K2"
+			(uuid "c0e5dbc4-59c9-463f-9bc1-abe875cfd73e")
+		)
+		(pin "J2"
+			(uuid "eaa23055-701e-4fd0-979e-35a889964cee")
+		)
+		(pin "B2"
+			(uuid "888f5d75-2d92-41f5-bb5e-6456c436d8ef")
+		)
+		(pin "N2"
+			(uuid "f39dec05-97dd-4c06-a489-343bc0cceeb9")
+		)
+		(pin "R2"
+			(uuid "a9430adb-2355-4196-83d0-b183a1c30a22")
+		)
+		(pin "M2"
+			(uuid "3d335d69-0439-407f-abed-8242f4f7eec0")
+		)
+		(pin "T2"
+			(uuid "6dbd23de-65d9-4f60-ae82-b7f060244daa")
+		)
+		(pin "S2"
+			(uuid "46bd13b0-9e9d-4a09-bd43-3124880f4be6")
+		)
+		(pin "P2"
+			(uuid "47aa9f16-8d8b-4f37-a14f-b7fd30dbfcfc")
+		)
+		(pin "V2"
+			(uuid "571c1b86-f243-47b6-9d12-9e076c09c296")
+		)
+		(pin "U2"
+			(uuid "2001090a-9f21-46b5-ab30-b18557e4ed6b")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 251.46 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0940fca2-9484-41c4-9710-3ffb19ce69f4")
+		(property "Reference" "D18"
+			(at 251.9426 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 249.1486 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 251.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "758daea9-9803-4b85-a0a7-4dcd364d1c41")
+		)
+		(pin "A"
+			(uuid "ab585bb5-c179-4d80-83ca-b9fd2017f99c")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 81.28 0)
+		(unit 11)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16bc5a92-091b-4185-8b48-131796635c12")
+		(property "Reference" "U$2"
+			(at 55.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C2"
+			(uuid "333a1031-1062-4dba-bfa3-c9d55a1c9664")
+		)
+		(pin "F2"
+			(uuid "8b1c78b4-9ea4-4d29-a35e-768112798730")
+		)
+		(pin "D2"
+			(uuid "d8a9e713-cbe7-41f9-aef7-8e4b5b3f9cf9")
+		)
+		(pin "V2"
+			(uuid "fd0ed9f1-c1f2-4282-b109-27bf265aa0ae")
+		)
+		(pin "B2"
+			(uuid "437da864-8feb-42fa-9c07-68cb40cc58b9")
+		)
+		(pin "N2"
+			(uuid "b622be7f-12cf-48af-b009-5fa443195a49")
+		)
+		(pin "T2"
+			(uuid "3274e20e-d57a-4a7a-8961-ade9dca9774d")
+		)
+		(pin "P2"
+			(uuid "93c6af8b-20e1-49af-ac52-a1a7266a15e6")
+		)
+		(pin "K2"
+			(uuid "edec0f64-8cd7-4d10-ae6a-9603c398e48c")
+		)
+		(pin "A2"
+			(uuid "21188c1f-5a58-40b1-a005-a6a8a619dc30")
+		)
+		(pin "L2"
+			(uuid "3e213fda-f968-4ec7-8689-8f817a1faf8c")
+		)
+		(pin "M2"
+			(uuid "f8e2a8a1-0836-4128-9fa8-68c097aad24c")
+		)
+		(pin "J2"
+			(uuid "dddc5f4c-3c85-4617-a417-29c7f62d54bb")
+		)
+		(pin "R2"
+			(uuid "126d1d06-d8a4-4e35-ac02-6e5f6fb7204b")
+		)
+		(pin "H2"
+			(uuid "1c41e520-1b4c-4791-8fa7-1a826e1db1e6")
+		)
+		(pin "U2"
+			(uuid "e95674d5-1e72-4c60-b8b7-a60fe6e27baf")
+		)
+		(pin "S2"
+			(uuid "40fdff11-6990-4049-8449-72a3356c38a8")
+		)
+		(pin "E2"
+			(uuid "ef7073a9-f3c8-464d-9f58-b466ccfcc545")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 11)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 119.38 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17e94d02-a95e-4d11-9fb6-bef42ed3d282")
+		(property "Reference" "R6"
+			(at 117.8814 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "7.5K"
+			(at 122.682 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 119.38 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "497be34f-0d88-4a14-9c0a-14d0b70c5938")
+		)
+		(pin "1"
+			(uuid "bfd541b0-0bb1-49e7-9eb2-fe012745ba92")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 129.54 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17ec3b06-3775-4a71-8c9f-0e1dc68ed081")
+		(property "Reference" "D10"
+			(at 129.0574 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 131.8514 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 129.54 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "2ef891a4-d43f-4e59-b7ab-564dd8ed4496")
+		)
+		(pin "C"
+			(uuid "a997a97c-1fa3-45f4-b499-5e51cf9eeb23")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 137.16 50.8 180)
+		(unit 8)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c006a8a-48b1-4bbb-93b0-89ab605b1ba6")
+		(property "Reference" "U$2"
+			(at 137.16 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 137.16 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 137.16 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C2"
+			(uuid "1e8fc8f3-b59f-48ec-bc3f-0a2ee4846d5a")
+		)
+		(pin "A2"
+			(uuid "882980eb-3404-44c6-a361-0f3442f09f17")
+		)
+		(pin "V2"
+			(uuid "aa5c76a6-c1fb-4711-b099-5e063ff533d5")
+		)
+		(pin "S2"
+			(uuid "8bdd4a7b-1939-4d61-8b22-5eaebe6b5b40")
+		)
+		(pin "H2"
+			(uuid "85946ebf-ed69-4e71-9da8-9a2d699c4cec")
+		)
+		(pin "U2"
+			(uuid "9e4cbb6d-1865-43dd-ba79-a11b8237a101")
+		)
+		(pin "B2"
+			(uuid "1363c77f-ced2-45b8-8f57-2618c73f225d")
+		)
+		(pin "M2"
+			(uuid "e819ebb7-70ae-4292-b48f-8322b7d94ca6")
+		)
+		(pin "J2"
+			(uuid "f68514a8-4ad9-41c6-b4db-ab8e2d1254db")
+		)
+		(pin "D2"
+			(uuid "e5926afc-e693-429d-b24f-1c345ef64b83")
+		)
+		(pin "R2"
+			(uuid "515561e7-bd2d-4e8e-9e4f-0dc1089c4a37")
+		)
+		(pin "K2"
+			(uuid "8b43c89a-3ea2-421e-bb46-758ce615f3a7")
+		)
+		(pin "N2"
+			(uuid "c0a81f56-d59a-4d07-8248-e9e6d380bf3b")
+		)
+		(pin "F2"
+			(uuid "fd55f969-2d3b-4e88-9662-dde6c1529950")
+		)
+		(pin "E2"
+			(uuid "aedacb95-b2dd-4957-a921-713ad0e46a11")
+		)
+		(pin "T2"
+			(uuid "94e122d6-388d-49d2-95f3-3741e5c0c281")
+		)
+		(pin "L2"
+			(uuid "d01aa7bd-e091-4a4b-8569-f5802828897a")
+		)
+		(pin "P2"
+			(uuid "64579420-74fa-4e90-b7e1-e9e7889084ae")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 8)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 96.52 96.52 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "220cee84-80f1-4dd8-af83-6aced27ad9bf")
+		(property "Reference" "D9"
+			(at 93.98 96.0374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 93.98 98.8314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "0c838f57-7560-43ff-a27b-93c3526677f1")
+		)
+		(pin "C"
+			(uuid "fb992ede-68b4-454d-b6fc-51729703e617")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 96.52 43.18 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ba02f54-7a30-476f-be77-cca4e756fc57")
+		(property "Reference" "D4"
+			(at 93.98 42.6974 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 93.98 45.4914 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 96.52 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "6ffca2e4-4217-4eff-bc7c-21fd5a22baa4")
+		)
+		(pin "A"
+			(uuid "a3507f2d-9477-4d26-9f4d-4a2281cc16c2")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 83.82 96.52 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e2b92e4-7773-48d3-be64-2cfc67f8800a")
+		(property "Reference" "D8"
+			(at 81.28 96.0374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 81.28 98.8314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 83.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "d4c62f20-2867-41b8-8383-e2263983c928")
+		)
+		(pin "A"
+			(uuid "4cad15ef-7131-4737-8298-683bb753f2d5")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:C-US150-054X183")
+		(at 238.76 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "412c7f06-44c8-49c8-bc67-f12f34414c03")
+		(property "Reference" "C1"
+			(at 239.776 62.865 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" ".01uf"
+			(at 239.776 67.691 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:C150-054X183"
+			(at 238.76 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9d06a7f2-5920-44ed-873f-b11b67c93cbf")
+		)
+		(pin "1"
+			(uuid "b971bd20-199f-497e-a679-b964d80c2060")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:GND")
+		(at 251.46 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41954aca-6ad9-4ea1-b41e-64ff90e23a81")
+		(property "Reference" "#V33"
+			(at 251.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 249.555 145.415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27a833f2-4d5a-4663-893e-38ebd2182e3a")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 251.46 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e12dd52-b7c7-497f-abe4-f3ba2770e021")
+		(property "Reference" "#FLG03"
+			(at 251.46 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 251.46 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 251.46 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "810abb03-568e-44da-82dd-f80804152cc5")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 119.38 165.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4407f0ce-182b-4ed8-bca3-cd41a4ab4143")
+		(property "Reference" "R9"
+			(at 117.8814 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "7.5K"
+			(at 122.682 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d120f686-80e7-435c-b684-91779002efe4")
+		)
+		(pin "2"
+			(uuid "2185e110-6e48-44c9-8b74-d3efd947d7a0")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 101.6 35.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46dd810b-84b9-4d65-960b-84a4145ea691")
+		(property "Reference" "R2"
+			(at 100.1014 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100K"
+			(at 104.902 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 101.6 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "543e31db-a2ff-406b-8360-74ec6bb1f3a2")
+		)
+		(pin "2"
+			(uuid "b7f85875-3590-4c31-871e-fca9e4bb365b")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:-15V")
+		(at 119.38 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46e0240e-93b8-4b7e-b380-afbb7f9c2ee4")
+		(property "Reference" "#V9"
+			(at 119.38 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 116.205 70.739 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "956b3a81-1c62-4cc8-bdf3-dcd55b7e97f7")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 119.38 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c7fdf0c4-e9e6-41cb-ba0f-fdd4ac52a241")
+		(property "Reference" "#FLG02"
+			(at 119.38 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 119.38 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 119.38 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8b316dd4-5385-4260-9e3d-3ade9611bccb")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 60.96 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "483236e3-2b24-427e-b628-c1d558888274")
+		(property "Reference" "D7"
+			(at 63.5 88.4174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 63.5 91.2114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 60.96 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "eebeb5e2-acfa-4e38-993d-a4a1adc42675")
+		)
+		(pin "A"
+			(uuid "147fe1f5-6986-4383-8a7e-94a335170da0")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 251.46 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b5bd047-dc4b-44a8-b95b-0f5ebb047415")
+		(property "Reference" "D16"
+			(at 251.9426 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 249.1486 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 251.46 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "5d41ad6a-3e90-4e4b-aafd-ec291094b411")
+		)
+		(pin "C"
+			(uuid "64e5dc75-6248-46da-80f3-b98f3a42f6e5")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 241.3 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bd95a01-38bd-4826-bd5e-1b4472f89f29")
+		(property "Reference" "U$2"
+			(at 241.3 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 241.3 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 241.3 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "D2"
+			(uuid "fe77f1a5-a649-49f5-b749-ec18a511cf6a")
+		)
+		(pin "A2"
+			(uuid "55fd4408-f4ab-4ea7-90d2-f8b4af7da2db")
+		)
+		(pin "F2"
+			(uuid "57a60b01-641b-465f-bfba-90003fffe5f0")
+		)
+		(pin "C2"
+			(uuid "ef658346-54f5-4319-876b-3ae4fdd4e34f")
+		)
+		(pin "B2"
+			(uuid "aad3145d-1dbd-49e7-82d8-5c065b135bb1")
+		)
+		(pin "E2"
+			(uuid "e7476ee2-ed31-4e38-a2ac-392ce54dab78")
+		)
+		(pin "V2"
+			(uuid "621aab62-5ca3-46c0-b777-5452494f9cd5")
+		)
+		(pin "L2"
+			(uuid "ee96ed18-5c45-4c77-83d5-e490c690e513")
+		)
+		(pin "N2"
+			(uuid "f874b313-f072-48ec-abb8-b2a4eddf3b73")
+		)
+		(pin "T2"
+			(uuid "fe4b81ce-3030-4641-8083-529ed5ef9fd6")
+		)
+		(pin "S2"
+			(uuid "794702a4-ed0d-481e-9f5d-817b4dec14e0")
+		)
+		(pin "K2"
+			(uuid "ba99a071-0efd-4735-97aa-5aa4dc35d057")
+		)
+		(pin "R2"
+			(uuid "5b7c6e14-5443-42f5-8ca0-79842317a94d")
+		)
+		(pin "P2"
+			(uuid "d70593a2-76c1-4fee-b755-978183b059a5")
+		)
+		(pin "J2"
+			(uuid "a335c3ab-1541-4404-9ec9-dc56f663f80e")
+		)
+		(pin "U2"
+			(uuid "ecc93188-b996-4675-915b-e35e16464c60")
+		)
+		(pin "M2"
+			(uuid "d789c5c0-3145-4da4-b55e-9ec9f8bc0069")
+		)
+		(pin "H2"
+			(uuid "ffee96bb-da98-4dcf-83e5-05490a4e0cbe")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:-15V")
+		(at 119.38 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f1d4972-f35b-4cfc-aa4b-ef0f09165c73")
+		(property "Reference" "#V17"
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 116.205 177.419 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe43c872-6b8e-44e5-a535-b91a1685375e")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:OUTLINE-SINGLE")
+		(at 30.48 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f8e876e-ab73-4a6a-a377-8b9ea9df8959")
+		(property "Reference" "U$1"
+			(at 30.48 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OUTLINE-SINGLE"
+			(at 30.48 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:SINGLE"
+			(at 30.48 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:-15V")
+		(at 73.66 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "513d916e-0093-4a25-8da4-818c9f0cb78e")
+		(property "Reference" "#V18"
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 70.485 172.339 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5f53665-947a-40a0-aa9d-efc35b9bab54")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:-15V")
+		(at 73.66 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "565fd266-b597-4e20-9021-d97bd861d622")
+		(property "Reference" "#V14"
+			(at 73.66 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 70.485 118.999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "937e651f-36ab-446e-aebd-e3c4cbd42173")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 149.86 0)
+		(unit 14)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5665ebcd-df8a-4e12-b937-481c56cc2dc4")
+		(property "Reference" "U$2"
+			(at 55.88 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "E2"
+			(uuid "5d0914d8-7169-42b0-9ed8-2c454bf8ea35")
+		)
+		(pin "H2"
+			(uuid "9a699114-fdd7-416c-b6a2-80da593c8f1a")
+		)
+		(pin "C2"
+			(uuid "3f302595-6bc5-4bee-8a0d-b4f497dee728")
+		)
+		(pin "L2"
+			(uuid "0cb1ce95-043f-4057-83a7-f4247c47fa37")
+		)
+		(pin "M2"
+			(uuid "4ffe02c9-9a14-4fbc-863a-79436d67c0d6")
+		)
+		(pin "K2"
+			(uuid "ddeaf676-e935-4f1d-846d-1ef4f7376dc3")
+		)
+		(pin "F2"
+			(uuid "8e1f334e-8e16-4a75-bbb5-96c395618cb8")
+		)
+		(pin "D2"
+			(uuid "74f3bac4-f59b-4b60-a879-09db9716834a")
+		)
+		(pin "A2"
+			(uuid "f8b649cc-8c79-4b3f-849e-1d281f5a73f1")
+		)
+		(pin "J2"
+			(uuid "ba32d3dd-72e3-4617-8ce8-11540d13d09a")
+		)
+		(pin "B2"
+			(uuid "54a11e7f-befa-43e9-ae3c-69442c970c1f")
+		)
+		(pin "U2"
+			(uuid "d5dae81e-33d4-4e91-936a-23b3d4ec4d27")
+		)
+		(pin "R2"
+			(uuid "4dcc8984-7914-4769-a896-c1f376e3790e")
+		)
+		(pin "T2"
+			(uuid "29f952b8-d3b2-462b-85f1-427632e1851a")
+		)
+		(pin "V2"
+			(uuid "56347b7f-0013-4d79-a872-88977f7a21bb")
+		)
+		(pin "N2"
+			(uuid "f0fcdcae-33a8-4a14-bec4-d5bf7df31f06")
+		)
+		(pin "S2"
+			(uuid "0dd71e4b-b5bc-4208-a851-36a15cdbc6a0")
+		)
+		(pin "P2"
+			(uuid "3196a9bb-1505-4f54-8382-e8ebdf70c3ed")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 14)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 73.66 160.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5818b068-a548-4c89-846c-4704c4ec45f6")
+		(property "Reference" "R7"
+			(at 72.1614 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "15K"
+			(at 76.962 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 73.66 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ce9b081-0387-4e9a-b110-26c3a6fa0af6")
+		)
+		(pin "2"
+			(uuid "4174b187-9dc9-4ad8-8194-9e55d1c3b47f")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 83.82 43.18 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59491e04-cea2-4acc-92d6-85ac0e64f12b")
+		(property "Reference" "D3"
+			(at 81.28 42.6974 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 81.28 45.4914 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 83.82 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "002af6a9-ac87-4cb0-b1ad-2c1e4891764b")
+		)
+		(pin "A"
+			(uuid "52d5ea2b-251d-48f9-8a21-f4be197b6176")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 137.16 40.64 180)
+		(unit 7)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b8aedaf-666b-459a-8314-7b3fbc951beb")
+		(property "Reference" "U$2"
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "K2"
+			(uuid "51734928-f959-4e49-98f9-84b568acb8a3")
+		)
+		(pin "J2"
+			(uuid "b79caba7-9df0-4c07-9f82-e2c213759888")
+		)
+		(pin "H2"
+			(uuid "09962e24-e9fd-427c-996c-91f144f4cebd")
+		)
+		(pin "E2"
+			(uuid "13d40f35-1710-46cf-a2c1-9bf75d09795d")
+		)
+		(pin "P2"
+			(uuid "12dd5e41-9f13-487c-b1b1-6601c99752b3")
+		)
+		(pin "A2"
+			(uuid "1222c163-b214-4683-9aee-e42275acf796")
+		)
+		(pin "N2"
+			(uuid "be8cdf17-1aad-42aa-ae52-059032bee373")
+		)
+		(pin "D2"
+			(uuid "090e638f-d88f-4b0d-a304-708337da5388")
+		)
+		(pin "F2"
+			(uuid "af492b6e-d979-4994-8c87-63628894247a")
+		)
+		(pin "C2"
+			(uuid "ad09d21a-24ef-404f-bb4b-effd35e2133e")
+		)
+		(pin "R2"
+			(uuid "20caa068-9ed6-4138-97ea-446ce2c3703c")
+		)
+		(pin "S2"
+			(uuid "6b5a0db7-b00c-441e-b345-5b3a3d2729c6")
+		)
+		(pin "L2"
+			(uuid "1618d623-0cd5-4c18-a23d-65a99b8ec1ba")
+		)
+		(pin "B2"
+			(uuid "e63c72f4-8cca-412e-98d6-c47fec8caf61")
+		)
+		(pin "M2"
+			(uuid "8750b798-c2a6-4684-a7ca-60fd100d3dd5")
+		)
+		(pin "U2"
+			(uuid "597a07b7-a040-4435-9d1c-68e0a5821158")
+		)
+		(pin "V2"
+			(uuid "40a0905e-8866-4e12-b338-91b60cc8972c")
+		)
+		(pin "T2"
+			(uuid "98fc46da-3e50-48f3-9c2f-fada22bd647a")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 7)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 88.9 0)
+		(unit 10)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5d2a8cc0-12d6-4df3-b749-8bb0c51fbdfa")
+		(property "Reference" "U$2"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "H2"
+			(uuid "ce6af760-0f84-402e-be57-3312fac29509")
+		)
+		(pin "B2"
+			(uuid "c021e2eb-8781-4aee-b9f7-49075e5b8be8")
+		)
+		(pin "T2"
+			(uuid "7298b89f-9d63-4358-a215-27ecfc77b7a3")
+		)
+		(pin "D2"
+			(uuid "e79760d4-9adf-4fe4-9160-033f8c53b0d0")
+		)
+		(pin "S2"
+			(uuid "850a987d-c7b0-4a01-8f4d-bb2d87d46cba")
+		)
+		(pin "F2"
+			(uuid "8d8d4671-93c2-4218-aff4-12b4d0d3cbfe")
+		)
+		(pin "M2"
+			(uuid "a9a770c3-5aca-41e8-a019-637ffd1fb7b3")
+		)
+		(pin "U2"
+			(uuid "38bba871-f7fa-4a4b-a2f1-375812a3370c")
+		)
+		(pin "N2"
+			(uuid "c6d7d55e-2fd2-4fe2-8a20-86cd62f5c1c8")
+		)
+		(pin "A2"
+			(uuid "51d4c0f2-dd14-4843-82a2-8c7712515201")
+		)
+		(pin "C2"
+			(uuid "fbdeb210-a23f-45de-b537-564c0617fcb0")
+		)
+		(pin "J2"
+			(uuid "d82ef5d9-1326-426f-b257-5430f4d52ba9")
+		)
+		(pin "E2"
+			(uuid "edc1e6c0-d465-4b09-bf9e-cc81eadfd6ae")
+		)
+		(pin "R2"
+			(uuid "14f99de2-c306-48dc-9aaf-7f95f2d61060")
+		)
+		(pin "V2"
+			(uuid "9ecb5b90-4aa4-4960-ac1b-c6fdd2cc927b")
+		)
+		(pin "K2"
+			(uuid "61bad441-0ddc-418d-a4b3-18e66304b863")
+		)
+		(pin "P2"
+			(uuid "57953c5c-0920-4142-9899-122f912cfca4")
+		)
+		(pin "L2"
+			(uuid "7a7f0823-f29f-489b-8988-c60639ec7c6e")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 10)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:-15V")
+		(at 119.38 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "641796b9-2e39-4b33-a873-1c016a1c179a")
+		(property "Reference" "#V13"
+			(at 119.38 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 116.205 124.079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c958880-d2d0-49b4-83d8-d2fb224b259e")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:+10V")
+		(at 101.6 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68d6037a-fa9a-4898-9e4d-1b19eb974103")
+		(property "Reference" "#V11"
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+10V"
+			(at 99.06 78.105 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cb137b0-89f5-4178-8f4f-7c48bb0b1b29")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 101.6 83.82 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b4a43074-5e08-4fdb-bf89-8d71c3b86e14")
+		(property "Reference" "#FLG01"
+			(at 101.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 101.6 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 101.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "369ed102-e65d-489a-b36f-917e29e748e6")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 60.96 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "707c2e1b-7e6b-4ec0-afb4-b8dad504d63a")
+		(property "Reference" "D2"
+			(at 63.5 35.0774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 63.5 37.8714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 60.96 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "0f87f5e8-ff4c-4b5e-a0fc-b7301b0b4234")
+		)
+		(pin "A"
+			(uuid "567f62f4-b706-4e30-bd22-5633aaa8fb9b")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:2N3637")
+		(at 116.84 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "784f07d7-6142-44ee-9ea6-6ea58aeaa22f")
+		(property "Reference" "Q2"
+			(at 106.68 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "2N3639"
+			(at 106.68 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:TO39"
+			(at 116.84 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44cf31ac-0aab-47ac-94eb-525c92d5b225")
+		)
+		(pin "3"
+			(uuid "165dabc6-48ca-41e9-93df-d69bbd2cf79a")
+		)
+		(pin "2"
+			(uuid "2ba6c91a-65aa-4cfa-b860-0f0f7a0e619a")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:2N3637")
+		(at 116.84 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a7cda81-f291-48bb-b013-1d96e4691c55")
+		(property "Reference" "Q1"
+			(at 106.68 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "2N3639"
+			(at 106.68 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:TO39"
+			(at 116.84 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b77b8a2-2e20-4da7-b95f-e77315244e4a")
+		)
+		(pin "3"
+			(uuid "2d7c64bb-d465-4704-ba14-34e247d1b4eb")
+		)
+		(pin "2"
+			(uuid "329f7415-568e-4866-965b-daed56b87ac0")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:+10V")
+		(at 101.6 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c42d89c-7c33-4ec1-8476-b87ee464737d")
+		(property "Reference" "#V15"
+			(at 101.6 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+10V"
+			(at 99.06 131.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aff1fb9b-0219-4145-90ba-cb2f97817d67")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:-15V")
+		(at 243.84 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82ccbfd4-5448-4eaf-b8fd-cedba81391c0")
+		(property "Reference" "#V31"
+			(at 243.84 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 240.665 154.559 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89457a7b-b329-45ac-8622-ad58a39f97f8")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 137.16 93.98 180)
+		(unit 12)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8fc7cac5-7ed3-4277-a532-478b36d8dd4d")
+		(property "Reference" "U$2"
+			(at 137.16 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 137.16 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 137.16 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C2"
+			(uuid "1daa1c12-e8fe-47aa-95cf-1abbd06d5934")
+		)
+		(pin "A2"
+			(uuid "9b923bae-e6b9-49c5-933e-51cd3d975e32")
+		)
+		(pin "B2"
+			(uuid "f0bcb3ee-94b0-41ba-9d33-92dd4f302024")
+		)
+		(pin "L2"
+			(uuid "62e30ba9-1b96-49d4-9461-162f7548ccd8")
+		)
+		(pin "P2"
+			(uuid "db18c88d-7098-4905-8066-eddc426ec1cf")
+		)
+		(pin "F2"
+			(uuid "fcbc0a1a-dea7-498f-a395-d444ebae0548")
+		)
+		(pin "S2"
+			(uuid "608e6d79-f00d-451d-8520-ab66a7250240")
+		)
+		(pin "R2"
+			(uuid "aeb72de3-b153-4442-a3a8-25a46b7d02b4")
+		)
+		(pin "U2"
+			(uuid "9f14127f-28b2-472b-99ba-2ed62e8daf28")
+		)
+		(pin "M2"
+			(uuid "dec627cd-fdab-489b-9a01-99a5caa6dc01")
+		)
+		(pin "K2"
+			(uuid "4e71756a-1426-4ca5-85ee-23c0c4d8f25e")
+		)
+		(pin "T2"
+			(uuid "b8cd4902-8ea6-47ec-8765-0b479ac0d58a")
+		)
+		(pin "J2"
+			(uuid "63a958a9-8329-4d5e-ba5b-3b9a3bce0c3f")
+		)
+		(pin "V2"
+			(uuid "6a06b29f-fdd8-4eba-9180-2fee7b76e73d")
+		)
+		(pin "D2"
+			(uuid "367040fd-f407-4f1c-a4ca-f9a41306284e")
+		)
+		(pin "N2"
+			(uuid "c97d549d-0b5a-4319-8ea7-afab2c5341cc")
+		)
+		(pin "E2"
+			(uuid "d323a202-cb76-4bc3-9ecd-72221d418264")
+		)
+		(pin "H2"
+			(uuid "81085151-539f-42d0-afaa-aa15805ddc0d")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 12)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 134.62 0)
+		(unit 16)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9696af36-8d66-462c-bc6a-961e93147d5b")
+		(property "Reference" "U$2"
+			(at 55.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "U2"
+			(uuid "f2e93a7b-2198-459d-8bf3-7ba76c1ca8d1")
+		)
+		(pin "R2"
+			(uuid "a7462baf-6d9f-487e-b190-1f867a041cea")
+		)
+		(pin "K2"
+			(uuid "2923ab84-8a73-48f2-a66f-83db155ca2f5")
+		)
+		(pin "V2"
+			(uuid "063572e0-ce74-4312-82d1-5fdc3ad9c198")
+		)
+		(pin "T2"
+			(uuid "679b90de-63ae-46bc-b93c-dbf30228b37d")
+		)
+		(pin "E2"
+			(uuid "9622bfb5-4663-47d1-8b8c-9a4f1731fdd9")
+		)
+		(pin "H2"
+			(uuid "14ff91a7-8756-4474-90dd-8c638b717141")
+		)
+		(pin "A2"
+			(uuid "efc7a3aa-598e-4807-9904-945781df74ce")
+		)
+		(pin "P2"
+			(uuid "794f0996-2557-4962-a1ab-9a9a7837ecc2")
+		)
+		(pin "N2"
+			(uuid "ca366a1f-788f-4c17-badd-61e033edd4ea")
+		)
+		(pin "J2"
+			(uuid "92560110-9f1c-4198-836b-8c6d09a7cfbf")
+		)
+		(pin "L2"
+			(uuid "3c08e02d-208b-48e6-a1dd-682db38dfe85")
+		)
+		(pin "D2"
+			(uuid "78c55d0a-9ebf-4b13-9d44-480f28f87eda")
+		)
+		(pin "F2"
+			(uuid "8853ce23-4aeb-4bf0-9ae1-a81b295220a6")
+		)
+		(pin "S2"
+			(uuid "9e0d6eca-7215-4208-b315-35a526642b70")
+		)
+		(pin "B2"
+			(uuid "5f562909-8cf1-4028-933a-9efe008ff46e")
+		)
+		(pin "M2"
+			(uuid "73db0f53-af69-4b44-b498-d93d93bab10a")
+		)
+		(pin "C2"
+			(uuid "9d89a219-3c81-402a-8995-6e88fa4c19eb")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 16)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 60.96 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97672473-acbe-41fc-ae33-35a7392070ac")
+		(property "Reference" "D11"
+			(at 63.5 149.3774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 63.5 152.1714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 60.96 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "4f3d365e-55ef-4989-bb8b-9202f94f7df6")
+		)
+		(pin "A"
+			(uuid "2f1eb8ce-9343-4dfb-8157-6d9d031acb2a")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 101.6 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98234710-c2fc-4fdd-8772-0214cbffb2fd")
+		(property "Reference" "R8"
+			(at 100.1014 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100K"
+			(at 104.902 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c753d837-e920-4314-8fba-4122dc69622e")
+		)
+		(pin "2"
+			(uuid "4161454b-7da3-4dc5-ac42-d2a746776277")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 137.16 157.48 180)
+		(unit 18)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99b9138f-840b-42bd-959a-d8c633e0cd0d")
+		(property "Reference" "U$2"
+			(at 137.16 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 137.16 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 137.16 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "F2"
+			(uuid "e0bd0205-4c7f-46fa-91ca-7127afbe4303")
+		)
+		(pin "U2"
+			(uuid "b71a2d47-c59a-48b5-a243-19207a3e9a33")
+		)
+		(pin "P2"
+			(uuid "723192b0-e125-4619-9e50-95086a3b1f00")
+		)
+		(pin "A2"
+			(uuid "092df816-9ed1-4cce-abaa-4c2d97d5c50c")
+		)
+		(pin "K2"
+			(uuid "3828d539-05d2-430e-b455-aa3472ee6372")
+		)
+		(pin "J2"
+			(uuid "eefb014d-e3e8-46fb-8a0d-0163ca1956ad")
+		)
+		(pin "H2"
+			(uuid "0333c2f3-b041-4e79-82dd-8e212aea532d")
+		)
+		(pin "V2"
+			(uuid "4502878d-ef76-46bf-9b87-00b39f235c48")
+		)
+		(pin "N2"
+			(uuid "c235d5ac-d246-407e-a46c-e004605fb73d")
+		)
+		(pin "B2"
+			(uuid "82833e12-50f9-4308-974f-da5cd86c9812")
+		)
+		(pin "R2"
+			(uuid "8f1d39d5-d288-4174-9c70-7ad5d0d19d58")
+		)
+		(pin "D2"
+			(uuid "81a24a1f-1cc7-49d6-80ea-42bbbcbc661e")
+		)
+		(pin "C2"
+			(uuid "93cf2dcd-564b-4bdf-915e-c58279695a4a")
+		)
+		(pin "T2"
+			(uuid "8b8d81f5-455a-4a7c-86e7-74aa215250e4")
+		)
+		(pin "L2"
+			(uuid "fa25e2d6-cfb4-4c58-8fc3-4c2e44064a6e")
+		)
+		(pin "S2"
+			(uuid "70ba24b2-9450-496a-ae7c-d03e923d8d87")
+		)
+		(pin "E2"
+			(uuid "4b40550c-b808-41d0-b708-fc51262dc26d")
+		)
+		(pin "M2"
+			(uuid "0dafb9da-cdba-4ccb-b294-cd145173c401")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 18)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 241.3 139.7 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a9f49ce-0932-43b9-b3a9-2b69bef2d100")
+		(property "Reference" "U$2"
+			(at 241.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 241.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 241.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A2"
+			(uuid "dbb4322f-be9c-45c6-831d-abcc0fa7ae37")
+		)
+		(pin "F2"
+			(uuid "8cc26293-0e31-4108-b748-26a22f5f08c9")
+		)
+		(pin "C2"
+			(uuid "bca83827-ffd4-42c6-9e33-9c7b6d72776f")
+		)
+		(pin "B2"
+			(uuid "0a1e299c-31c6-4db9-9d10-a461c2086bfd")
+		)
+		(pin "P2"
+			(uuid "3b5e5683-443c-40d0-a750-90bdd1f4414b")
+		)
+		(pin "L2"
+			(uuid "d148332d-9eb8-487a-9604-26516b2c4396")
+		)
+		(pin "N2"
+			(uuid "be195e50-3652-4927-889a-cfed87319a1f")
+		)
+		(pin "H2"
+			(uuid "9b89d754-d091-42bc-8d81-89a2d0a51792")
+		)
+		(pin "M2"
+			(uuid "c3de0d23-bd1a-4e84-8d08-e077f1b37b95")
+		)
+		(pin "K2"
+			(uuid "151cc670-3676-498d-8967-e72f78ebc4a9")
+		)
+		(pin "R2"
+			(uuid "2fe76da2-0841-4131-80b6-f498b6f4e372")
+		)
+		(pin "J2"
+			(uuid "c50acbf8-df48-440c-8fd9-424a03af7f02")
+		)
+		(pin "D2"
+			(uuid "bbe12097-509c-4d0a-a00c-3c19889e1b47")
+		)
+		(pin "E2"
+			(uuid "85deaec6-486e-4322-b009-a53d478b5ae4")
+		)
+		(pin "U2"
+			(uuid "650f72a9-1c4a-4460-84d5-b74155d1f549")
+		)
+		(pin "V2"
+			(uuid "cd8e7983-aa1a-4aa4-8ba0-e1a2da97076a")
+		)
+		(pin "S2"
+			(uuid "d8c3d3db-3d9a-416a-aa52-9ce58894dfac")
+		)
+		(pin "T2"
+			(uuid "7354adbe-5bf1-4e2a-977e-2c8bbbd11f59")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 27.94 0)
+		(unit 6)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9cc3db89-a4ef-4754-89c0-f474d78ef31c")
+		(property "Reference" "U$2"
+			(at 55.88 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "T2"
+			(uuid "4be48def-436d-4bf7-af4f-32077f257bb6")
+		)
+		(pin "F2"
+			(uuid "fd6ed169-8d49-4af1-8d42-f712dd42ef84")
+		)
+		(pin "V2"
+			(uuid "dba4714b-23eb-4706-a4a1-bb4ea1f75de1")
+		)
+		(pin "U2"
+			(uuid "e6b68397-f64f-4872-bf04-861d0be117f3")
+		)
+		(pin "M2"
+			(uuid "7353ba81-a3ce-4c6a-8ac8-731fc22c64ba")
+		)
+		(pin "S2"
+			(uuid "57ab9b72-9a33-40a9-90ea-303332c9756c")
+		)
+		(pin "A2"
+			(uuid "f4f2c7ee-17c1-4d16-a81b-2ebccef319e1")
+		)
+		(pin "E2"
+			(uuid "410daf3c-ab7b-4e5f-94cd-33019f104b7c")
+		)
+		(pin "N2"
+			(uuid "8f48f3c0-094e-42d1-826b-7a06ed2d7e55")
+		)
+		(pin "L2"
+			(uuid "7cdf600c-ea43-4429-b67c-89e96c69741d")
+		)
+		(pin "K2"
+			(uuid "bbc261dc-ee4c-4f14-a79f-0c75e0428478")
+		)
+		(pin "J2"
+			(uuid "de64f93e-b377-4449-b684-5f8252ba1a2b")
+		)
+		(pin "R2"
+			(uuid "06e03b78-b4d4-4071-8ec9-16cc6712cc43")
+		)
+		(pin "D2"
+			(uuid "dab0b980-2ca2-468c-af5c-262c0dcc4f35")
+		)
+		(pin "P2"
+			(uuid "774afa39-9da7-4b8e-b366-eaf0200c6f24")
+		)
+		(pin "B2"
+			(uuid "cd5fc06f-e48a-4cff-ab0a-1f314f5625df")
+		)
+		(pin "H2"
+			(uuid "922fbca5-6585-468e-a1e4-550cdf1d699f")
+		)
+		(pin "C2"
+			(uuid "ae3e3845-127b-4b45-8ed8-0c6a0a7da0d0")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 6)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 137.16 104.14 180)
+		(unit 13)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2698afe-e396-4707-8f5b-d9c67db8f7b0")
+		(property "Reference" "U$2"
+			(at 137.16 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 137.16 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 137.16 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C2"
+			(uuid "295046c0-2e9c-4c2c-b9e4-036bae96d732")
+		)
+		(pin "H2"
+			(uuid "ec436045-4a0a-487f-ae12-8b90a726eaed")
+		)
+		(pin "B2"
+			(uuid "5b7c9217-d7b4-47f8-80fb-0e31ea7f87e2")
+		)
+		(pin "D2"
+			(uuid "d1ed0047-db7a-4021-9123-af175468fe8c")
+		)
+		(pin "F2"
+			(uuid "01bc3478-f257-470a-bde2-d809c47374aa")
+		)
+		(pin "A2"
+			(uuid "1ce5111e-2b28-415e-b1c3-332b1e3d87bc")
+		)
+		(pin "E2"
+			(uuid "2fe0bc17-5e7f-459d-931a-6b0a542f8870")
+		)
+		(pin "T2"
+			(uuid "a0bbe82e-71d6-4ee7-ae3e-f701cc54bb1e")
+		)
+		(pin "R2"
+			(uuid "bb07a3a3-f578-4a2a-a038-d317791a76da")
+		)
+		(pin "S2"
+			(uuid "2663db10-193d-4511-ad45-0137cd2db1c3")
+		)
+		(pin "M2"
+			(uuid "2beabb9f-d29e-4884-97e4-e262cae3c79f")
+		)
+		(pin "J2"
+			(uuid "a7bf1883-2cd9-4184-8353-d019f27a7552")
+		)
+		(pin "V2"
+			(uuid "32dbccd3-5cb2-4d85-9396-71ab1e968202")
+		)
+		(pin "U2"
+			(uuid "ba477d71-201a-4de7-959e-01c87071e7c5")
+		)
+		(pin "P2"
+			(uuid "7c627983-fb77-4a03-bdfd-ce2375f94afa")
+		)
+		(pin "K2"
+			(uuid "99fcacd7-e6ed-439c-8327-08fdcfebb148")
+		)
+		(pin "N2"
+			(uuid "ffcdabaf-2f88-4a22-ab36-5ea31291d7af")
+		)
+		(pin "L2"
+			(uuid "f4a996db-e0dc-4a6b-86da-26b606ce1a42")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 13)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:LETTER_L")
+		(at 170.18 203.2 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2fa9366-8dbe-4cc8-92e5-67b22a39ec50")
+		(property "Reference" "#FRAME1"
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LETTER_L"
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LAST_DATE_TIME" ""
+			(at 256.54 204.724 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SHEET" ""
+			(at 256.54 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DRAWING_NAME" ""
+			(at 256.54 207.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#FRAME1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:-15V")
+		(at 73.66 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3eeb10b-0b79-45cd-bd75-7ce409907787")
+		(property "Reference" "#V10"
+			(at 73.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 70.485 68.199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee9c8f62-2da8-4df2-8423-5fccd4eeebf1")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:2N3637")
+		(at 116.84 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a60b1cda-b3f6-401d-9b25-7dc4f3003012")
+		(property "Reference" "Q3"
+			(at 106.68 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "2N3639"
+			(at 106.68 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:TO39"
+			(at 116.84 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2c8016e1-4487-4bd4-adaa-b699b495a0e9")
+		)
+		(pin "3"
+			(uuid "5cd9ecdd-24dd-47fa-b270-9edefac399a3")
+		)
+		(pin "1"
+			(uuid "8fb88ed4-d373-4d68-9b58-5b30630a6881")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 96.52 0)
+		(unit 9)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a6c0c907-e5f7-4451-bc8d-8e6d01fec74a")
+		(property "Reference" "U$2"
+			(at 55.88 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "D2"
+			(uuid "81323fc8-5203-45e5-8f26-a1b348961cc4")
+		)
+		(pin "M2"
+			(uuid "82e54744-3eef-4255-abf1-3f24c49b6ab2")
+		)
+		(pin "S2"
+			(uuid "9bc2a7fb-490a-4f58-9b1a-cd9114dc5c7a")
+		)
+		(pin "C2"
+			(uuid "e2da0194-21dc-46ed-bbf2-b41de62d671b")
+		)
+		(pin "A2"
+			(uuid "e4b7544e-a3a6-4143-b9ac-ca4920bb9ea7")
+		)
+		(pin "V2"
+			(uuid "503f063e-d9a9-43be-b493-29fd8cd07c8e")
+		)
+		(pin "T2"
+			(uuid "f1589beb-6959-43ed-bbee-eff0a9804ab1")
+		)
+		(pin "K2"
+			(uuid "adee2aa8-4948-43b7-ae34-22197cb53ab4")
+		)
+		(pin "P2"
+			(uuid "afd70c52-bbd5-4b77-8ff3-861a4876f378")
+		)
+		(pin "R2"
+			(uuid "1b4f25ec-6065-4615-a5bc-d7fff0a3fde8")
+		)
+		(pin "U2"
+			(uuid "b01b7c6e-5590-4558-aa5f-b32f2566cc5a")
+		)
+		(pin "N2"
+			(uuid "b15bcab5-6985-4a86-9d9a-886542a24b8b")
+		)
+		(pin "B2"
+			(uuid "cd9d22ef-8780-4f68-928f-8732a19585dd")
+		)
+		(pin "J2"
+			(uuid "04855f34-4551-4dd4-87c7-8295ffadd2ef")
+		)
+		(pin "F2"
+			(uuid "2ad2e464-8459-4d86-97b4-df836a05f90d")
+		)
+		(pin "L2"
+			(uuid "217a4910-fb40-4bd8-9897-8820bbc739eb")
+		)
+		(pin "H2"
+			(uuid "6cf1fe34-f79f-4fa9-aab2-fd9257eb8cb4")
+		)
+		(pin "E2"
+			(uuid "7bfe3351-06d4-44e7-afea-596f4460d0f5")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 9)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:GND")
+		(at 259.08 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a727b77c-3d6c-499e-a653-d6f4e8094b20")
+		(property "Reference" "#V2"
+			(at 259.08 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 257.175 41.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d3a5e98-331f-4d2d-b923-42b27218efcf")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:GND")
+		(at 124.46 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa78c835-31e5-4920-8bf3-c09251c27aa8")
+		(property "Reference" "#V16"
+			(at 124.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 122.555 145.415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f2b4934-2143-4ed4-9670-85938f835c7e")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 137.16 147.32 180)
+		(unit 17)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad813758-cf97-4e88-96a0-ae2ce1d7bada")
+		(property "Reference" "U$2"
+			(at 137.16 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 137.16 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 137.16 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "S2"
+			(uuid "d92ef25c-5dc0-4082-9a75-de801d445a7e")
+		)
+		(pin "L2"
+			(uuid "3eb1c8ef-1bb8-4ac5-8b2d-8c3816812ecf")
+		)
+		(pin "B2"
+			(uuid "d125b840-316d-422a-a8d7-1b9ba66a2dcb")
+		)
+		(pin "C2"
+			(uuid "b9f2be44-425d-40a5-bead-75c9adeb8b1b")
+		)
+		(pin "R2"
+			(uuid "80f7149d-2c42-4176-8408-c52b1bbfbc83")
+		)
+		(pin "A2"
+			(uuid "6cf7bdba-f893-42c8-873a-26f92b0d559e")
+		)
+		(pin "N2"
+			(uuid "6734f122-8066-400b-a1ee-45cdd60cb3b8")
+		)
+		(pin "U2"
+			(uuid "8c810041-ec43-4655-af12-14439ed0be52")
+		)
+		(pin "P2"
+			(uuid "e81e7674-9d9f-43cb-bcc8-2da2d683bc1a")
+		)
+		(pin "D2"
+			(uuid "ca7f3337-6e05-4d42-87f1-f8d59a5e2123")
+		)
+		(pin "E2"
+			(uuid "1ded1998-4591-4140-8aea-6bd15c9a6ac6")
+		)
+		(pin "T2"
+			(uuid "f894516f-88da-4405-9301-402df6e6e1a3")
+		)
+		(pin "K2"
+			(uuid "f49d83b0-d1b2-42a3-8a73-db9ccb42a51b")
+		)
+		(pin "V2"
+			(uuid "6f8ca1a1-d55e-462d-9854-e61cef569393")
+		)
+		(pin "J2"
+			(uuid "ae18d335-ed54-4697-b1cb-b512f72385a0")
+		)
+		(pin "M2"
+			(uuid "b8b8870f-3742-4b82-92f7-456f68926ea1")
+		)
+		(pin "F2"
+			(uuid "36ec8ffe-5d44-4a4c-9836-f6dc7dd5c6c8")
+		)
+		(pin "H2"
+			(uuid "caafca06-1695-49eb-a708-927ea63db7bb")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 17)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 251.46 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "affd50a4-b848-4627-b055-645d38b3d473")
+		(property "Reference" "R10"
+			(at 249.9614 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1500"
+			(at 254.762 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 251.46 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29f40371-a601-48ad-9999-3a8c46c8c9a8")
+		)
+		(pin "2"
+			(uuid "3a809fa4-ec64-4293-9c37-b3be60bc39b5")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 60.96 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b062b0f4-83cc-4323-bcff-18b8fdc2d84f")
+		(property "Reference" "D1"
+			(at 63.5 42.6974 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 63.5 45.4914 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 60.96 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "808c1752-4f0b-4085-bdc9-df878d1239a8")
+		)
+		(pin "C"
+			(uuid "560dcefe-32e5-4290-b956-5053fc009ead")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 73.66 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbc71583-2108-4ae8-86dc-6fc19c844fff")
+		(property "Reference" "R1"
+			(at 72.1614 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "15K"
+			(at 76.962 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 73.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "823ca4ff-159b-4b54-881c-1c8383ef42f6")
+		)
+		(pin "1"
+			(uuid "184006c0-05e6-46a1-a159-d32fa67c3fa0")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 142.24 0)
+		(unit 15)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bedf4999-0223-4181-853b-a1ffc9f3cba3")
+		(property "Reference" "U$2"
+			(at 55.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "S2"
+			(uuid "84d6cba6-3deb-4fe0-b2c5-89522c4d14cf")
+		)
+		(pin "L2"
+			(uuid "b2b98377-ebc8-4525-890a-cd6b90fe83b1")
+		)
+		(pin "A2"
+			(uuid "5b26fb89-b440-451d-ab9e-485849fc8fce")
+		)
+		(pin "F2"
+			(uuid "2b645876-841d-4d48-8a22-76c80804b35f")
+		)
+		(pin "E2"
+			(uuid "62b5e039-f046-4aab-9b29-42ffe6e360e0")
+		)
+		(pin "N2"
+			(uuid "eac378fb-e1e5-40f8-a8ce-aaa9691eb827")
+		)
+		(pin "M2"
+			(uuid "9a7bfa31-2455-4b8f-bb8d-355abf8affd7")
+		)
+		(pin "H2"
+			(uuid "ff7f0915-e07d-4b04-9368-6d934b4c9e03")
+		)
+		(pin "P2"
+			(uuid "261d25b3-5819-4a24-9338-dfc9f25b9f94")
+		)
+		(pin "K2"
+			(uuid "94dbe614-9089-42c0-9ee3-f2ed11904e50")
+		)
+		(pin "B2"
+			(uuid "d6fbe9cd-8fee-41c7-8b11-d5e22d7478f8")
+		)
+		(pin "R2"
+			(uuid "396e7c36-2c0b-49da-a5ce-9fa4a3111f21")
+		)
+		(pin "C2"
+			(uuid "5c32617f-8c8c-4297-8887-5232289d9594")
+		)
+		(pin "D2"
+			(uuid "eefbf33b-c9a7-469f-af4d-df1d1228909a")
+		)
+		(pin "J2"
+			(uuid "29325874-1868-49f0-a5a1-01385947fb57")
+		)
+		(pin "V2"
+			(uuid "186844d8-68cd-42d8-9798-8d07bb911347")
+		)
+		(pin "U2"
+			(uuid "e1b115fd-c573-4fb6-81c8-e616c72e183e")
+		)
+		(pin "T2"
+			(uuid "16735f0a-a30f-49a2-ab51-f67dfb0c6a33")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 15)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 60.96 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4422cd1-8bbf-4956-9497-baf40e3209b0")
+		(property "Reference" "D12"
+			(at 63.5 141.7574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 63.5 144.5514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 60.96 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "f02cad45-c8f1-4347-b4df-24e5019af17a")
+		)
+		(pin "C"
+			(uuid "f5bdffae-ea62-4389-893d-8c88e9da7774")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 96.52 149.86 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c948b32c-f366-446c-a871-fb26f7bcc8b9")
+		(property "Reference" "D14"
+			(at 93.98 149.3774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 93.98 152.1714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 96.52 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "e37e0259-ee47-4ade-9981-09dded08cffc")
+		)
+		(pin "A"
+			(uuid "cae2d475-8387-4723-bf27-b11c3997355d")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 251.46 43.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd41b9fb-4018-4b8d-9714-edd1801c7246")
+		(property "Reference" "D19"
+			(at 251.9426 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 249.1486 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 251.46 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "5af72b63-4da0-48ea-895f-1fa8569a1e4c")
+		)
+		(pin "C"
+			(uuid "f72bf00b-0081-438f-8c76-c109663d8900")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 251.46 68.58 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cdbf53d6-5016-4784-887a-175c74d60210")
+		(property "Reference" "D17"
+			(at 251.9426 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 249.1486 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 251.46 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "5ff2289f-c842-415e-aaab-ccd786b6afcc")
+		)
+		(pin "C"
+			(uuid "54e740c1-be2e-4e4c-8ee7-2f9cd324c5e4")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 60.96 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d08b83e5-c0c9-4549-be94-8c2f0e86807e")
+		(property "Reference" "D6"
+			(at 63.5 96.0374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 63.5 98.8314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 60.96 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "f7e6365d-9ba1-4eb2-9c5f-aea01e4701c5")
+		)
+		(pin "C"
+			(uuid "981e3122-ebaf-4876-b83f-e719953ff8a3")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 35.56 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d40dbad1-869d-42a9-b593-ab5bc8ddcc3e")
+		(property "Reference" "U$2"
+			(at 55.88 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "M2"
+			(uuid "3a0be1a6-83f6-42cf-971b-dfcab5bd18b0")
+		)
+		(pin "U2"
+			(uuid "4e3f622a-18c0-4480-a1e8-a88a293c6f75")
+		)
+		(pin "S2"
+			(uuid "357b74c3-d66c-49c4-8aca-bcfe1a4ff7ce")
+		)
+		(pin "R2"
+			(uuid "91e80ece-68a5-4f06-81e8-b1beb6d4dca7")
+		)
+		(pin "V2"
+			(uuid "10857b86-4b72-4686-9fae-473647f6e2ad")
+		)
+		(pin "B2"
+			(uuid "d9b9e0f1-3088-43de-9326-6f5934745615")
+		)
+		(pin "N2"
+			(uuid "f67dbfe6-1e7e-48af-aa2b-65dfa18f12a8")
+		)
+		(pin "C2"
+			(uuid "25e4191c-b9d2-4444-9310-19e80a38922f")
+		)
+		(pin "L2"
+			(uuid "0b8b70e2-f187-443d-9600-15424a487e27")
+		)
+		(pin "K2"
+			(uuid "dc94884a-3b52-4535-ab88-3b3cd7b98ce5")
+		)
+		(pin "E2"
+			(uuid "23113c48-10ec-4f69-a2ce-b849b983f418")
+		)
+		(pin "T2"
+			(uuid "8d244479-a262-4784-8164-a933b10f4d95")
+		)
+		(pin "J2"
+			(uuid "ec57892f-d3e8-416e-abaa-78797046d80f")
+		)
+		(pin "A2"
+			(uuid "90e9b4a8-b76c-4528-9da3-426efe4a176e")
+		)
+		(pin "H2"
+			(uuid "4096010c-09df-4229-99d7-3c4cb4f2c4dc")
+		)
+		(pin "D2"
+			(uuid "53d34e22-b7f8-4247-9513-45f546c7a8d6")
+		)
+		(pin "F2"
+			(uuid "c96cb4f9-534c-4d4e-a670-1da653046af2")
+		)
+		(pin "P2"
+			(uuid "12337596-e22d-452d-a01b-8991ce7d4ba6")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 119.38 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7c95b17-66e0-4590-b18e-fa5ff2dc333e")
+		(property "Reference" "R3"
+			(at 117.8814 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "7.5K"
+			(at 122.682 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4612e0e6-faaa-4c85-be4d-da86a85391bf")
+		)
+		(pin "1"
+			(uuid "f978580b-5e98-47d0-9970-8fb08c86d6f7")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 83.82 149.86 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d99b66d9-db72-43f2-bbc0-c3ff48068117")
+		(property "Reference" "D13"
+			(at 81.28 149.3774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N645"
+			(at 81.28 152.1714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 83.82 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "0f7e5136-e14e-4df3-8c85-d782489d05b2")
+		)
+		(pin "C"
+			(uuid "d4e8fc76-de96-4904-b756-150f8bd44c8b")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 101.6 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd2072f5-986a-4ef0-b0eb-ebedc55b9e55")
+		(property "Reference" "R5"
+			(at 100.1014 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100K"
+			(at 104.902 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e4907307-ec97-4845-a44b-a68a38927301")
+		)
+		(pin "1"
+			(uuid "422ea043-936f-485b-ad3a-4fadb5227ca2")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:GND")
+		(at 124.46 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e014d92a-160c-45b2-89c1-bdee0122e2cc")
+		(property "Reference" "#V12"
+			(at 124.46 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 122.555 92.075 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62f9e9dc-3690-46be-b70a-ff815cc1b08a")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:+10V")
+		(at 243.84 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2dbe47e-6482-4f69-9e61-6e3b39e87c9c")
+		(property "Reference" "#V32"
+			(at 243.84 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+10V"
+			(at 241.3 126.365 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa32186f-d172-4503-b7cb-c6dd77f20d83")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:-15V")
+		(at 251.46 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7e664ab-4e85-4dc0-b2f5-c704a049ff8b")
+		(property "Reference" "#V3"
+			(at 251.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-15V"
+			(at 248.285 108.839 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a6d50d7-d13c-4200-b4a7-cf1810770950")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 129.54 160.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eba727bd-74a1-458a-a6ec-f0f95665798b")
+		(property "Reference" "D15"
+			(at 129.0574 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 131.8514 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 129.54 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "c8649502-7376-4fcd-8630-fb5dfa61caba")
+		)
+		(pin "A"
+			(uuid "0d9e9e9d-2c32-4593-81de-3205384f4786")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:GND")
+		(at 124.46 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f076f3d5-8b9b-4ecc-b24c-3c3ca10cf040")
+		(property "Reference" "#V8"
+			(at 124.46 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 122.555 38.735 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6bb86b8c-1f44-401c-be0f-e337d769b81d")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:+10V")
+		(at 101.6 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f60ca439-3574-480a-a6cd-cf4ce5e4adf1")
+		(property "Reference" "#V7"
+			(at 101.6 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+10V"
+			(at 99.06 24.765 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "337c4d54-a9f7-43b0-abad-195bb2040985")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#V7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:LETTER_L")
+		(at 22.86 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6dd16f8-cd9c-405b-b2d5-65cf03c32ee2")
+		(property "Reference" "#FRAME1"
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LETTER_L"
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 22.86 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LAST_DATE_TIME" ""
+			(at 109.22 204.724 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SHEET" ""
+			(at 109.22 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DRAWING_NAME" ""
+			(at 109.22 207.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "#FRAME1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:1N4148DO35-10")
+		(at 129.54 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc0a9e53-9433-491e-8bd3-a1e84dfa695f")
+		(property "Reference" "D5"
+			(at 129.0574 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1N3606"
+			(at 131.8514 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:DO35-10"
+			(at 129.54 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "C"
+			(uuid "06eb234b-11fa-4f78-a46e-eb6fd94e031e")
+		)
+		(pin "A"
+			(uuid "e62a384b-d620-49ef-980b-cc525b06c92e")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:R-US_0207/10")
+		(at 73.66 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe661fa7-74b8-4ea3-9185-2f5e639108e4")
+		(property "Reference" "R4"
+			(at 72.1614 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "15K"
+			(at 76.962 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:0207_10"
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4984a382-7f73-43c5-baba-c4f4c3ea7433")
+		)
+		(pin "1"
+			(uuid "ffb9fea7-e0d1-4dcb-850a-1b7e5dc04f2c")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R111E-eagle-import:EDGE-1")
+		(at 55.88 43.18 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fecabdf3-a545-4405-b904-22d2c610cbbb")
+		(property "Reference" "U$2"
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EDGE-1"
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "R111E-import-fps:EDGE-CON1"
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2"
+			(uuid "f2cb1109-ddbf-4546-8ad1-ebb268da3e2f")
+		)
+		(pin "A2"
+			(uuid "399d31cd-905b-43e4-abe4-46f33ae6a0d2")
+		)
+		(pin "J2"
+			(uuid "c5c6c13a-f9dd-488a-a5fc-dba3a3ba4c1e")
+		)
+		(pin "V2"
+			(uuid "eaf5ff78-f466-4440-893a-f86d8604c937")
+		)
+		(pin "T2"
+			(uuid "70902e18-3ed5-4401-be40-023ea928e194")
+		)
+		(pin "C2"
+			(uuid "047db392-8622-4290-b625-b16ab748db2c")
+		)
+		(pin "H2"
+			(uuid "661e42f6-f5a8-4f6d-a92f-9037b857a79d")
+		)
+		(pin "L2"
+			(uuid "09e8a410-5a7a-4143-8faa-b1b1dcc64b3d")
+		)
+		(pin "U2"
+			(uuid "e6222c32-cb80-44f9-993d-af7f58148ece")
+		)
+		(pin "S2"
+			(uuid "88a2733e-54f2-4562-abc9-7a110aadfe88")
+		)
+		(pin "K2"
+			(uuid "5bad3952-be9d-4bfa-b631-29e4c9ac5ad7")
+		)
+		(pin "M2"
+			(uuid "83688f3a-c0aa-4c15-b9a8-b9fa52d093ce")
+		)
+		(pin "R2"
+			(uuid "22789785-37ed-436e-a325-88753003c5c6")
+		)
+		(pin "D2"
+			(uuid "4e9df2d4-0e1b-475f-88c0-b4bde9bc58c7")
+		)
+		(pin "P2"
+			(uuid "5636c601-7797-4eac-af3b-2089786f2dff")
+		)
+		(pin "F2"
+			(uuid "7d107fab-613c-4efa-ae63-fe99597e0bb8")
+		)
+		(pin "E2"
+			(uuid "47d741ed-dd63-4617-916c-4a6e6c61c590")
+		)
+		(pin "N2"
+			(uuid "b5325799-ef89-4e0a-b9fc-e9ab67dfe5d7")
+		)
+		(instances
+			(project "R111E"
+				(path "/e0300e9d-f819-489f-9629-4d7999463c0d"
+					(reference "U$2")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

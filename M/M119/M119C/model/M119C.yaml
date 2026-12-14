@@ -1,0 +1,173 @@
+module: M119C
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M119/M119C/kicad/M119C.kicad_sch
+source_sha256: 2884bfea96c4eb6dcc9d2956d15ab8668af8ca83abdb3dbd7efb25da9bd989ce
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: A1, dir: I}
+  A2: {rail: +5V}
+  B1: {net: B1, dir: I}
+  C1: {net: C1, dir: I}
+  C2: {rail: GND}
+  D1: {net: D1, dir: I}
+  D2: {net: D2, dir: I}
+  E2: {net: E2, dir: I}
+  F1: {net: F1, dir: I}
+  F2: {net: F2, dir: I}
+  H1: {net: H1, dir: I}
+  H2: {net: H2, dir: I}
+  J1: {net: J1, dir: I}
+  J2: {net: J2, dir: O}
+  K1: {net: K1, dir: I}
+  K2: {net: K2, dir: I}
+  L2: {net: L2, dir: I}
+  M1: {net: M1, dir: I}
+  M2: {net: M2, dir: I}
+  N1: {net: N1, dir: I}
+  N2: {net: N2, dir: I}
+  P1: {net: P1, dir: I}
+  P2: {net: P2, dir: O}
+  R1: {net: R1, dir: I}
+  R2: {net: R2, dir: I}
+  S2: {net: S2, dir: I}
+  T1: {rail: GND}
+  T2: {net: T2, dir: I}
+  U1: {net: U1, dir: I, pullup: true}
+  U2: {net: U2, dir: I}
+  V1: {net: V1, dir: I, pullup: true}
+  V2: {net: V2, dir: O}
+nets:
+  A1:
+    finger: A1
+    pads:
+    - {part: IC1, gate: A, pin: "I7", pad: 12}
+  B1:
+    finger: B1
+    pads:
+    - {part: IC1, gate: A, pin: "I6", pad: 11}
+  C1:
+    finger: C1
+    pads:
+    - {part: IC1, gate: A, pin: "I4", pad: 5}
+  D1:
+    finger: D1
+    pads:
+    - {part: IC1, gate: A, pin: "I5", pad: 6}
+  D2:
+    finger: D2
+    pads:
+    - {part: IC1, gate: A, pin: "I3", pad: 4}
+  E2:
+    finger: E2
+    pads:
+    - {part: IC1, gate: A, pin: "I2", pad: 3}
+  F1:
+    finger: F1
+    pads:
+    - {part: IC2, gate: A, pin: "I7", pad: 12}
+  F2:
+    finger: F2
+    pads:
+    - {part: IC1, gate: A, pin: "I1", pad: 2}
+  H1:
+    finger: H1
+    pads:
+    - {part: IC2, gate: A, pin: "I6", pad: 11}
+  H2:
+    finger: H2
+    pads:
+    - {part: IC1, gate: A, pin: "I0", pad: 1}
+  J1:
+    finger: J1
+    pads:
+    - {part: IC2, gate: A, pin: "I4", pad: 5}
+  J2:
+    finger: J2
+    pads:
+    - {part: IC1, gate: A, pin: "O", pad: 8}
+  K1:
+    finger: K1
+    pads:
+    - {part: IC2, gate: A, pin: "I5", pad: 6}
+  K2:
+    finger: K2
+    pads:
+    - {part: IC2, gate: A, pin: "I3", pad: 4}
+  L2:
+    finger: L2
+    pads:
+    - {part: IC2, gate: A, pin: "I2", pad: 3}
+  M1:
+    finger: M1
+    pads:
+    - {part: IC3, gate: A, pin: "I7", pad: 12}
+  M2:
+    finger: M2
+    pads:
+    - {part: IC2, gate: A, pin: "I1", pad: 2}
+  N1:
+    finger: N1
+    pads:
+    - {part: IC3, gate: A, pin: "I6", pad: 11}
+  N2:
+    finger: N2
+    pads:
+    - {part: IC2, gate: A, pin: "I0", pad: 1}
+  P1:
+    finger: P1
+    pads:
+    - {part: IC3, gate: A, pin: "I4", pad: 5}
+  P2:
+    finger: P2
+    pads:
+    - {part: IC2, gate: A, pin: "O", pad: 8}
+  R1:
+    finger: R1
+    pads:
+    - {part: IC3, gate: A, pin: "I5", pad: 6}
+  R2:
+    finger: R2
+    pads:
+    - {part: IC3, gate: A, pin: "I3", pad: 4}
+  S2:
+    finger: S2
+    pads:
+    - {part: IC3, gate: A, pin: "I2", pad: 3}
+  T2:
+    finger: T2
+    pads:
+    - {part: IC3, gate: A, pin: "I1", pad: 2}
+  U1:
+    finger: U1
+    pullup: true
+    pads:
+    - {part: R1, gate: A, pin: "2", pad: 2}
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  U2:
+    finger: U2
+    pads:
+    - {part: IC3, gate: A, pin: "I0", pad: 1}
+  V1:
+    finger: V1
+    pullup: true
+    pads:
+    - {part: R3, gate: A, pin: "2", pad: 2}
+    - {part: R4, gate: A, pin: "1", pad: 1}
+  V2:
+    finger: V2
+    pads:
+    - {part: IC3, gate: A, pin: "O", pad: 8}
+parts:
+  IC1: {device: 7430, package: DIL14}
+  IC2: {device: 7430, package: DIL14}
+  IC3: {device: 7430, package: DIL14}
+  R1: {device: 750, package: 0207_10}
+  R2: {device: 330, package: 0207_10}
+  R3: {device: 750, package: 0207_10}
+  R4: {device: 330, package: 0207_10}
+components:
+  7430: {model: parts/std/7430/7430.v, model_fingerprint: 9002789cf965844e07b10c28cfd9629fef78d9f9e03f6b84f65ac5ddc92cd317, digest_sha256: 2132e8edcc776a1cc8ae7e46ba55ecb3326be437eedfa2cb1437d7fae6315983}
+instances: 3
+verified: none

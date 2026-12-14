@@ -1,0 +1,209 @@
+module: M207C
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M207/M207C/kicad/M207C.kicad_sch
+source_sha256: 8458728563897e8c909901f25e90d20c6829a9592f9cfee5004de23a7a4554e6
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: A1, dir: I}
+  A2: {rail: +5V}
+  B1: {net: B1, dir: I}
+  C1: {net: C1, dir: I}
+  C2: {rail: GND}
+  D1: {net: D1, dir: I}
+  D2: {net: D2, dir: I}
+  E1: {net: E1, dir: O}
+  E2: {net: E2, dir: I}
+  F1: {net: F1, dir: O}
+  F2: {net: F2, dir: I}
+  H1: {net: H1, dir: I}
+  H2: {net: H2, dir: O}
+  J1: {net: J1, dir: I}
+  J2: {net: J2, dir: O}
+  K1: {net: K1, dir: I}
+  K2: {net: K2, dir: I}
+  L1: {net: L1, dir: O}
+  L2: {net: L2, dir: I}
+  M1: {net: M1, dir: O}
+  M2: {net: M2, dir: I}
+  N1: {net: N1, dir: I}
+  N2: {net: N2, dir: I}
+  P1: {net: P1, dir: I}
+  P2: {net: P2, dir: O}
+  R1: {net: R1, dir: I}
+  R2: {net: R2, dir: O}
+  S1: {net: S1, dir: O}
+  S2: {net: S2, dir: I}
+  T1: {rail: GND}
+  T2: {net: T2, dir: I}
+  U1: {net: U1, dir: O}
+  U2: {net: U2, dir: I}
+  V1: {net: V1, dir: O}
+  V2: {net: V2, dir: O}
+nets:
+  A1:
+    finger: A1
+    pads:
+    - {part: E1, gate: A, pin: "CL", pad: 2}
+    - {part: J1, gate: A, pin: "2", pad: 2}
+    - {part: J2, gate: A, pin: "2", pad: 2}
+    - {part: E1, gate: B, pin: "CL", pad: 6}
+    - {part: J1, gate: A, pin: "1", pad: 1}
+    - {part: PAD4, gate: A, pin: "P", pad: 1}
+    - {part: E2, gate: A, pin: "CL", pad: 2}
+    - {part: J2, gate: A, pin: "1", pad: 1}
+    - {part: PAD3, gate: A, pin: "P", pad: 1}
+  B1:
+    finger: B1
+    pads:
+    - {part: E1, gate: A, pin: "CLK", pad: 1}
+  C1:
+    finger: C1
+    pads:
+    - {part: E1, gate: A, pin: "K", pad: 3}
+  D1:
+    finger: D1
+    pads:
+    - {part: E1, gate: A, pin: "J", pad: 14}
+  D2:
+    finger: D2
+    pads:
+    - {part: E1, gate: B, pin: "CLK", pad: 5}
+  E1:
+    finger: E1
+    pads:
+    - {part: E1, gate: A, pin: "Q", pad: 12}
+  E2:
+    finger: E2
+    pads:
+    - {part: E1, gate: B, pin: "K", pad: 10}
+  F1:
+    finger: F1
+    pads:
+    - {part: E1, gate: A, pin: "!Q", pad: 13}
+  F2:
+    finger: F2
+    pads:
+    - {part: E1, gate: B, pin: "J", pad: 7}
+  H1:
+    finger: H1
+    pads:
+    - {part: E2, gate: A, pin: "CLK", pad: 1}
+  H2:
+    finger: H2
+    pads:
+    - {part: E1, gate: B, pin: "Q", pad: 9}
+  J1:
+    finger: J1
+    pads:
+    - {part: E2, gate: A, pin: "K", pad: 3}
+  J2:
+    finger: J2
+    pads:
+    - {part: E1, gate: B, pin: "!Q", pad: 8}
+  K1:
+    finger: K1
+    pads:
+    - {part: E2, gate: A, pin: "J", pad: 14}
+  K2:
+    finger: K2
+    pads:
+    - {part: E2, gate: B, pin: "CL", pad: 6}
+    - {part: E3, gate: A, pin: "CL", pad: 2}
+    - {part: E3, gate: B, pin: "CL", pad: 6}
+    - {part: PAD1, gate: A, pin: "P", pad: 1}
+    - {part: PAD2, gate: A, pin: "P", pad: 1}
+  L1:
+    finger: L1
+    pads:
+    - {part: E2, gate: A, pin: "Q", pad: 12}
+  L2:
+    finger: L2
+    pads:
+    - {part: E2, gate: B, pin: "CLK", pad: 5}
+  M1:
+    finger: M1
+    pads:
+    - {part: E2, gate: A, pin: "!Q", pad: 13}
+  M2:
+    finger: M2
+    pads:
+    - {part: E2, gate: B, pin: "K", pad: 10}
+  N1:
+    finger: N1
+    pads:
+    - {part: E3, gate: A, pin: "CLK", pad: 1}
+  N2:
+    finger: N2
+    pads:
+    - {part: E2, gate: B, pin: "J", pad: 7}
+  P1:
+    finger: P1
+    pads:
+    - {part: E3, gate: A, pin: "K", pad: 3}
+  P2:
+    finger: P2
+    pads:
+    - {part: E2, gate: B, pin: "Q", pad: 9}
+  R1:
+    finger: R1
+    pads:
+    - {part: E3, gate: A, pin: "J", pad: 14}
+  R2:
+    finger: R2
+    pads:
+    - {part: E2, gate: B, pin: "!Q", pad: 8}
+  S1:
+    finger: S1
+    pads:
+    - {part: E3, gate: A, pin: "Q", pad: 12}
+  S2:
+    finger: S2
+    pads:
+    - {part: E3, gate: B, pin: "CLK", pad: 5}
+  T2:
+    finger: T2
+    pads:
+    - {part: E3, gate: B, pin: "K", pad: 10}
+  U1:
+    finger: U1
+    pads:
+    - {part: E3, gate: A, pin: "!Q", pad: 13}
+  U2:
+    finger: U2
+    pads:
+    - {part: E3, gate: B, pin: "J", pad: 7}
+  V1:
+    finger: V1
+    pads:
+    - {part: E3, gate: B, pin: "!Q", pad: 8}
+  V2:
+    finger: V2
+    pads:
+    - {part: E3, gate: B, pin: "Q", pad: 9}
+parts:
+  E1: {device: 7473, package: DIL14}
+  E2: {device: 7473, package: DIL14}
+  E3: {device: 7473, package: DIL14}
+  J1: {device: 0R, package: 0R_10}
+  J2: {device: 0R, package: 0R_10}
+  PAD1: {device: "1,6/0,8", package: "1,6_0,8"}
+  PAD2: {device: "1,6/0,8", package: "1,6_0,8"}
+  PAD3: {device: "1,6/0,8", package: "1,6_0,8"}
+  PAD4: {device: "1,6/0,8", package: "1,6_0,8"}
+jumpers:
+  J1: {state: merged, net: A1, absorbed: FF1}
+  J2: {state: merged, net: A1, absorbed: FF2}
+ignored:
+  PAD1: {kind: wirepad, net: K2}
+  PAD2: {kind: wirepad, net: K2}
+  PAD3: {kind: wirepad, net: A1}
+  PAD4: {kind: wirepad, net: A1}
+components:
+  7473: {model: parts/std/7473/7473.v, model_fingerprint: 901ebcb4ac54411c7df88998cb25575af80a4f3c754f254312b1e388b1a653d0, digest_sha256: 2740787318731359cffc5470986cef3800cba6401bcc93765e194ffc6060523f}
+instances: 6
+verified: none
+warnings:
+  - "J1: wire link installed — net FF1 merged into A1"
+  - "J2: wire link installed — net FF2 merged into A1"

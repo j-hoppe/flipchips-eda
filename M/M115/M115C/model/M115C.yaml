@@ -1,0 +1,180 @@
+module: M115C
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M115/M115C/kicad/M115C.kicad_sch
+source_sha256: 9acd43a94e927ca18c161440e0e8554cc6e4928567546b78602e366585391e05
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: A1, dir: I}
+  A2: {rail: +5V}
+  B1: {net: B1, dir: I}
+  C1: {net: C1, dir: I}
+  C2: {rail: GND}
+  D1: {net: D1, dir: O}
+  D2: {net: D2, dir: I}
+  E1: {net: E1, dir: I}
+  E2: {net: E2, dir: I}
+  F1: {net: F1, dir: I}
+  F2: {net: F2, dir: I}
+  H1: {net: H1, dir: I}
+  H2: {net: H2, dir: O}
+  J1: {net: J1, dir: O}
+  J2: {net: J2, dir: I}
+  K1: {net: K1, dir: I}
+  K2: {net: K2, dir: I}
+  L1: {net: L1, dir: I}
+  L2: {net: L2, dir: I}
+  M1: {net: M1, dir: I}
+  M2: {net: M2, dir: O}
+  N1: {net: N1, dir: O}
+  N2: {net: N2, dir: I}
+  P1: {net: P1, dir: I}
+  P2: {net: P2, dir: I}
+  R1: {net: R1, dir: I}
+  R2: {net: R2, dir: I}
+  S1: {net: S1, dir: I}
+  S2: {net: S2, dir: O}
+  T1: {rail: GND}
+  T2: {net: T2, dir: I}
+  U1: {net: U1, dir: O}
+  U2: {net: U2, dir: I}
+  V1: {net: V1, dir: O}
+  V2: {net: V2, dir: I}
+nets:
+  A1:
+    finger: A1
+    pads:
+    - {part: E1, gate: A, pin: "I0", pad: 1}
+  B1:
+    finger: B1
+    pads:
+    - {part: E1, gate: A, pin: "I1", pad: 2}
+  C1:
+    finger: C1
+    pads:
+    - {part: E1, gate: A, pin: "I2", pad: 13}
+  D1:
+    finger: D1
+    pads:
+    - {part: E1, gate: A, pin: "O", pad: 12}
+  D2:
+    finger: D2
+    pads:
+    - {part: E1, gate: B, pin: "I0", pad: 3}
+  E1:
+    finger: E1
+    pads:
+    - {part: E1, gate: C, pin: "I2", pad: 11}
+  E2:
+    finger: E2
+    pads:
+    - {part: E1, gate: B, pin: "I1", pad: 4}
+  F1:
+    finger: F1
+    pads:
+    - {part: E1, gate: C, pin: "I1", pad: 10}
+  F2:
+    finger: F2
+    pads:
+    - {part: E1, gate: B, pin: "I2", pad: 5}
+  H1:
+    finger: H1
+    pads:
+    - {part: E1, gate: C, pin: "I0", pad: 9}
+  H2:
+    finger: H2
+    pads:
+    - {part: E1, gate: B, pin: "O", pad: 6}
+  J1:
+    finger: J1
+    pads:
+    - {part: E1, gate: C, pin: "O", pad: 8}
+  J2:
+    finger: J2
+    pads:
+    - {part: E2, gate: B, pin: "I0", pad: 3}
+  K1:
+    finger: K1
+    pads:
+    - {part: E2, gate: C, pin: "I2", pad: 11}
+  K2:
+    finger: K2
+    pads:
+    - {part: E2, gate: B, pin: "I1", pad: 4}
+  L1:
+    finger: L1
+    pads:
+    - {part: E2, gate: C, pin: "I1", pad: 10}
+  L2:
+    finger: L2
+    pads:
+    - {part: E2, gate: B, pin: "I2", pad: 5}
+  M1:
+    finger: M1
+    pads:
+    - {part: E2, gate: C, pin: "I0", pad: 9}
+  M2:
+    finger: M2
+    pads:
+    - {part: E2, gate: B, pin: "O", pad: 6}
+  N1:
+    finger: N1
+    pads:
+    - {part: E2, gate: C, pin: "O", pad: 8}
+  N2:
+    finger: N2
+    pads:
+    - {part: E3, gate: A, pin: "I0", pad: 1}
+  P1:
+    finger: P1
+    pads:
+    - {part: E3, gate: B, pin: "I0", pad: 3}
+  P2:
+    finger: P2
+    pads:
+    - {part: E3, gate: A, pin: "I1", pad: 2}
+  R1:
+    finger: R1
+    pads:
+    - {part: E3, gate: B, pin: "I1", pad: 4}
+  R2:
+    finger: R2
+    pads:
+    - {part: E3, gate: A, pin: "I2", pad: 13}
+  S1:
+    finger: S1
+    pads:
+    - {part: E3, gate: B, pin: "I2", pad: 5}
+  S2:
+    finger: S2
+    pads:
+    - {part: E3, gate: A, pin: "O", pad: 12}
+  T2:
+    finger: T2
+    pads:
+    - {part: E3, gate: C, pin: "I2", pad: 11}
+  U1:
+    finger: U1
+    pads:
+    - {part: E3, gate: B, pin: "O", pad: 6}
+  U2:
+    finger: U2
+    pads:
+    - {part: E3, gate: C, pin: "I1", pad: 10}
+  V1:
+    finger: V1
+    pads:
+    - {part: E3, gate: C, pin: "O", pad: 8}
+  V2:
+    finger: V2
+    pads:
+    - {part: E3, gate: C, pin: "I0", pad: 9}
+parts:
+  E1: {device: 7410, package: DIL14}
+  E2: {device: 7410, package: DIL14}
+  E3: {device: 7410, package: DIL14}
+components:
+  7410: {model: parts/std/7410/7410.v, model_fingerprint: e7be25f07e2122f37da3b1bc473866f7b2f351224264cb02ea08b0f3bb7f695d, digest_sha256: bfe289d44ddb6945056b955278fbd3cba21b930c46bbf039a85d7d8957c580d0}
+instances: 8
+verified: simulated-vs-tst  # M115C.TST, 140 steps, 0 errors, evidence: flipchiptester/kicad2verilog/data/M/M115/M115C/sim.log

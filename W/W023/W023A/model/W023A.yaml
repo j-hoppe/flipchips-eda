@@ -1,0 +1,134 @@
+module: W023A
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/W/W023/W023A/kicad/W023A.kicad_sch
+source_sha256: 67f65bc9acf2c4b7cd8857e05ad73b34a4d3f5e1f7537ff196561d67dd017b22
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A2: {net: "Net-(U$2A-1)", dir: I}
+  B2: {net: "Net-(U$2B-1)", dir: I}
+  C2: {net: "Net-(RED1-P)", dir: I}
+  D2: {net: "Net-(ORN1-P)", dir: I}
+  E2: {net: "Net-(U$2E-1)", dir: I}
+  F2: {net: "Net-(GRN1-P)", dir: I}
+  H2: {net: "Net-(BLU1-P)", dir: I}
+  J2: {net: "Net-(U$2H-1)", dir: I}
+  K2: {net: "Net-(GRY1-P)", dir: I}
+  L2: {net: "Net-(U$2J-1)", dir: I}
+  M2: {net: "Net-(BLK2-P)", dir: I}
+  N2: {net: "Net-(BRN2-P)", dir: I}
+  P2: {net: "Net-(RED2-P)", dir: I}
+  R2: {net: "Net-(ORN2-P)", dir: I}
+  S2: {net: "Net-(U$2O-1)", dir: I}
+  T2: {net: "Net-(GRN2-P)", dir: I}
+  U2: {net: "Net-(BLU2-P)", dir: I}
+  V2: {net: "Net-(U$2R-1)", dir: I}
+nets:
+  A2:
+    label: "Net-(U$2A-1)"
+    finger: A2
+    pads:
+    - {part: J1, gate: A, pin: "1", pad: 1}
+    - {part: BLK1, gate: A, pin: "P", pad: P$1}
+    - {part: J1, gate: A, pin: "2", pad: 2}
+  B2:
+    label: "Net-(U$2B-1)"
+    finger: B2
+    pads:
+    - {part: J2, gate: A, pin: "1", pad: 1}
+    - {part: BRN1, gate: A, pin: "P", pad: P$1}
+    - {part: J2, gate: A, pin: "2", pad: 2}
+  C2:
+    label: "Net-(RED1-P)"
+    finger: C2
+    pads:
+    - {part: RED1, gate: A, pin: "P", pad: P$1}
+  D2:
+    label: "Net-(ORN1-P)"
+    finger: D2
+    pads:
+    - {part: ORN1, gate: A, pin: "P", pad: P$1}
+  E2:
+    label: "Net-(U$2E-1)"
+    finger: E2
+    pads:
+    - {part: YEL1, gate: A, pin: "P", pad: P$1}
+  F2:
+    label: "Net-(GRN1-P)"
+    finger: F2
+    pads:
+    - {part: GRN1, gate: A, pin: "P", pad: P$1}
+  H2:
+    label: "Net-(BLU1-P)"
+    finger: H2
+    pads:
+    - {part: BLU1, gate: A, pin: "P", pad: P$1}
+  J2:
+    label: "Net-(U$2H-1)"
+    finger: J2
+    pads:
+    - {part: VIO1, gate: A, pin: "P", pad: P$1}
+  K2:
+    label: "Net-(GRY1-P)"
+    finger: K2
+    pads:
+    - {part: GRY1, gate: A, pin: "P", pad: P$1}
+  L2:
+    label: "Net-(U$2J-1)"
+    finger: L2
+    pads:
+    - {part: WHT1, gate: A, pin: "P", pad: P$1}
+  M2:
+    label: "Net-(BLK2-P)"
+    finger: M2
+    pads:
+    - {part: BLK2, gate: A, pin: "P", pad: P$1}
+  N2:
+    label: "Net-(BRN2-P)"
+    finger: N2
+    pads:
+    - {part: BRN2, gate: A, pin: "P", pad: P$1}
+  P2:
+    label: "Net-(RED2-P)"
+    finger: P2
+    pads:
+    - {part: RED2, gate: A, pin: "P", pad: P$1}
+  R2:
+    label: "Net-(ORN2-P)"
+    finger: R2
+    pads:
+    - {part: ORN2, gate: A, pin: "P", pad: P$1}
+  S2:
+    label: "Net-(U$2O-1)"
+    finger: S2
+    pads:
+    - {part: YEL2, gate: A, pin: "P", pad: P$1}
+  T2:
+    label: "Net-(GRN2-P)"
+    finger: T2
+    pads:
+    - {part: GRN2, gate: A, pin: "P", pad: P$1}
+  U2:
+    label: "Net-(BLU2-P)"
+    finger: U2
+    pads:
+    - {part: BLU2, gate: A, pin: "P", pad: P$1}
+  V2:
+    label: "Net-(U$2R-1)"
+    finger: V2
+    pads:
+    - {part: VIO2, gate: A, pin: "P", pad: P$1}
+parts:
+  J1: {device: J10MM, package: 10}
+  J2: {device: J10MM, package: 10}
+jumpers:
+  J1: {state: merged, net: "Net-(U$2A-1)", absorbed: "Net-(BLK1-P)"}
+  J2: {state: merged, net: "Net-(U$2B-1)", absorbed: "Net-(BRN1-P)"}
+components:
+instances: 0
+verified: none
+warnings:
+  - "J1: wire link installed — net Net-(BLK1-P) merged into Net-(U$2A-1)"
+  - "J2: wire link installed — net Net-(BRN1-P) merged into Net-(U$2B-1)"
+  - "unmodeled parts: ['BLK1 (kicad-import/PAD-0465)', 'BLK2 (kicad-import/PAD-0465)', 'BLU1 (kicad-import/PAD-0465)', 'BLU2 (kicad-import/PAD-0465)', 'BRN1 (kicad-import/PAD-0465)', 'BRN2 (kicad-import/PAD-0465)', 'GRN1 (kicad-import/PAD-0465)', 'GRN2 (kicad-import/PAD-0465)', 'GRY1 (kicad-import/PAD-0465)', 'ORN1 (kicad-import/PAD-0465)', 'ORN2 (kicad-import/PAD-0465)', 'RED1 (kicad-import/PAD-0465)', 'RED2 (kicad-import/PAD-0465)', 'VIO1 (kicad-import/PAD-0465)', 'VIO2 (kicad-import/PAD-0465)', 'WHT1 (kicad-import/PAD-0465)', 'YEL1 (kicad-import/PAD-0465)', 'YEL2 (kicad-import/PAD-0465)']"

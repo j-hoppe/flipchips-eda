@@ -1,0 +1,143 @@
+module: G624C
+source: //vmware-host/Shared Folders/RetroCmp/dec/flipchips/database/G/G624/G624C/kicad/G624C.kicad_sch
+source_sha256: a3ef5cd783afe99444ae1ab0e60ae5cf67345ec044fefc4d5098323f8da26bfa
+generated: 2026-12-03
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  B2: {net: "Net-(U$1B-1)", dir: I}
+  C2: {net: "Net-(U$1C-1)", dir: I}
+  D2: {net: "Net-(U$1D-1)", dir: I}
+  E2: {net: "Net-(U$1E-1)", dir: I}
+  F2: {net: "Net-(U$1F-1)", dir: I}
+  H2: {net: "Net-(U$1G-1)", dir: I}
+  J2: {net: "Net-(U$1H-1)", dir: I}
+  K2: {net: "Net-(U$1I-1)", dir: I}
+  L2: {net: "Net-(U$1J-1)", dir: I}
+  M2: {net: "Net-(U$1K-1)", dir: I}
+  N2: {net: "Net-(U$1L-1)", dir: I}
+  P2: {net: "Net-(U$1M-1)", dir: I}
+  R2: {net: "Net-(U$1N-1)", dir: I}
+  S2: {net: "Net-(U$1O-1)", dir: I}
+  T2: {net: "Net-(U$1P-1)", dir: I}
+  U2: {net: "Net-(U$1Q-1)", dir: I}
+  V2: {net: "Net-(U$1R-1)", dir: I}
+nets:
+  B2:
+    label: "Net-(U$1B-1)"
+    finger: B2
+    pads:
+    - {part: R6, gate: A, pin: "1", pad: 1}
+  C2:
+    label: "Net-(U$1C-1)"
+    finger: C2
+    pads:
+    - {part: C8, gate: A, pin: "1", pad: 1}
+    - {part: C9, gate: A, pin: "+", pad: +}
+  D2:
+    label: "Net-(U$1D-1)"
+    finger: D2
+    pads:
+    - {part: R6, gate: A, pin: "2", pad: 2}
+  E2:
+    label: "Net-(U$1E-1)"
+    finger: E2
+    pads:
+    - {part: C1, gate: A, pin: "1", pad: 1}
+    - {part: C2, gate: A, pin: "+", pad: +}
+  F2:
+    label: "Net-(U$1F-1)"
+    finger: F2
+    pads:
+    - {part: C3, gate: A, pin: "2", pad: 2}
+    - {part: R1, gate: A, pin: "1", pad: 1}
+  H2:
+    label: "Net-(U$1G-1)"
+    finger: H2
+    pads:
+    - {part: C1, gate: A, pin: "2", pad: 2}
+    - {part: C2, gate: A, pin: "-", pad: -}
+  J2:
+    label: "Net-(U$1H-1)"
+    finger: J2
+    pads:
+    - {part: C3, gate: A, pin: "1", pad: 1}
+  K2:
+    label: "Net-(U$1I-1)"
+    finger: K2
+    pads:
+    - {part: C4, gate: A, pin: "2", pad: 2}
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  L2:
+    label: "Net-(U$1J-1)"
+    finger: L2
+    pads:
+    - {part: C5, gate: A, pin: "2", pad: 2}
+    - {part: R3, gate: A, pin: "1", pad: 1}
+  M2:
+    label: "Net-(U$1K-1)"
+    finger: M2
+    pads:
+    - {part: C6, gate: A, pin: "2", pad: 2}
+    - {part: R4, gate: A, pin: "1", pad: 1}
+  N2:
+    label: "Net-(U$1L-1)"
+    finger: N2
+    pads:
+    - {part: C7, gate: A, pin: "2", pad: 2}
+    - {part: R5, gate: A, pin: "1", pad: 1}
+  P2:
+    label: "Net-(U$1M-1)"
+    finger: P2
+    pads:
+    - {part: C7, gate: A, pin: "1", pad: 1}
+    - {part: R5, gate: A, pin: "2", pad: 2}
+  R2:
+    label: "Net-(U$1N-1)"
+    finger: R2
+    pads:
+    - {part: C6, gate: A, pin: "1", pad: 1}
+    - {part: R4, gate: A, pin: "2", pad: 2}
+  S2:
+    label: "Net-(U$1O-1)"
+    finger: S2
+    pads:
+    - {part: C5, gate: A, pin: "1", pad: 1}
+    - {part: R3, gate: A, pin: "2", pad: 2}
+  T2:
+    label: "Net-(U$1P-1)"
+    finger: T2
+    pads:
+    - {part: C4, gate: A, pin: "1", pad: 1}
+    - {part: R2, gate: A, pin: "2", pad: 2}
+  U2:
+    label: "Net-(U$1Q-1)"
+    finger: U2
+    pads:
+    - {part: R1, gate: A, pin: "2", pad: 2}
+  V2:
+    label: "Net-(U$1R-1)"
+    finger: V2
+    pads:
+    - {part: C8, gate: A, pin: "2", pad: 2}
+    - {part: C9, gate: A, pin: "-", pad: -}
+parts:
+  C1: {device: ".01uF", package: C050-025X075}
+  C2: {device: 20uF, package: E28-8}
+  C3: {device: 1nF, package: C050-025X075}
+  C4: {device: 680pF, package: C150-054X183}
+  C5: {device: 680pF, package: C150-054X183}
+  C6: {device: 680pF, package: C050-025X075}
+  C7: {device: 680pF, package: C050-025X075}
+  C8: {device: ".01uF", package: C050-025X075}
+  C9: {device: 20uF, package: E28-8}
+  R1: {device: "20 10W 1%", package: 0944_51}
+  R2: {device: "56 10W 1%", package: 0944_51}
+  R3: {device: "56 10W 1%", package: 0944_51}
+  R4: {device: "56 10W 1%", package: 0944_51}
+  R5: {device: "56 10W 1%", package: 0944_51}
+  R6: {device: "470 1/2W", package: 0411_15}
+components:
+instances: 0
+verified: none

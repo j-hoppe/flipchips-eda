@@ -1,0 +1,188 @@
+module: M113C
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M113/M113C/kicad/M113C.kicad_sch
+source_sha256: cf1b1e0c3aa89050bf4acda517f6c8e16e6360bbab7b94b613c85acc4dd8a53b
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: A1, dir: I}
+  A2: {rail: +5V}
+  B1: {net: B1, dir: I}
+  C1: {net: C1, dir: O}
+  C2: {rail: GND}
+  D1: {net: D1, dir: I}
+  D2: {net: D2, dir: I}
+  E1: {net: E1, dir: I}
+  E2: {net: E2, dir: I}
+  F1: {net: F1, dir: O}
+  F2: {net: F2, dir: O}
+  H1: {net: H1, dir: I}
+  H2: {net: H2, dir: I}
+  J1: {net: J1, dir: I}
+  J2: {net: J2, dir: I}
+  K1: {net: K1, dir: O}
+  K2: {net: K2, dir: O}
+  L1: {net: L1, dir: I}
+  L2: {net: L2, dir: I}
+  M1: {net: M1, dir: I}
+  M2: {net: M2, dir: I}
+  N1: {net: N1, dir: O}
+  N2: {net: N2, dir: O}
+  P1: {net: P1, dir: I}
+  P2: {net: P2, dir: I}
+  R1: {net: R1, dir: I}
+  R2: {net: R2, dir: I}
+  S1: {net: S1, dir: O}
+  S2: {net: S2, dir: O}
+  T1: {rail: GND}
+  T2: {net: T2, dir: I}
+  U1: {net: U1, dir: I, pullup: true}
+  U2: {net: U2, dir: I}
+  V1: {net: V1, dir: I, pullup: true}
+  V2: {net: V2, dir: O}
+nets:
+  A1:
+    finger: A1
+    pads:
+    - {part: E1, gate: A, pin: "I0", pad: 1}
+  B1:
+    finger: B1
+    pads:
+    - {part: E1, gate: A, pin: "I1", pad: 2}
+  C1:
+    finger: C1
+    pads:
+    - {part: E1, gate: A, pin: "O", pad: 3}
+  D1:
+    finger: D1
+    pads:
+    - {part: E1, gate: B, pin: "I0", pad: 4}
+  D2:
+    finger: D2
+    pads:
+    - {part: E1, gate: D, pin: "I1", pad: 13}
+  E1:
+    finger: E1
+    pads:
+    - {part: E1, gate: B, pin: "I1", pad: 5}
+  E2:
+    finger: E2
+    pads:
+    - {part: E1, gate: D, pin: "I0", pad: 12}
+  F1:
+    finger: F1
+    pads:
+    - {part: E1, gate: B, pin: "O", pad: 6}
+  F2:
+    finger: F2
+    pads:
+    - {part: E1, gate: D, pin: "O", pad: 11}
+  H1:
+    finger: H1
+    pads:
+    - {part: E2, gate: B, pin: "I0", pad: 4}
+  H2:
+    finger: H2
+    pads:
+    - {part: E1, gate: C, pin: "I1", pad: 10}
+  J1:
+    finger: J1
+    pads:
+    - {part: E2, gate: B, pin: "I1", pad: 5}
+  J2:
+    finger: J2
+    pads:
+    - {part: E1, gate: C, pin: "I0", pad: 9}
+  K1:
+    finger: K1
+    pads:
+    - {part: E2, gate: B, pin: "O", pad: 6}
+  K2:
+    finger: K2
+    pads:
+    - {part: E1, gate: C, pin: "O", pad: 8}
+  L1:
+    finger: L1
+    pads:
+    - {part: E3, gate: A, pin: "I0", pad: 1}
+  L2:
+    finger: L2
+    pads:
+    - {part: E2, gate: C, pin: "I1", pad: 10}
+  M1:
+    finger: M1
+    pads:
+    - {part: E3, gate: A, pin: "I1", pad: 2}
+  M2:
+    finger: M2
+    pads:
+    - {part: E2, gate: C, pin: "I0", pad: 9}
+  N1:
+    finger: N1
+    pads:
+    - {part: E3, gate: A, pin: "O", pad: 3}
+  N2:
+    finger: N2
+    pads:
+    - {part: E2, gate: C, pin: "O", pad: 8}
+  P1:
+    finger: P1
+    pads:
+    - {part: E3, gate: B, pin: "I0", pad: 4}
+  P2:
+    finger: P2
+    pads:
+    - {part: E3, gate: D, pin: "I1", pad: 13}
+  R1:
+    finger: R1
+    pads:
+    - {part: E3, gate: B, pin: "I1", pad: 5}
+  R2:
+    finger: R2
+    pads:
+    - {part: E3, gate: D, pin: "I0", pad: 12}
+  S1:
+    finger: S1
+    pads:
+    - {part: E3, gate: B, pin: "O", pad: 6}
+  S2:
+    finger: S2
+    pads:
+    - {part: E3, gate: D, pin: "O", pad: 11}
+  T2:
+    finger: T2
+    pads:
+    - {part: E3, gate: C, pin: "I1", pad: 10}
+  U1:
+    finger: U1
+    pullup: true
+    pads:
+    - {part: R1, gate: A, pin: "2", pad: 2}
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  U2:
+    finger: U2
+    pads:
+    - {part: E3, gate: C, pin: "I0", pad: 9}
+  V1:
+    finger: V1
+    pullup: true
+    pads:
+    - {part: R3, gate: A, pin: "1", pad: 1}
+    - {part: R4, gate: A, pin: "2", pad: 2}
+  V2:
+    finger: V2
+    pads:
+    - {part: E3, gate: C, pin: "O", pad: 8}
+parts:
+  E1: {device: 7400, package: DIL14}
+  E2: {device: 7400, package: DIL14}
+  E3: {device: 7400, package: DIL14}
+  R1: {device: 750, package: 0207_10}
+  R2: {device: 330, package: 0207_10}
+  R3: {device: 330, package: 0207_10}
+  R4: {device: 750, package: 0207_10}
+components:
+  7400: {model: parts/std/7400/7400.v, model_fingerprint: d8c93941edebebc5df0dda9e5442e11554ee67e1ebaaf2bdce17cb8ecf2aaee8, digest_sha256: 11f1bda98ce7a88a2392359de26218cbc0783792b8f02c2e0abcf3f57b08628d}
+instances: 10
+verified: none

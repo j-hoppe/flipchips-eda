@@ -1,0 +1,62 @@
+module: G717norev
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/G/G717/G717norev/kicad/G717.kicad_sch
+source_sha256: 61937dc47594566122e01449c469cd75a3ecb8680a1cc0aa4804a902b22f5caf
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  C2: {rail: GND}
+  F2: {rail: GND}
+  J2: {rail: GND}
+  K2: {net: "Net-(U$3I-1)", dir: I}
+  L2: {rail: GND}
+  M2: {net: "Net-(U$3K-1)", dir: I}
+  N2: {rail: GND}
+  P2: {net: "Net-(U$3M-1)", dir: I}
+  R2: {rail: GND}
+  S2: {net: "Net-(U$3O-1)", dir: I}
+  T2: {net: "Net-(U$3P-1)", dir: I}
+  U2: {rail: GND}
+  V2: {net: "Net-(U$3R-1)", dir: I}
+nets:
+  K2:
+    label: "Net-(U$3I-1)"
+    finger: K2
+    pads:
+    - {part: R6, gate: A, pin: "1", pad: 1}
+  M2:
+    label: "Net-(U$3K-1)"
+    finger: M2
+    pads:
+    - {part: R5, gate: A, pin: "1", pad: 1}
+  P2:
+    label: "Net-(U$3M-1)"
+    finger: P2
+    pads:
+    - {part: R4, gate: A, pin: "1", pad: 1}
+  S2:
+    label: "Net-(U$3O-1)"
+    finger: S2
+    pads:
+    - {part: R3, gate: A, pin: "1", pad: 1}
+  T2:
+    label: "Net-(U$3P-1)"
+    finger: T2
+    pads:
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  V2:
+    label: "Net-(U$3R-1)"
+    finger: V2
+    pads:
+    - {part: R1, gate: A, pin: "1", pad: 1}
+parts:
+  R1: {device: 100, package: 0207_10}
+  R2: {device: 100, package: 0207_10}
+  R3: {device: 100, package: 0207_10}
+  R4: {device: 100, package: 0207_10}
+  R5: {device: 100, package: 0207_10}
+  R6: {device: 100, package: 0207_10}
+components:
+instances: 0
+verified: none

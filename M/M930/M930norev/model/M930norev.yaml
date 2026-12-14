@@ -1,0 +1,527 @@
+module: M930norev
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M930/M930norev/kicad/M930.kicad_sch
+source_sha256: fd53056a8a373781c4cf01ab2e866858f3e02ad61958373fc6015329be7059f2
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  AA1: {net: AA1, dir: I, pullup: true}
+  AA2: {rail: +5V}
+  AB1: {net: AB1, dir: I, pullup: true}
+  AB2: {rail: GND}
+  AC1: {net: AC1, dir: I, pullup: true}
+  AC2: {rail: GND}
+  AD1: {net: AD1, dir: I, pullup: true}
+  AD2: {net: AD2, dir: I, pullup: true}
+  AE1: {net: AE1, dir: I, pullup: true}
+  AE2: {net: AE2, dir: I, pullup: true}
+  AF1: {net: AF1, dir: I, pullup: true}
+  AF2: {net: AF2, dir: I, pullup: true}
+  AH1: {net: AH1, dir: I, pullup: true}
+  AH2: {net: AH2, dir: I, pullup: true}
+  AJ1: {net: AJ1, dir: I, pullup: true}
+  AJ2: {net: AJ2, dir: I, pullup: true}
+  AK1: {net: AK1, dir: I, pullup: true}
+  AK2: {net: AK2, dir: I, pullup: true}
+  AL1: {net: AL1, dir: I, pullup: true}
+  AL2: {net: AL2, dir: I, pullup: true}
+  AM1: {net: AM1, dir: I, pullup: true}
+  AM2: {net: AM2, dir: I, pullup: true}
+  AN1: {rail: GND}
+  AN2: {net: AN2, dir: I, pullup: true}
+  AP1: {rail: GND}
+  AP2: {net: AP2, dir: I, pullup: true}
+  AR1: {rail: GND}
+  AR2: {net: AR2, dir: I, pullup: true}
+  AS1: {rail: GND}
+  AS2: {net: AS2, dir: I, pullup: true}
+  AT1: {rail: GND}
+  AT2: {net: AT2, dir: I, pullup: true}
+  AU1: {net: AU1, dir: I, pullup: true}
+  AU2: {net: AU2, dir: I, pullup: true}
+  AV1: {net: AV1, dir: I, pullup: true}
+  AV2: {rail: GND}
+  BA1: {net: BA1, dir: I, pullup: true}
+  BA2: {rail: +5V}
+  BB1: {net: BB1, dir: I, pullup: true}
+  BB2: {rail: GND}
+  BC1: {net: BC1, dir: I, pullup: true}
+  BC2: {rail: GND}
+  BD1: {rail: GND}
+  BD2: {net: BD2, dir: I, pullup: true}
+  BE1: {rail: GND}
+  BE2: {net: BE2, dir: I, pullup: true}
+  BF1: {net: BF1, dir: I, pullup: true}
+  BF2: {net: BF2, dir: I, pullup: true}
+  BH1: {net: BH1, dir: I, pullup: true}
+  BH2: {net: BH2, dir: I, pullup: true}
+  BJ1: {net: BJ1, dir: I, pullup: true}
+  BJ2: {net: BJ2, dir: I, pullup: true}
+  BK1: {net: BK1, dir: I, pullup: true}
+  BK2: {net: BK2, dir: I, pullup: true}
+  BL1: {net: BL1, dir: I, pullup: true}
+  BL2: {net: BL2, dir: I, pullup: true}
+  BM1: {net: BM1, dir: I, pullup: true}
+  BM2: {net: BM2, dir: I, pullup: true}
+  BN1: {net: BN1, dir: I, pullup: true}
+  BN2: {net: BN2, dir: I, pullup: true}
+  BP1: {net: BP1, dir: I, pullup: true}
+  BP2: {net: BP2, dir: I, pullup: true}
+  BR1: {net: BR1, dir: I, pullup: true}
+  BR2: {net: BR2, dir: I, pullup: true}
+  BS1: {net: BS1, dir: I, pullup: true}
+  BS2: {net: BS2, dir: I, pullup: true}
+  BT1: {rail: GND}
+  BT2: {net: BT2, dir: I, pullup: true}
+  BU1: {net: BU1, dir: I, pullup: true}
+  BU2: {net: BU2, dir: I, pullup: true}
+  BV1: {net: BV1, dir: I, pullup: true}
+  BV2: {rail: GND}
+nets:
+  AA1:
+    finger: AA1
+    pullup: true
+    pads:
+    - {part: R41, gate: A, pin: "1", pad: 1}
+    - {part: R42, gate: A, pin: "2", pad: 2}
+  AB1:
+    finger: AB1
+    pullup: true
+    pads:
+    - {part: R39, gate: A, pin: "1", pad: 1}
+    - {part: R40, gate: A, pin: "2", pad: 2}
+  AC1:
+    finger: AC1
+    pullup: true
+    pads:
+    - {part: R37, gate: A, pin: "1", pad: 1}
+    - {part: R38, gate: A, pin: "2", pad: 2}
+  AD1:
+    finger: AD1
+    pullup: true
+    pads:
+    - {part: R35, gate: A, pin: "1", pad: 1}
+    - {part: R36, gate: A, pin: "2", pad: 2}
+  AD2:
+    finger: AD2
+    pullup: true
+    pads:
+    - {part: R15, gate: A, pin: "1", pad: 1}
+    - {part: R16, gate: A, pin: "2", pad: 2}
+  AE1:
+    finger: AE1
+    pullup: true
+    pads:
+    - {part: R33, gate: A, pin: "1", pad: 1}
+    - {part: R34, gate: A, pin: "2", pad: 2}
+  AE2:
+    finger: AE2
+    pullup: true
+    pads:
+    - {part: R17, gate: A, pin: "1", pad: 1}
+    - {part: R18, gate: A, pin: "2", pad: 2}
+  AF1:
+    finger: AF1
+    pullup: true
+    pads:
+    - {part: R31, gate: A, pin: "1", pad: 1}
+    - {part: R32, gate: A, pin: "2", pad: 2}
+  AF2:
+    finger: AF2
+    pullup: true
+    pads:
+    - {part: R19, gate: A, pin: "1", pad: 1}
+    - {part: R20, gate: A, pin: "2", pad: 2}
+  AH1:
+    finger: AH1
+    pullup: true
+    pads:
+    - {part: R29, gate: A, pin: "1", pad: 1}
+    - {part: R30, gate: A, pin: "2", pad: 2}
+  AH2:
+    finger: AH2
+    pullup: true
+    pads:
+    - {part: R21, gate: A, pin: "1", pad: 1}
+    - {part: R22, gate: A, pin: "2", pad: 2}
+  AJ1:
+    finger: AJ1
+    pullup: true
+    pads:
+    - {part: R111, gate: A, pin: "1", pad: 1}
+    - {part: R112, gate: A, pin: "2", pad: 2}
+  AJ2:
+    finger: AJ2
+    pullup: true
+    pads:
+    - {part: R23, gate: A, pin: "1", pad: 1}
+    - {part: R24, gate: A, pin: "2", pad: 2}
+  AK1:
+    finger: AK1
+    pullup: true
+    pads:
+    - {part: R109, gate: A, pin: "1", pad: 1}
+    - {part: R110, gate: A, pin: "2", pad: 2}
+  AK2:
+    finger: AK2
+    pullup: true
+    pads:
+    - {part: R25, gate: A, pin: "1", pad: 1}
+    - {part: R26, gate: A, pin: "2", pad: 2}
+  AL1:
+    finger: AL1
+    pullup: true
+    pads:
+    - {part: R107, gate: A, pin: "1", pad: 1}
+    - {part: R108, gate: A, pin: "2", pad: 2}
+  AL2:
+    finger: AL2
+    pullup: true
+    pads:
+    - {part: R27, gate: A, pin: "1", pad: 1}
+    - {part: R28, gate: A, pin: "2", pad: 2}
+  AM1:
+    finger: AM1
+    pullup: true
+    pads:
+    - {part: R105, gate: A, pin: "1", pad: 1}
+    - {part: R106, gate: A, pin: "2", pad: 2}
+  AM2:
+    finger: AM2
+    pullup: true
+    pads:
+    - {part: R71, gate: A, pin: "1", pad: 1}
+    - {part: R72, gate: A, pin: "2", pad: 2}
+  AN2:
+    finger: AN2
+    pullup: true
+    pads:
+    - {part: R73, gate: A, pin: "1", pad: 1}
+    - {part: R74, gate: A, pin: "2", pad: 2}
+  AP2:
+    finger: AP2
+    pullup: true
+    pads:
+    - {part: R75, gate: A, pin: "1", pad: 1}
+    - {part: R76, gate: A, pin: "2", pad: 2}
+  AR2:
+    finger: AR2
+    pullup: true
+    pads:
+    - {part: R77, gate: A, pin: "1", pad: 1}
+    - {part: R78, gate: A, pin: "2", pad: 2}
+  AS2:
+    finger: AS2
+    pullup: true
+    pads:
+    - {part: R79, gate: A, pin: "1", pad: 1}
+    - {part: R80, gate: A, pin: "2", pad: 2}
+  AT2:
+    finger: AT2
+    pullup: true
+    pads:
+    - {part: R81, gate: A, pin: "1", pad: 1}
+    - {part: R82, gate: A, pin: "2", pad: 2}
+  AU1:
+    finger: AU1
+    pullup: true
+    pads:
+    - {part: R103, gate: A, pin: "1", pad: 1}
+  AU2:
+    finger: AU2
+    pullup: true
+    pads:
+    - {part: R83, gate: A, pin: "1", pad: 1}
+    - {part: R84, gate: A, pin: "2", pad: 2}
+  AV1:
+    finger: AV1
+    pullup: true
+    pads:
+    - {part: R101, gate: A, pin: "1", pad: 1}
+  BA1:
+    finger: BA1
+    pullup: true
+    pads:
+    - {part: R55, gate: A, pin: "1", pad: 1}
+  BB1:
+    finger: BB1
+    pullup: true
+    pads:
+    - {part: R53, gate: A, pin: "1", pad: 1}
+    - {part: R54, gate: A, pin: "2", pad: 2}
+  BC1:
+    finger: BC1
+    pullup: true
+    pads:
+    - {part: R51, gate: A, pin: "1", pad: 1}
+    - {part: R52, gate: A, pin: "2", pad: 2}
+  BD2:
+    finger: BD2
+    pullup: true
+    pads:
+    - {part: R1, gate: A, pin: "1", pad: 1}
+    - {part: R2, gate: A, pin: "2", pad: 2}
+  BE2:
+    finger: BE2
+    pullup: true
+    pads:
+    - {part: R3, gate: A, pin: "1", pad: 1}
+    - {part: R4, gate: A, pin: "2", pad: 2}
+  BF1:
+    finger: BF1
+    pullup: true
+    pads:
+    - {part: C6, gate: A, pin: "1", pad: 1}
+    - {part: R49, gate: A, pin: "1", pad: 1}
+  BF2:
+    finger: BF2
+    pullup: true
+    pads:
+    - {part: C7, gate: A, pin: "1", pad: 1}
+    - {part: R5, gate: A, pin: "1", pad: 1}
+  BH1:
+    finger: BH1
+    pullup: true
+    pads:
+    - {part: R47, gate: A, pin: "1", pad: 1}
+    - {part: R48, gate: A, pin: "2", pad: 2}
+  BH2:
+    finger: BH2
+    pullup: true
+    pads:
+    - {part: R7, gate: A, pin: "1", pad: 1}
+    - {part: R8, gate: A, pin: "2", pad: 2}
+  BJ1:
+    finger: BJ1
+    pullup: true
+    pads:
+    - {part: R45, gate: A, pin: "1", pad: 1}
+    - {part: R46, gate: A, pin: "2", pad: 2}
+  BJ2:
+    finger: BJ2
+    pullup: true
+    pads:
+    - {part: R10, gate: A, pin: "2", pad: 2}
+    - {part: R9, gate: A, pin: "1", pad: 1}
+  BK1:
+    finger: BK1
+    pullup: true
+    pads:
+    - {part: R43, gate: A, pin: "1", pad: 1}
+    - {part: R44, gate: A, pin: "2", pad: 2}
+  BK2:
+    finger: BK2
+    pullup: true
+    pads:
+    - {part: R11, gate: A, pin: "1", pad: 1}
+    - {part: R12, gate: A, pin: "2", pad: 2}
+  BL1:
+    finger: BL1
+    pullup: true
+    pads:
+    - {part: R97, gate: A, pin: "1", pad: 1}
+    - {part: R98, gate: A, pin: "2", pad: 2}
+  BL2:
+    finger: BL2
+    pullup: true
+    pads:
+    - {part: R13, gate: A, pin: "1", pad: 1}
+    - {part: R14, gate: A, pin: "2", pad: 2}
+  BM1:
+    finger: BM1
+    pullup: true
+    pads:
+    - {part: R95, gate: A, pin: "1", pad: 1}
+    - {part: R96, gate: A, pin: "2", pad: 2}
+  BM2:
+    finger: BM2
+    pullup: true
+    pads:
+    - {part: R57, gate: A, pin: "1", pad: 1}
+    - {part: R58, gate: A, pin: "2", pad: 2}
+  BN1:
+    finger: BN1
+    pullup: true
+    pads:
+    - {part: R93, gate: A, pin: "1", pad: 1}
+    - {part: R94, gate: A, pin: "2", pad: 2}
+  BN2:
+    finger: BN2
+    pullup: true
+    pads:
+    - {part: R59, gate: A, pin: "1", pad: 1}
+    - {part: R60, gate: A, pin: "2", pad: 2}
+  BP1:
+    finger: BP1
+    pullup: true
+    pads:
+    - {part: R91, gate: A, pin: "1", pad: 1}
+    - {part: R92, gate: A, pin: "2", pad: 2}
+  BP2:
+    finger: BP2
+    pullup: true
+    pads:
+    - {part: R61, gate: A, pin: "1", pad: 1}
+    - {part: R62, gate: A, pin: "2", pad: 2}
+  BR1:
+    finger: BR1
+    pullup: true
+    pads:
+    - {part: R89, gate: A, pin: "1", pad: 1}
+    - {part: R90, gate: A, pin: "2", pad: 2}
+  BR2:
+    finger: BR2
+    pullup: true
+    pads:
+    - {part: R63, gate: A, pin: "1", pad: 1}
+    - {part: R64, gate: A, pin: "2", pad: 2}
+  BS1:
+    finger: BS1
+    pullup: true
+    pads:
+    - {part: R87, gate: A, pin: "1", pad: 1}
+    - {part: R88, gate: A, pin: "2", pad: 2}
+  BS2:
+    finger: BS2
+    pullup: true
+    pads:
+    - {part: R65, gate: A, pin: "1", pad: 1}
+    - {part: R66, gate: A, pin: "2", pad: 2}
+  BT2:
+    finger: BT2
+    pullup: true
+    pads:
+    - {part: R67, gate: A, pin: "1", pad: 1}
+    - {part: R68, gate: A, pin: "2", pad: 2}
+  BU1:
+    finger: BU1
+    pullup: true
+    pads:
+    - {part: R85, gate: A, pin: "1", pad: 1}
+    - {part: R86, gate: A, pin: "2", pad: 2}
+  BU2:
+    finger: BU2
+    pullup: true
+    pads:
+    - {part: R69, gate: A, pin: "1", pad: 1}
+    - {part: R70, gate: A, pin: "2", pad: 2}
+  BV1:
+    finger: BV1
+    pullup: true
+    pads:
+    - {part: R100, gate: A, pin: "2", pad: 2}
+    - {part: R99, gate: A, pin: "1", pad: 1}
+parts:
+  C6: {device: ".001", package: C050-025X075}
+  C7: {device: ".001", package: C050-025X075}
+  R1: {device: 120, package: 0207_10}
+  R10: {device: 383, package: 0207_10}
+  R100: {device: 383, package: 0207_10}
+  R101: {device: 120, package: 0207_10}
+  R103: {device: 120, package: 0207_10}
+  R105: {device: 120, package: 0207_10}
+  R106: {device: 383, package: 0207_10}
+  R107: {device: 120, package: 0207_10}
+  R108: {device: 383, package: 0207_10}
+  R109: {device: 120, package: 0207_10}
+  R11: {device: 120, package: 0207_10}
+  R110: {device: 383, package: 0207_10}
+  R111: {device: 120, package: 0207_10}
+  R112: {device: 383, package: 0207_10}
+  R12: {device: 383, package: 0207_10}
+  R13: {device: 120, package: 0207_10}
+  R14: {device: 383, package: 0207_10}
+  R15: {device: 120, package: 0207_10}
+  R16: {device: 383, package: 0207_10}
+  R17: {device: 120, package: 0207_10}
+  R18: {device: 383, package: 0207_10}
+  R19: {device: 120, package: 0207_10}
+  R2: {device: 383, package: 0207_10}
+  R20: {device: 383, package: 0207_10}
+  R21: {device: 120, package: 0207_10}
+  R22: {device: 383, package: 0207_10}
+  R23: {device: 120, package: 0207_10}
+  R24: {device: 383, package: 0207_10}
+  R25: {device: 120, package: 0207_10}
+  R26: {device: 383, package: 0207_10}
+  R27: {device: 120, package: 0207_10}
+  R28: {device: 383, package: 0207_10}
+  R29: {device: 120, package: 0207_10}
+  R3: {device: 120, package: 0207_10}
+  R30: {device: 383, package: 0207_10}
+  R31: {device: 120, package: 0207_10}
+  R32: {device: 383, package: 0207_10}
+  R33: {device: 120, package: 0207_10}
+  R34: {device: 383, package: 0207_10}
+  R35: {device: 120, package: 0207_10}
+  R36: {device: 383, package: 0207_10}
+  R37: {device: 120, package: 0207_10}
+  R38: {device: 383, package: 0207_10}
+  R39: {device: 120, package: 0207_10}
+  R4: {device: 383, package: 0207_10}
+  R40: {device: 383, package: 0207_10}
+  R41: {device: 120, package: 0207_10}
+  R42: {device: 383, package: 0207_10}
+  R43: {device: 120, package: 0207_10}
+  R44: {device: 383, package: 0207_10}
+  R45: {device: 120, package: 0207_10}
+  R46: {device: 383, package: 0207_10}
+  R47: {device: 120, package: 0207_10}
+  R48: {device: 383, package: 0207_10}
+  R49: {device: 383, package: 0207_10}
+  R5: {device: 383, package: 0207_10}
+  R51: {device: 120, package: 0207_10}
+  R52: {device: 383, package: 0207_10}
+  R53: {device: 120, package: 0207_10}
+  R54: {device: 383, package: 0207_10}
+  R55: {device: 120, package: 0207_10}
+  R57: {device: 120, package: 0207_10}
+  R58: {device: 383, package: 0207_10}
+  R59: {device: 120, package: 0207_10}
+  R60: {device: 383, package: 0207_10}
+  R61: {device: 120, package: 0207_10}
+  R62: {device: 383, package: 0207_10}
+  R63: {device: 120, package: 0207_10}
+  R64: {device: 383, package: 0207_10}
+  R65: {device: 120, package: 0207_10}
+  R66: {device: 383, package: 0207_10}
+  R67: {device: 120, package: 0207_10}
+  R68: {device: 383, package: 0207_10}
+  R69: {device: 120, package: 0207_10}
+  R7: {device: 120, package: 0207_10}
+  R70: {device: 383, package: 0207_10}
+  R71: {device: 120, package: 0207_10}
+  R72: {device: 383, package: 0207_10}
+  R73: {device: 120, package: 0207_10}
+  R74: {device: 383, package: 0207_10}
+  R75: {device: 120, package: 0207_10}
+  R76: {device: 383, package: 0207_10}
+  R77: {device: 120, package: 0207_10}
+  R78: {device: 383, package: 0207_10}
+  R79: {device: 120, package: 0207_10}
+  R8: {device: 383, package: 0207_10}
+  R80: {device: 383, package: 0207_10}
+  R81: {device: 120, package: 0207_10}
+  R82: {device: 383, package: 0207_10}
+  R83: {device: 120, package: 0207_10}
+  R84: {device: 383, package: 0207_10}
+  R85: {device: 120, package: 0207_10}
+  R86: {device: 383, package: 0207_10}
+  R87: {device: 120, package: 0207_10}
+  R88: {device: 383, package: 0207_10}
+  R89: {device: 120, package: 0207_10}
+  R9: {device: 120, package: 0207_10}
+  R90: {device: 383, package: 0207_10}
+  R91: {device: 120, package: 0207_10}
+  R92: {device: 383, package: 0207_10}
+  R93: {device: 120, package: 0207_10}
+  R94: {device: 383, package: 0207_10}
+  R95: {device: 120, package: 0207_10}
+  R96: {device: 383, package: 0207_10}
+  R97: {device: 120, package: 0207_10}
+  R98: {device: 383, package: 0207_10}
+  R99: {device: 120, package: 0207_10}
+components:
+instances: 0
+verified: none

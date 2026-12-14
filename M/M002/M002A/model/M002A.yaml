@@ -1,0 +1,171 @@
+module: M002A
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M002/M002A/kicad/M002A.kicad_sch
+source_sha256: 162bf09dcac3724f3197c498e7aea6269b3d942dacd3e1d8d67ad6a572577982
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A2: {net: "+5V", dir: I}
+  C2: {rail: GND}
+  D2: {net: "Net-(U$2D-1)", dir: I}
+  E2: {net: "Net-(U$2E-1)", dir: I}
+  F2: {net: "Net-(U$2F-1)", dir: I}
+  H2: {net: "Net-(U$2G-1)", dir: I}
+  J2: {net: "Net-(U$2H-1)", dir: I}
+  K2: {net: "Net-(U$2I-1)", dir: I}
+  L2: {net: "Net-(U$2J-1)", dir: I}
+  M2: {net: "Net-(U$2K-1)", dir: I}
+  N2: {net: "Net-(U$2L-1)", dir: I}
+  P2: {net: "Net-(U$2M-1)", dir: I}
+  R2: {net: "Net-(U$2N-1)", dir: I}
+  S2: {net: "Net-(U$2O-1)", dir: I}
+  T2: {net: "Net-(U$2P-1)", dir: I}
+  U2: {net: "Net-(U$2Q-1)", dir: I}
+  V2: {net: "Net-(U$2R-1)", dir: I}
+nets:
+  A2:
+    label: "+5V"
+    finger: A2
+    pads:
+    - {part: C1, gate: A, pin: "1", pad: 1}
+    - {part: R16, gate: A, pin: "2", pad: 2}
+    - {part: R17, gate: A, pin: "2", pad: 2}
+    - {part: R18, gate: A, pin: "2", pad: 2}
+    - {part: R19, gate: A, pin: "2", pad: 2}
+    - {part: R20, gate: A, pin: "2", pad: 2}
+    - {part: R21, gate: A, pin: "2", pad: 2}
+    - {part: R22, gate: A, pin: "2", pad: 2}
+    - {part: R23, gate: A, pin: "2", pad: 2}
+    - {part: R24, gate: A, pin: "2", pad: 2}
+    - {part: R25, gate: A, pin: "2", pad: 2}
+    - {part: R26, gate: A, pin: "2", pad: 2}
+    - {part: R27, gate: A, pin: "2", pad: 2}
+    - {part: R28, gate: A, pin: "2", pad: 2}
+    - {part: R29, gate: A, pin: "2", pad: 2}
+    - {part: R30, gate: A, pin: "2", pad: 2}
+  D2:
+    label: "Net-(U$2D-1)"
+    finger: D2
+    pads:
+    - {part: R15, gate: A, pin: "2", pad: 2}
+    - {part: R30, gate: A, pin: "1", pad: 1}
+  E2:
+    label: "Net-(U$2E-1)"
+    finger: E2
+    pads:
+    - {part: R14, gate: A, pin: "2", pad: 2}
+    - {part: R29, gate: A, pin: "1", pad: 1}
+  F2:
+    label: "Net-(U$2F-1)"
+    finger: F2
+    pads:
+    - {part: R13, gate: A, pin: "2", pad: 2}
+    - {part: R28, gate: A, pin: "1", pad: 1}
+  H2:
+    label: "Net-(U$2G-1)"
+    finger: H2
+    pads:
+    - {part: R12, gate: A, pin: "2", pad: 2}
+    - {part: R27, gate: A, pin: "1", pad: 1}
+  J2:
+    label: "Net-(U$2H-1)"
+    finger: J2
+    pads:
+    - {part: R11, gate: A, pin: "2", pad: 2}
+    - {part: R26, gate: A, pin: "1", pad: 1}
+  K2:
+    label: "Net-(U$2I-1)"
+    finger: K2
+    pads:
+    - {part: R10, gate: A, pin: "2", pad: 2}
+    - {part: R25, gate: A, pin: "1", pad: 1}
+  L2:
+    label: "Net-(U$2J-1)"
+    finger: L2
+    pads:
+    - {part: R24, gate: A, pin: "1", pad: 1}
+    - {part: R9, gate: A, pin: "2", pad: 2}
+  M2:
+    label: "Net-(U$2K-1)"
+    finger: M2
+    pads:
+    - {part: R23, gate: A, pin: "1", pad: 1}
+    - {part: R8, gate: A, pin: "2", pad: 2}
+  N2:
+    label: "Net-(U$2L-1)"
+    finger: N2
+    pads:
+    - {part: R22, gate: A, pin: "1", pad: 1}
+    - {part: R7, gate: A, pin: "2", pad: 2}
+  P2:
+    label: "Net-(U$2M-1)"
+    finger: P2
+    pads:
+    - {part: R21, gate: A, pin: "1", pad: 1}
+    - {part: R6, gate: A, pin: "2", pad: 2}
+  R2:
+    label: "Net-(U$2N-1)"
+    finger: R2
+    pads:
+    - {part: R20, gate: A, pin: "1", pad: 1}
+    - {part: R5, gate: A, pin: "2", pad: 2}
+  S2:
+    label: "Net-(U$2O-1)"
+    finger: S2
+    pads:
+    - {part: R19, gate: A, pin: "1", pad: 1}
+    - {part: R4, gate: A, pin: "2", pad: 2}
+  T2:
+    label: "Net-(U$2P-1)"
+    finger: T2
+    pads:
+    - {part: R18, gate: A, pin: "1", pad: 1}
+    - {part: R3, gate: A, pin: "2", pad: 2}
+  U2:
+    label: "Net-(U$2Q-1)"
+    finger: U2
+    pads:
+    - {part: R17, gate: A, pin: "1", pad: 1}
+    - {part: R2, gate: A, pin: "2", pad: 2}
+  V2:
+    label: "Net-(U$2R-1)"
+    finger: V2
+    pads:
+    - {part: R1, gate: A, pin: "2", pad: 2}
+    - {part: R16, gate: A, pin: "1", pad: 1}
+parts:
+  C1: {device: ".01uf 20%", package: C050-025X075}
+  R1: {device: "3.3K 5%", package: 0207_10}
+  R10: {device: "3.3K 5%", package: 0207_10}
+  R11: {device: "3.3K 5%", package: 0207_10}
+  R12: {device: "3.3K 5%", package: 0207_10}
+  R13: {device: "3.3K 5%", package: 0207_10}
+  R14: {device: "3.3K 5%", package: 0207_10}
+  R15: {device: "3.3K 5%", package: 0207_10}
+  R16: {device: "1.8K 10%", package: 0207_10}
+  R17: {device: "1.8K 10%", package: 0207_10}
+  R18: {device: "1.8K 10%", package: 0207_10}
+  R19: {device: "1.8K 10%", package: 0207_10}
+  R2: {device: "3.3K 5%", package: 0207_10}
+  R20: {device: "1.8K 10%", package: 0207_10}
+  R21: {device: "1.8K 10%", package: 0207_10}
+  R22: {device: "1.8K 10%", package: 0207_10}
+  R23: {device: "1.8K 10%", package: 0207_10}
+  R24: {device: "1.8K 10%", package: 0207_10}
+  R25: {device: "1.8K 10%", package: 0207_10}
+  R26: {device: "1.8K 10%", package: 0207_10}
+  R27: {device: "1.8K 10%", package: 0207_10}
+  R28: {device: "1.8K 10%", package: 0207_10}
+  R29: {device: "1.8K 10%", package: 0207_10}
+  R3: {device: "3.3K 5%", package: 0207_10}
+  R30: {device: "1.8K 10%", package: 0207_10}
+  R4: {device: "3.3K 5%", package: 0207_10}
+  R5: {device: "3.3K 5%", package: 0207_10}
+  R6: {device: "3.3K 5%", package: 0207_10}
+  R7: {device: "3.3K 5%", package: 0207_10}
+  R8: {device: "3.3K 5%", package: 0207_10}
+  R9: {device: "3.3K 5%", package: 0207_10}
+components:
+instances: 0
+verified: none

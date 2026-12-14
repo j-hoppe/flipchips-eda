@@ -1,0 +1,496 @@
+module: M640C
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M640/M640C/kicad/M640C.kicad_sch
+source_sha256: ba62b58006f6d82e34cee96fd54076539962b348861e8c6d169154b9446bdb55
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  AA1: {net: XRD0_L, dir: I}
+  AA2: {rail: +5V}
+  AB1: {net: XRD1_L, dir: I}
+  AC1: {net: CRCS_L, dir: I}
+  AC2: {rail: GND}
+  AD1: {net: RTUR_L, dir: I}
+  AD2: {net: EBOT_L, dir: I}
+  AE1: {net: RSDWN_L, dir: I}
+  AE2: {net: ERWS_L, dir: I}
+  AF1: {net: RDS_L, dir: I}
+  AF2: {net: WRS_L, dir: I}
+  AH1: {net: XRD2_L, dir: I}
+  AH2: {net: EWRL_L, dir: I}
+  AJ1: {net: SELR_L, dir: I}
+  AJ2: {net: VPE_L, dir: I}
+  AK1: {net: XRD3_L, dir: I}
+  AK2: {net: "Net-(AK2-P)", dir: I}
+  AL1: {net: XRD4_L, dir: I}
+  AL2: {net: R7CH_L, dir: I}
+  AM1: {net: XRDP_L, dir: I}
+  AM2: {net: LRCS_L, dir: I}
+  AN1: {net: XRD5_L, dir: I}
+  AN2: {net: LRCE_L, dir: I}
+  AP2: {net: CRCE_L, dir: I}
+  AR1: {net: XRD6_L, dir: I}
+  AR2: {net: EEOT_L, dir: I}
+  AS1: {net: XRD7_L, dir: I}
+  AS2: {net: "Net-(AS2-P)", dir: I}
+  AT1: {rail: GND}
+  AV1: {net: FMK_L, dir: I}
+  BA1: {net: CRDS_L, dir: I, pullup: true}
+  BA2: {rail: +5V}
+  BB1: {net: CSDWN_L, dir: I, pullup: true}
+  BC1: {net: CTUR_L, dir: I, pullup: true}
+  BC2: {rail: GND}
+  BD2: {net: CWRS_L, dir: I, pullup: true}
+  BE2: {net: CCRCS_L, dir: I, pullup: true}
+  BF1: {net: CRD0_L, dir: I, pullup: true}
+  BF2: {net: CRWS_L, dir: I, pullup: true}
+  BH1: {net: CRD1_L, dir: I, pullup: true}
+  BH2: {net: "Net-(BH2-P)", dir: I}
+  BJ1: {net: CRD2_L, dir: I, pullup: true}
+  BK1: {net: CRD3_L, dir: I, pullup: true}
+  BK2: {net: CBOT_L, dir: I, pullup: true}
+  BL1: {net: CRD4_L, dir: I, pullup: true}
+  BL2: {net: CWRL_L, dir: I, pullup: true}
+  BM1: {net: CRD5_L, dir: I, pullup: true}
+  BM2: {net: CVPE_L, dir: I, pullup: true}
+  BN1: {net: CRD6_L, dir: I, pullup: true}
+  BN2: {net: CSELR_L, dir: I, pullup: true}
+  BP1: {net: CRD7_L, dir: I, pullup: true}
+  BP2: {net: C7CH_L, dir: I, pullup: true}
+  BR1: {net: CRDP_L, dir: I, pullup: true}
+  BR2: {net: CEOT_L, dir: I, pullup: true}
+  BS1: {net: CFMK_L, dir: I, pullup: true}
+  BS2: {net: CCRCE_L, dir: I, pullup: true}
+  BT1: {rail: GND}
+  BT2: {net: CLRCE_L, dir: I, pullup: true}
+  BU2: {net: CLRCS_L, dir: I, pullup: true}
+nets:
+  AA1:
+    label: XRD0_L
+    finger: AA1
+    pads:
+    - {part: E4, gate: B, pin: "I0", pad: 6}
+    - {part: E4, gate: B, pin: "I1", pad: 7}
+  AB1:
+    label: XRD1_L
+    finger: AB1
+    pads:
+    - {part: E3, gate: B, pin: "I0", pad: 6}
+    - {part: E3, gate: B, pin: "I1", pad: 7}
+  AC1:
+    label: CRCS_L
+    finger: AC1
+    pads:
+    - {part: E2, gate: A, pin: "I0", pad: 1}
+    - {part: E2, gate: A, pin: "I1", pad: 2}
+  AD1:
+    label: RTUR_L
+    finger: AD1
+    pads:
+    - {part: E3, gate: A, pin: "I0", pad: 1}
+    - {part: E3, gate: A, pin: "I1", pad: 2}
+  AD2:
+    label: EBOT_L
+    finger: AD2
+    pads:
+    - {part: E2, gate: B, pin: "I0", pad: 6}
+    - {part: E2, gate: B, pin: "I1", pad: 7}
+  AE1:
+    label: RSDWN_L
+    finger: AE1
+    pads:
+    - {part: E4, gate: A, pin: "I0", pad: 1}
+    - {part: E4, gate: A, pin: "I1", pad: 2}
+  AE2:
+    label: ERWS_L
+    finger: AE2
+    pads:
+    - {part: E1, gate: B, pin: "I0", pad: 6}
+    - {part: E1, gate: B, pin: "I1", pad: 7}
+  AF1:
+    label: RDS_L
+    finger: AF1
+    pads:
+    - {part: E8, gate: B, pin: "I0", pad: 6}
+    - {part: E8, gate: B, pin: "I1", pad: 7}
+  AF2:
+    label: WRS_L
+    finger: AF2
+    pads:
+    - {part: E1, gate: A, pin: "I0", pad: 1}
+    - {part: E1, gate: A, pin: "I1", pad: 2}
+  AH1:
+    label: XRD2_L
+    finger: AH1
+    pads:
+    - {part: E7, gate: B, pin: "I0", pad: 6}
+    - {part: E7, gate: B, pin: "I1", pad: 7}
+  AH2:
+    label: EWRL_L
+    finger: AH2
+    pads:
+    - {part: E6, gate: B, pin: "I0", pad: 6}
+    - {part: E6, gate: B, pin: "I1", pad: 7}
+  AJ1:
+    label: SELR_L
+    finger: AJ1
+    pads:
+    - {part: E6, gate: A, pin: "I0", pad: 1}
+    - {part: E6, gate: A, pin: "I1", pad: 2}
+  AJ2:
+    label: VPE_L
+    finger: AJ2
+    pads:
+    - {part: E5, gate: B, pin: "I0", pad: 6}
+    - {part: E5, gate: B, pin: "I1", pad: 7}
+  AK1:
+    label: XRD3_L
+    finger: AK1
+    pads:
+    - {part: E7, gate: A, pin: "I0", pad: 1}
+    - {part: E7, gate: A, pin: "I1", pad: 2}
+  AK2:
+    label: "Net-(AK2-P)"
+    finger: AK2
+    pads:
+    - {part: AK2, gate: A, pin: "P", pad: 1}
+  AL1:
+    label: XRD4_L
+    finger: AL1
+    pads:
+    - {part: E8, gate: A, pin: "I0", pad: 1}
+    - {part: E8, gate: A, pin: "I1", pad: 2}
+  AL2:
+    label: R7CH_L
+    finger: AL2
+    pads:
+    - {part: E5, gate: A, pin: "I0", pad: 1}
+    - {part: E5, gate: A, pin: "I1", pad: 2}
+  AM1:
+    label: XRDP_L
+    finger: AM1
+    pads:
+    - {part: E12, gate: B, pin: "I0", pad: 6}
+    - {part: E12, gate: B, pin: "I1", pad: 7}
+  AM2:
+    label: LRCS_L
+    finger: AM2
+    pads:
+    - {part: E10, gate: A, pin: "I0", pad: 1}
+    - {part: E10, gate: A, pin: "I1", pad: 2}
+  AN1:
+    label: XRD5_L
+    finger: AN1
+    pads:
+    - {part: E11, gate: B, pin: "I0", pad: 6}
+    - {part: E11, gate: B, pin: "I1", pad: 7}
+  AN2:
+    label: LRCE_L
+    finger: AN2
+    pads:
+    - {part: E9, gate: A, pin: "I0", pad: 1}
+    - {part: E9, gate: A, pin: "I1", pad: 2}
+  AP2:
+    label: CRCE_L
+    finger: AP2
+    pads:
+    - {part: E10, gate: B, pin: "I0", pad: 6}
+    - {part: E10, gate: B, pin: "I1", pad: 7}
+  AR1:
+    label: XRD6_L
+    finger: AR1
+    pads:
+    - {part: E11, gate: A, pin: "I0", pad: 1}
+    - {part: E11, gate: A, pin: "I1", pad: 2}
+  AR2:
+    label: EEOT_L
+    finger: AR2
+    pads:
+    - {part: E9, gate: B, pin: "I0", pad: 6}
+    - {part: E9, gate: B, pin: "I1", pad: 7}
+  AS1:
+    label: XRD7_L
+    finger: AS1
+    pads:
+    - {part: E12, gate: A, pin: "I0", pad: 1}
+    - {part: E12, gate: A, pin: "I1", pad: 2}
+  AS2:
+    label: "Net-(AS2-P)"
+    finger: AS2
+    pads:
+    - {part: AS2, gate: A, pin: "P", pad: 1}
+  AV1:
+    label: FMK_L
+    finger: AV1
+    pads:
+    - {part: E13, gate: A, pin: "I0", pad: 1}
+    - {part: E13, gate: A, pin: "I1", pad: 2}
+  BA1:
+    label: CRDS_L
+    finger: BA1
+    pullup: true
+    pads:
+    - {part: E8, gate: B, pin: "O", pad: 5}
+    - {part: R25, gate: A, pin: "1", pad: 1}
+    - {part: R26, gate: A, pin: "2", pad: 2}
+  BB1:
+    label: CSDWN_L
+    finger: BB1
+    pullup: true
+    pads:
+    - {part: E4, gate: A, pin: "O", pad: 3}
+    - {part: R27, gate: A, pin: "1", pad: 1}
+    - {part: R28, gate: A, pin: "2", pad: 2}
+  BC1:
+    label: CTUR_L
+    finger: BC1
+    pullup: true
+    pads:
+    - {part: E3, gate: A, pin: "O", pad: 3}
+    - {part: R29, gate: A, pin: "1", pad: 1}
+    - {part: R30, gate: A, pin: "2", pad: 2}
+  BD2:
+    label: CWRS_L
+    finger: BD2
+    pullup: true
+    pads:
+    - {part: E1, gate: A, pin: "O", pad: 3}
+    - {part: R1, gate: A, pin: "2", pad: 2}
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  BE2:
+    label: CCRCS_L
+    finger: BE2
+    pullup: true
+    pads:
+    - {part: E2, gate: A, pin: "O", pad: 3}
+    - {part: R3, gate: A, pin: "2", pad: 2}
+    - {part: R4, gate: A, pin: "1", pad: 1}
+  BF1:
+    label: CRD0_L
+    finger: BF1
+    pullup: true
+    pads:
+    - {part: E4, gate: B, pin: "O", pad: 5}
+    - {part: R31, gate: A, pin: "1", pad: 1}
+    - {part: R32, gate: A, pin: "2", pad: 2}
+  BF2:
+    label: CRWS_L
+    finger: BF2
+    pullup: true
+    pads:
+    - {part: E1, gate: B, pin: "O", pad: 5}
+    - {part: R5, gate: A, pin: "2", pad: 2}
+    - {part: R6, gate: A, pin: "1", pad: 1}
+  BH1:
+    label: CRD1_L
+    finger: BH1
+    pullup: true
+    pads:
+    - {part: E3, gate: B, pin: "O", pad: 5}
+    - {part: R33, gate: A, pin: "1", pad: 1}
+    - {part: R34, gate: A, pin: "2", pad: 2}
+  BH2:
+    label: "Net-(BH2-P)"
+    finger: BH2
+    pads:
+    - {part: BH2, gate: A, pin: "P", pad: 1}
+  BJ1:
+    label: CRD2_L
+    finger: BJ1
+    pullup: true
+    pads:
+    - {part: E7, gate: B, pin: "O", pad: 5}
+    - {part: R35, gate: A, pin: "1", pad: 1}
+    - {part: R36, gate: A, pin: "2", pad: 2}
+  BK1:
+    label: CRD3_L
+    finger: BK1
+    pullup: true
+    pads:
+    - {part: E7, gate: A, pin: "O", pad: 3}
+    - {part: R37, gate: A, pin: "1", pad: 1}
+    - {part: R38, gate: A, pin: "2", pad: 2}
+  BK2:
+    label: CBOT_L
+    finger: BK2
+    pullup: true
+    pads:
+    - {part: E2, gate: B, pin: "O", pad: 5}
+    - {part: R7, gate: A, pin: "2", pad: 2}
+    - {part: R8, gate: A, pin: "1", pad: 1}
+  BL1:
+    label: CRD4_L
+    finger: BL1
+    pullup: true
+    pads:
+    - {part: E8, gate: A, pin: "O", pad: 3}
+    - {part: R39, gate: A, pin: "1", pad: 1}
+    - {part: R40, gate: A, pin: "2", pad: 2}
+  BL2:
+    label: CWRL_L
+    finger: BL2
+    pullup: true
+    pads:
+    - {part: E6, gate: B, pin: "O", pad: 5}
+    - {part: R10, gate: A, pin: "1", pad: 1}
+    - {part: R9, gate: A, pin: "2", pad: 2}
+  BM1:
+    label: CRD5_L
+    finger: BM1
+    pullup: true
+    pads:
+    - {part: E11, gate: B, pin: "O", pad: 5}
+    - {part: R41, gate: A, pin: "1", pad: 1}
+    - {part: R42, gate: A, pin: "2", pad: 2}
+  BM2:
+    label: CVPE_L
+    finger: BM2
+    pullup: true
+    pads:
+    - {part: E5, gate: B, pin: "O", pad: 5}
+    - {part: R11, gate: A, pin: "2", pad: 2}
+    - {part: R12, gate: A, pin: "1", pad: 1}
+  BN1:
+    label: CRD6_L
+    finger: BN1
+    pullup: true
+    pads:
+    - {part: E11, gate: A, pin: "O", pad: 3}
+    - {part: R43, gate: A, pin: "1", pad: 1}
+    - {part: R44, gate: A, pin: "2", pad: 2}
+  BN2:
+    label: CSELR_L
+    finger: BN2
+    pullup: true
+    pads:
+    - {part: E6, gate: A, pin: "O", pad: 3}
+    - {part: R13, gate: A, pin: "2", pad: 2}
+    - {part: R14, gate: A, pin: "1", pad: 1}
+  BP1:
+    label: CRD7_L
+    finger: BP1
+    pullup: true
+    pads:
+    - {part: E12, gate: A, pin: "O", pad: 3}
+    - {part: R45, gate: A, pin: "1", pad: 1}
+    - {part: R46, gate: A, pin: "2", pad: 2}
+  BP2:
+    label: C7CH_L
+    finger: BP2
+    pullup: true
+    pads:
+    - {part: E5, gate: A, pin: "O", pad: 3}
+    - {part: R15, gate: A, pin: "2", pad: 2}
+    - {part: R16, gate: A, pin: "1", pad: 1}
+  BR1:
+    label: CRDP_L
+    finger: BR1
+    pullup: true
+    pads:
+    - {part: E12, gate: B, pin: "O", pad: 5}
+    - {part: R47, gate: A, pin: "1", pad: 1}
+    - {part: R48, gate: A, pin: "2", pad: 2}
+  BR2:
+    label: CEOT_L
+    finger: BR2
+    pullup: true
+    pads:
+    - {part: E9, gate: B, pin: "O", pad: 5}
+    - {part: R17, gate: A, pin: "2", pad: 2}
+    - {part: R18, gate: A, pin: "1", pad: 1}
+  BS1:
+    label: CFMK_L
+    finger: BS1
+    pullup: true
+    pads:
+    - {part: E13, gate: A, pin: "O", pad: 3}
+    - {part: R49, gate: A, pin: "1", pad: 1}
+    - {part: R50, gate: A, pin: "2", pad: 2}
+  BS2:
+    label: CCRCE_L
+    finger: BS2
+    pullup: true
+    pads:
+    - {part: E10, gate: B, pin: "O", pad: 5}
+    - {part: R19, gate: A, pin: "2", pad: 2}
+    - {part: R20, gate: A, pin: "1", pad: 1}
+  BT2:
+    label: CLRCE_L
+    finger: BT2
+    pullup: true
+    pads:
+    - {part: E9, gate: A, pin: "O", pad: 3}
+    - {part: R21, gate: A, pin: "2", pad: 2}
+    - {part: R22, gate: A, pin: "1", pad: 1}
+  BU2:
+    label: CLRCS_L
+    finger: BU2
+    pullup: true
+    pads:
+    - {part: E10, gate: A, pin: "O", pad: 3}
+    - {part: R23, gate: A, pin: "2", pad: 2}
+    - {part: R24, gate: A, pin: "1", pad: 1}
+parts:
+  AK2: {device: "1,6/0,8", package: "1,6_0,8"}
+  AS2: {device: "1,6/0,8", package: "1,6_0,8"}
+  BH2: {device: "1,6/0,8", package: "1,6_0,8"}
+  R1: {device: 270, package: 0207_10}
+  R10: {device: 150, package: 0207_10}
+  R11: {device: 270, package: 0207_10}
+  R12: {device: 150, package: 0207_10}
+  R13: {device: 270, package: 0207_10}
+  R14: {device: 150, package: 0207_10}
+  R15: {device: 270, package: 0207_10}
+  R16: {device: 150, package: 0207_10}
+  R17: {device: 270, package: 0207_10}
+  R18: {device: 150, package: 0207_10}
+  R19: {device: 270, package: 0207_10}
+  R2: {device: 150, package: 0207_10}
+  R20: {device: 150, package: 0207_10}
+  R21: {device: 270, package: 0207_10}
+  R22: {device: 150, package: 0207_10}
+  R23: {device: 270, package: 0207_10}
+  R24: {device: 150, package: 0207_10}
+  R25: {device: 150, package: 0207_10}
+  R26: {device: 270, package: 0207_10}
+  R27: {device: 150, package: 0207_10}
+  R28: {device: 270, package: 0207_10}
+  R29: {device: 150, package: 0207_10}
+  R3: {device: 270, package: 0207_10}
+  R30: {device: 270, package: 0207_10}
+  R31: {device: 150, package: 0207_10}
+  R32: {device: 270, package: 0207_10}
+  R33: {device: 150, package: 0207_10}
+  R34: {device: 270, package: 0207_10}
+  R35: {device: 150, package: 0207_10}
+  R36: {device: 270, package: 0207_10}
+  R37: {device: 150, package: 0207_10}
+  R38: {device: 270, package: 0207_10}
+  R39: {device: 150, package: 0207_10}
+  R4: {device: 150, package: 0207_10}
+  R40: {device: 270, package: 0207_10}
+  R41: {device: 150, package: 0207_10}
+  R42: {device: 270, package: 0207_10}
+  R43: {device: 150, package: 0207_10}
+  R44: {device: 270, package: 0207_10}
+  R45: {device: 150, package: 0207_10}
+  R46: {device: 270, package: 0207_10}
+  R47: {device: 150, package: 0207_10}
+  R48: {device: 270, package: 0207_10}
+  R49: {device: 150, package: 0207_10}
+  R5: {device: 270, package: 0207_10}
+  R50: {device: 270, package: 0207_10}
+  R6: {device: 150, package: 0207_10}
+  R7: {device: 270, package: 0207_10}
+  R8: {device: 150, package: 0207_10}
+  R9: {device: 270, package: 0207_10}
+ignored:
+  AK2: {kind: wirepad, net: "Net-(AK2-P)"}
+  AS2: {kind: wirepad, net: "Net-(AS2-P)"}
+  BH2: {kind: wirepad, net: "Net-(BH2-P)"}
+components:
+instances: 0
+verified: none
+warnings:
+  - "unmodeled parts: ['E1 (kicad-import/DS75451N)', 'E2 (kicad-import/DS75451N)', 'E3 (kicad-import/DS75451N)', 'E4 (kicad-import/DS75451N)', 'E5 (kicad-import/DS75451N)', 'E6 (kicad-import/DS75451N)', 'E7 (kicad-import/DS75451N)', 'E8 (kicad-import/DS75451N)', 'E9 (kicad-import/DS75451N)', 'E10 (kicad-import/DS75451N)', 'E11 (kicad-import/DS75451N)', 'E12 (kicad-import/DS75451N)', 'E13 (kicad-import/DS75451N)']"

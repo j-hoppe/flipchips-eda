@@ -1,0 +1,121 @@
+module: W033C
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/W/W033/W033C/kicad/W033C.kicad_sch
+source_sha256: 4e6130b4a45cd0ad9f76b284bc10296f4d341671a3d253b5345311213e234ef3
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A2: {net: "Net-(U$2A-1)", dir: I}
+  B2: {net: B2, dir: I}
+  C2: {net: "Net-(FLEX0I-1)", dir: I}
+  D2: {net: D2, dir: I}
+  E2: {net: E2, dir: I}
+  F2: {net: F2, dir: I}
+  H2: {net: H2, dir: I}
+  J2: {net: J2, dir: I}
+  K2: {net: K2, dir: I}
+  L2: {net: L2, dir: I}
+  M2: {net: M2, dir: I}
+  N2: {net: N2, dir: I}
+  P2: {net: P2, dir: I}
+  R2: {net: R2, dir: I}
+  S2: {net: S2, dir: I}
+  T2: {net: T2, dir: I}
+  U2: {net: U2, dir: I}
+  V2: {net: V2, dir: I}
+nets:
+  A2:
+    label: "Net-(U$2A-1)"
+    finger: A2
+    pads:
+    - {part: R1, gate: A, pin: "1", pad: 1}
+  B2:
+    finger: B2
+    pads:
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  C2:
+    label: "Net-(FLEX0I-1)"
+    finger: C2
+    pads:
+    - {part: FLEX0, gate: I, pin: "1", pad: 17}
+  D2:
+    finger: D2
+    pads:
+    - {part: FLEX0, gate: H, pin: "1", pad: 16}
+  E2:
+    finger: E2
+    pads:
+    - {part: FLEX0, gate: G, pin: "1", pad: 15}
+  F2:
+    finger: F2
+    pads:
+    - {part: FLEX0, gate: F, pin: "1", pad: 14}
+  H2:
+    finger: H2
+    pads:
+    - {part: FLEX0, gate: E, pin: "1", pad: 13}
+  J2:
+    finger: J2
+    pads:
+    - {part: FLEX0, gate: D, pin: "1", pad: 12}
+  K2:
+    finger: K2
+    pads:
+    - {part: FLEX0, gate: C, pin: "1", pad: 11}
+  L2:
+    finger: L2
+    pads:
+    - {part: FLEX0, gate: B, pin: "1", pad: 10}
+  M2:
+    finger: M2
+    pads:
+    - {part: FLEX0, gate: S, pin: "1", pad: 9}
+  N2:
+    finger: N2
+    pads:
+    - {part: FLEX0, gate: R, pin: "1", pad: 8}
+  P2:
+    finger: P2
+    pads:
+    - {part: FLEX0, gate: Q, pin: "1", pad: 7}
+  R2:
+    finger: R2
+    pads:
+    - {part: FLEX0, gate: P, pin: "1", pad: 6}
+  S2:
+    finger: S2
+    pads:
+    - {part: FLEX0, gate: O, pin: "1", pad: 5}
+  T2:
+    finger: T2
+    pads:
+    - {part: FLEX0, gate: N, pin: "1", pad: 4}
+  U2:
+    finger: U2
+    pads:
+    - {part: FLEX0, gate: M, pin: "1", pad: 3}
+  V2:
+    finger: V2
+    pads:
+    - {part: FLEX0, gate: L, pin: "1", pad: 2}
+  "Net-(FLEX0J-1)":
+    tied: "1"
+    pads:
+    - {part: FLEX0, gate: J, pin: "1", pad: 18}
+    - {part: R2, gate: A, pin: "2", pad: 2}
+  "Net-(FLEX0K-1)":
+    tied: "1"
+    pads:
+    - {part: FLEX0, gate: K, pin: "1", pad: 19}
+    - {part: R1, gate: A, pin: "2", pad: 2}
+parts:
+  R1: {device: 0, package: 0207_10}
+  R2: {device: 0, package: 0207_10}
+components:
+instances: 0
+verified: none
+warnings:
+  - "unmodeled parts: ['FLEX0 (kicad-import/FLEX19)']"
+  - "net Net-(FLEX0J-1): undriven -> tied high (TTL floating-input rule)"
+  - "net Net-(FLEX0K-1): undriven -> tied high (TTL floating-input rule)"

@@ -1,0 +1,47 @@
+# (C) 2026 Joerg Hoppe, written with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchips-eda root (CC BY 4.0). Created 2026-12-14
+#
+# ALLOWLIST policy (2026-12-14, JH): everything is ignored unless re-included
+# below. This repo is the public part of the flipchips working tree (nested
+# repo in flipchips/database/, split 2026-12-14); it holds own work only:
+# docs, toc.csv provenance, per-leaf YAML, generated models/tests and the
+# KiCad schematic projects. Third-party downloads (prints, photos, PDFs,
+# *.TST, Eagle projects) stay local. Never bulk-add with `git add -f`.
+# Rationale and scope: README.md "Version control".
+
+# ignore every file, keep every directory enterable (last match wins)
+/**
+!/**/
+
+# repo root
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/*.md
+
+# series / module / revision tree: toc.csv, own derived work, KiCad schematics
+!/**/toc.csv
+!/*/*/*.yaml
+!/*/*/*/model/*
+!/*/*/*/*.fctest
+!/*/*/*/*.coverage.txt
+!/*/*/*/kicad/*.kicad_sch
+!/*/*/*/kicad/*.kicad_pro
+!/*/*/*/kicad/*.kicad_sym
+!/*/*/*/kicad/fp-lib-table
+!/*/*/*/kicad/sym-lib-table
+
+# Hard exclusions - last, so no allowlist entry above can re-include them:
+# caches, all PDFs, Eagle projects, mirror and cache directories.
+__pycache__/
+*.pyc
+*.pdf
+*.PDF
+**/eagle/
+*.sch
+*.brd
+*.lbr
+*.epf
+**/mirror/
+**/mirrors/
+**/cache/

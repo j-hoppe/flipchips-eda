@@ -1,0 +1,191 @@
+module: M112D
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M112/M112D/kicad/M112D.kicad_sch
+source_sha256: 2a63cf63b6102e0acc77f99dd8df597215a33db468ce6d5dc3cfff9315b0c154
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: A1, dir: I}
+  A2: {rail: +5V}
+  B1: {net: B1, dir: I}
+  C1: {net: C1, dir: O}
+  C2: {rail: GND}
+  D1: {net: D1, dir: I}
+  D2: {net: D2, dir: I}
+  E1: {net: E1, dir: I}
+  E2: {net: E2, dir: I}
+  F1: {net: F1, dir: O}
+  F2: {net: F2, dir: O}
+  H1: {net: H1, dir: I}
+  H2: {net: H2, dir: I}
+  J1: {net: J1, dir: I}
+  J2: {net: J2, dir: I}
+  K1: {net: K1, dir: O}
+  K2: {net: K2, dir: O}
+  L1: {net: L1, dir: I}
+  L2: {net: L2, dir: I}
+  M1: {net: M1, dir: I}
+  M2: {net: M2, dir: I}
+  N1: {net: N1, dir: O}
+  N2: {net: N2, dir: O}
+  P1: {net: P1, dir: I}
+  P2: {net: P2, dir: I}
+  R1: {net: R1, dir: I}
+  R2: {net: R2, dir: I}
+  S1: {net: S1, dir: O}
+  S2: {net: S2, dir: O}
+  T1: {rail: GND}
+  T2: {net: T2, dir: I}
+  U1: {net: U1, dir: I, pullup: true}
+  U2: {net: U2, dir: I}
+  V1: {net: V1, dir: I, pullup: true}
+  V2: {net: V2, dir: O}
+nets:
+  A1:
+    finger: A1
+    pads:
+    - {part: E1, gate: D, pin: "I1", pad: 12}
+  B1:
+    finger: B1
+    pads:
+    - {part: E1, gate: D, pin: "I0", pad: 11}
+  C1:
+    finger: C1
+    pads:
+    - {part: E1, gate: D, pin: "O", pad: 13}
+  D1:
+    finger: D1
+    pads:
+    - {part: E1, gate: B, pin: "I0", pad: 5}
+  D2:
+    finger: D2
+    pads:
+    - {part: E1, gate: C, pin: "I1", pad: 9}
+  E1:
+    finger: E1
+    pads:
+    - {part: E1, gate: B, pin: "I1", pad: 6}
+  E2:
+    finger: E2
+    pads:
+    - {part: E1, gate: C, pin: "I0", pad: 8}
+  F1:
+    finger: F1
+    pads:
+    - {part: E1, gate: B, pin: "O", pad: 4}
+  F2:
+    finger: F2
+    pads:
+    - {part: E1, gate: C, pin: "O", pad: 10}
+  H1:
+    finger: H1
+    pads:
+    - {part: E1, gate: A, pin: "I1", pad: 3}
+  H2:
+    finger: H2
+    pads:
+    - {part: E2, gate: A, pin: "I1", pad: 3}
+  J1:
+    finger: J1
+    pads:
+    - {part: E1, gate: A, pin: "I0", pad: 2}
+  J2:
+    finger: J2
+    pads:
+    - {part: E2, gate: A, pin: "I0", pad: 2}
+  K1:
+    finger: K1
+    pads:
+    - {part: E1, gate: A, pin: "O", pad: 1}
+  K2:
+    finger: K2
+    pads:
+    - {part: E2, gate: A, pin: "O", pad: 1}
+  L1:
+    finger: L1
+    pads:
+    - {part: E2, gate: B, pin: "I1", pad: 6}
+  L2:
+    finger: L2
+    pads:
+    - {part: E3, gate: C, pin: "I1", pad: 9}
+  M1:
+    finger: M1
+    pads:
+    - {part: E2, gate: B, pin: "I0", pad: 5}
+  M2:
+    finger: M2
+    pads:
+    - {part: E3, gate: C, pin: "I0", pad: 8}
+  N1:
+    finger: N1
+    pads:
+    - {part: E2, gate: B, pin: "O", pad: 4}
+  N2:
+    finger: N2
+    pads:
+    - {part: E3, gate: C, pin: "O", pad: 10}
+  P1:
+    finger: P1
+    pads:
+    - {part: E3, gate: D, pin: "I1", pad: 12}
+  P2:
+    finger: P2
+    pads:
+    - {part: E3, gate: B, pin: "I1", pad: 6}
+  R1:
+    finger: R1
+    pads:
+    - {part: E3, gate: D, pin: "I0", pad: 11}
+  R2:
+    finger: R2
+    pads:
+    - {part: E3, gate: B, pin: "I0", pad: 5}
+  S1:
+    finger: S1
+    pads:
+    - {part: E3, gate: D, pin: "O", pad: 13}
+  S2:
+    finger: S2
+    pads:
+    - {part: E3, gate: B, pin: "O", pad: 4}
+  T2:
+    finger: T2
+    pads:
+    - {part: E3, gate: A, pin: "I1", pad: 3}
+  U1:
+    finger: U1
+    pullup: true
+    pads:
+    - {part: R1, gate: A, pin: "2", pad: 2}
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  U2:
+    finger: U2
+    pads:
+    - {part: E3, gate: A, pin: "I0", pad: 2}
+  V1:
+    finger: V1
+    pullup: true
+    pads:
+    - {part: R3, gate: A, pin: "2", pad: 2}
+    - {part: R4, gate: A, pin: "1", pad: 1}
+  V2:
+    finger: V2
+    pads:
+    - {part: E3, gate: A, pin: "O", pad: 1}
+parts:
+  E1: {device: 7402, package: DIL14}
+  E2: {device: 7402, package: DIL14}
+  E3: {device: 7402, package: DIL14}
+  R1: {device: 750, package: 0207_10}
+  R2: {device: 330, package: 0207_10}
+  R3: {device: 750, package: 0207_10}
+  R4: {device: 330, package: 0207_10}
+components:
+  7402: {model: parts/std/7402/7402.v, model_fingerprint: d1f1b21c7548419cfc66e701eba689badb1260ae3e95b8899ec199f546ea9b94, digest_sha256: 05839fac16f77443978d8e02a6059e4b8de409f085b96690b0bf37da9e4d40de}
+instances: 12
+verified: simulated-vs-tst  # M112D.TST, 83 steps, 0 errors, evidence: flipchiptester/kicad2verilog/data/M/M112/M112D/sim.log
+warnings:
+  - "E2.C: 7402 pin Y unconnected"
+  - "E2.D: 7402 pin Y unconnected"

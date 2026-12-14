@@ -1,0 +1,97 @@
+coverage report M212B (module_tests/tools/stuckat.py)
+fault model: FM-NSA single net stuck-at on every module net (fingers + internal; decision 012) + FM-GSA single gate stuck-at on every chip-input branch of a fan-out >= 2 net (decision 022; fan-out 1: gsa == nsa, collapsed); one fault at a time
+engine: SAT miter + time-frame unrolling (depth 8), 3-valued fault-simulation confirmation (decision 015); 'untestable' = miter UNSAT within depth 8 from the init state
+reset sequence: 2 step(s), run before every case (tools/reset_sequence.py, decision 019); test vectors below exclude it
+branch nodes: 44 (derived model netlist.branch_model; gsa-1 = open trace/joint to the pad or dead input stage, gsa-0 = input shorted low; branches on rail-tied inputs not modelled — needs $_DFFSR_ support)
+extensions not run: PCB segment faults, wired-AND driver faults, bridging, march (decision 012/022 triggers not fired)
+out of scope (static tester): timing, parametric, intermittent faults
+
+net stuck-at (FM-NSA):
+  A1: nsa-0 covered, nsa-1 covered
+  B1: nsa-0 covered, nsa-1 covered
+  C1: nsa-0 covered, nsa-1 covered
+  D1: nsa-0 covered, nsa-1 covered
+  D2: nsa-0 covered, nsa-1 covered
+  E1: nsa-0 covered, nsa-1 covered
+  E2: nsa-0 covered, nsa-1 covered
+  F1: nsa-0 covered, nsa-1 covered
+  F2: nsa-0 covered, nsa-1 covered
+  H1: nsa-0 covered, nsa-1 covered
+  H2: nsa-0 covered, nsa-1 covered
+  J1: nsa-0 covered, nsa-1 covered
+  J2: nsa-0 covered, nsa-1 covered
+  K1: nsa-0 covered, nsa-1 covered
+  K2: nsa-0 covered, nsa-1 covered
+  L1: nsa-0 covered, nsa-1 covered
+  L2: nsa-0 covered, nsa-1 covered
+  M1: nsa-0 covered, nsa-1 covered
+  M2: nsa-0 covered, nsa-1 covered
+  N1: nsa-0 covered, nsa-1 covered
+  N2: nsa-0 covered, nsa-1 covered
+  Net-(E1A-O): nsa-0 covered, nsa-1 covered
+  Net-(E2A-O): nsa-0 covered, nsa-1 covered
+  Net-(E4A-O): nsa-0 covered, nsa-1 covered
+  Net-(E5A-O): nsa-0 covered, nsa-1 covered
+  Net-(E7A-O): nsa-0 covered, nsa-1 covered
+  Net-(E8A-O): nsa-0 covered, nsa-1 covered
+  P1: nsa-0 covered, nsa-1 covered
+  P2: nsa-0 covered, nsa-1 covered
+  R1: nsa-0 covered, nsa-1 covered
+  R2: nsa-0 covered, nsa-1 covered
+  S1: nsa-0 covered, nsa-1 covered
+  S2: nsa-0 covered, nsa-1 covered
+  T2: nsa-0 covered, nsa-1 covered
+  U1: nsa-0 covered, nsa-1 covered
+  U2: nsa-0 covered, nsa-1 covered
+  V1: nsa-0 covered, nsa-1 covered
+  V2: nsa-0 covered, nsa-1 covered
+gate stuck-at (FM-GSA), by branch pad (pin function, fan-out net):
+  E1.3 (I6 of E1 gate A, net N1): gsa-0 covered, gsa-1 covered
+  E1.5 (I2 of E1 gate A, net U2): gsa-0 covered, gsa-1 covered
+  E1.9 (I8 of E1 gate A, net F1): gsa-0 covered, gsa-1 covered
+  E1.10 (I7 of E1 gate A, net P1): gsa-0 covered, gsa-1 covered
+  E1.13 (I3 of E1 gate A, net L1): gsa-0 covered, gsa-1 covered
+  E2.3 (I6 of E2 gate A, net N1): gsa-0 covered, gsa-1 covered
+  E2.5 (I2 of E2 gate A, net U2): gsa-0 covered, gsa-1 covered
+  E2.9 (I8 of E2 gate A, net H2): gsa-0 covered, gsa-1 covered
+  E2.10 (I7 of E2 gate A, net P1): gsa-0 covered, gsa-1 covered
+  E2.13 (I3 of E2 gate A, net L1): gsa-0 covered, gsa-1 covered
+  E3.3 (CLK of E3 gate A, net C1): gsa-0 covered, gsa-1 covered
+  E3.4 (PRE of E3 gate A, net B1): gsa-0 covered, gsa-1 covered
+  E3.10 (PRE of E3 gate B, net B1): gsa-0 covered, gsa-1 covered
+  E3.11 (CLK of E3 gate B, net C1): gsa-0 covered, gsa-1 covered
+  E4.1 (I4 of E4 gate A, net F1): gsa-0 covered, gsa-1 covered
+  E4.3 (I6 of E4 gate A, net N1): gsa-0 covered, gsa-1 covered
+  E4.5 (I2 of E4 gate A, net U2): gsa-0 covered, gsa-1 covered
+  E4.9 (I8 of E4 gate A, net H1): gsa-0 covered, gsa-1 covered
+  E4.10 (I7 of E4 gate A, net P1): gsa-0 covered, gsa-1 covered
+  E4.13 (I3 of E4 gate A, net L1): gsa-0 covered, gsa-1 covered
+  E5.1 (I4 of E5 gate A, net H2): gsa-0 covered, gsa-1 covered
+  E5.3 (I6 of E5 gate A, net N1): gsa-0 covered, gsa-1 covered
+  E5.5 (I2 of E5 gate A, net U2): gsa-0 covered, gsa-1 covered
+  E5.9 (I8 of E5 gate A, net K2): gsa-0 covered, gsa-1 covered
+  E5.10 (I7 of E5 gate A, net P1): gsa-0 covered, gsa-1 covered
+  E5.13 (I3 of E5 gate A, net L1): gsa-0 covered, gsa-1 covered
+  E6.3 (CLK of E6 gate A, net C1): gsa-0 covered, gsa-1 covered
+  E6.4 (PRE of E6 gate A, net B1): gsa-0 covered, gsa-1 covered
+  E6.10 (PRE of E6 gate B, net B1): gsa-0 covered, gsa-1 covered
+  E6.11 (CLK of E6 gate B, net C1): gsa-0 covered, gsa-1 covered
+  E7.1 (I4 of E7 gate A, net H1): gsa-0 covered, gsa-1 covered
+  E7.3 (I6 of E7 gate A, net N1): gsa-0 covered, gsa-1 covered
+  E7.5 (I2 of E7 gate A, net U2): gsa-0 covered, gsa-1 covered
+  E7.10 (I7 of E7 gate A, net P1): gsa-0 covered, gsa-1 covered
+  E7.13 (I3 of E7 gate A, net L1): gsa-0 covered, gsa-1 covered
+  E8.1 (I4 of E8 gate A, net K2): gsa-0 covered, gsa-1 covered
+  E8.3 (I6 of E8 gate A, net N1): gsa-0 covered, gsa-1 covered
+  E8.5 (I2 of E8 gate A, net U2): gsa-0 covered, gsa-1 covered
+  E8.10 (I7 of E8 gate A, net P1): gsa-0 covered, gsa-1 covered
+  E8.13 (I3 of E8 gate A, net L1): gsa-0 covered, gsa-1 covered
+  E9.3 (CLK of E9 gate A, net C1): gsa-0 covered, gsa-1 covered
+  E9.4 (PRE of E9 gate A, net B1): gsa-0 covered, gsa-1 covered
+  E9.10 (PRE of E9 gate B, net B1): gsa-0 covered, gsa-1 covered
+  E9.11 (CLK of E9 gate B, net C1): gsa-0 covered, gsa-1 covered
+
+nsa faults: 76 total — 76 covered, 0 untestable, 0 open
+gsa faults: 88 total — 88 covered, 0 untestable, 0 open
+faults: 164 total — 164 covered, 0 untestable, 0 open
+compacted test set: 17 sequence(s), 76 vectors (from 164 per-fault tests)

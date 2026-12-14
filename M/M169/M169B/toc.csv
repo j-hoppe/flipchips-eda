@@ -1,0 +1,9 @@
+file_or_subdir;timestamp;kind;source;prerequisites
+M169B.TST;2026-11-01T14:41:57;primary;https://raw.githubusercontent.com/ricomputermuseum/Warrens_Flipchip_Tester/main/tests/M169B.TST;
+eagle;2026-11-16T08:47:59;primary;migrate_rev_split.py;
+kicad;2026-12-04T10:56:57;derived;eagle-exhumer 0.9.21 (github.com/z2labs/eagle-exhumer) + kicad-cli 10.0.8 sch export pdf + eagle2kicad outline fix (Edge.Cuts deduplicated and closed);database/M/M169/M169B/eagle/M169B.sch,database/M/M169/M169B/eagle/M169B.brd
+model;2026-12-01T17:24:13;derived;verify_batch.py;
+so-much-stuff-M169Bback.jpg;2026-10-31T08:45:49;primary;https://so-much-stuff.com/pdp8/trunk/Eagle/projects/DEC/Mxxx/M169/M169Bback.jpg;
+so-much-stuff-M169Bfront.jpg;2026-10-31T08:45:49;primary;https://so-much-stuff.com/pdp8/trunk/Eagle/projects/DEC/Mxxx/M169/M169Bfront.jpg;
+M169B.coverage.txt;2026-12-12T09:19:07;derived;module_tests/tools/stuckat.py;database/M/M169/M169B/model/M169B.v,database/M/M169/M169B/model/M169B.yaml
+M169B.fctest;2026-12-12T09:19:03;derived;"stuckat2cocotb.py -> lockstep on flipchiptestgen 2026-12-12 09:17, slot A, specimen M169B.2, 104 cases / 416 checks, zero divergences -> trace2fctest.py; fctrun --dev slot A 2026-12-12 09:18, 104/104 passed";database/M/M169/M169B/model/M169B.v,database/M/M169/M169B/model/M169B.yaml,database/M/M169/M169B/kicad/M169B.kicad_sch

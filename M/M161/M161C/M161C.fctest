@@ -1,0 +1,1476 @@
+{
+  "fctest": 3,
+  "provenance": {
+    "copyright": "(C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5).",
+    "license": "see LICENSE in the flipchiptester repo root.",
+    "generator": "module_tests/tools/trace2fctest.py",
+    "source": "M161C.trace (target lockstep, tester stearns26 (firmware-jh), 2026-12-11 16:34)",
+    "date": "2026-12-11 16:34",
+    "manifest_sha256": "5d39db08fc0b2a7b58ccb1e50100b7620906813a5a8eb7945b686f743a9c8ee6",
+    "schematic": "//vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M161/M161C/kicad/M161C.kicad_sch",
+    "schematic_sha256": "6396633def058f346876ac7ecc7b96e6de7a0fa61f045671ff3747ca3849fb4d"
+  },
+  "module": "M161C",
+  "doc": [
+    "explicit style (all inputs on every step); step numbers = trace step numbers",
+    "settle at trace time 200ns"
+  ],
+  "validated": [
+    {"rev": "M161C", "date": "2026-12-11", "tester": "stearns26"}
+  ],
+  "manifest": "M161C",
+  "logic": "ttl",
+  "power": {"+5V": ["AA2"], "GND": ["AC2", "AT1"]},
+  "onfail": "continue",
+  "settle": "200us",
+  "fingers": [
+    {"name": "S1", "class": "I", "loc": "AS1"},
+    {"name": "S2", "class": "I", "loc": "AS2"},
+    {"name": "T2", "class": "I", "loc": "AT2"},
+    {"name": "U1", "class": "I", "loc": "AU1"},
+    {"name": "U2", "class": "I", "loc": "AU2"},
+    {"name": "V1", "class": "I", "loc": "AV1"},
+    {"name": "V2", "class": "I", "loc": "AV2"},
+    {"name": "D1", "class": "O", "loc": "AD1"},
+    {"name": "D2", "class": "O", "loc": "AD2"},
+    {"name": "E1", "class": "O", "loc": "AE1"},
+    {"name": "E2", "class": "O", "loc": "AE2"},
+    {"name": "F1", "class": "O", "loc": "AF1"},
+    {"name": "F2", "class": "O", "loc": "AF2"},
+    {"name": "H1", "class": "O", "loc": "AH1"},
+    {"name": "H2", "class": "O", "loc": "AH2"},
+    {"name": "J1", "class": "O", "loc": "AJ1"},
+    {"name": "J2", "class": "O", "loc": "AJ2"},
+    {"name": "L1", "class": "O", "loc": "AL1"},
+    {"name": "L2", "class": "O", "loc": "AL2"},
+    {"name": "M1", "class": "O", "loc": "AM1"},
+    {"name": "M2", "class": "O", "loc": "AM2"},
+    {"name": "N1", "class": "O", "loc": "AN1"},
+    {"name": "N2", "class": "O", "loc": "AN2"},
+    {"name": "P1", "class": "O", "loc": "AP1"},
+    {"name": "P2", "class": "O", "loc": "AP2"},
+    {"name": "R1", "class": "O", "loc": "AR1"},
+    {"name": "R2", "class": "O", "loc": "AR2"}
+  ],
+  "nets": {
+    "D1": {"finger": "D1", "pads": ["E1-12", "E2-8"]},
+    "D2": {"finger": "D2", "pads": ["E1-11"]},
+    "E1": {"finger": "E1", "pads": ["E1-9", "E2-6"]},
+    "E2": {"finger": "E2", "pads": ["E1-8"]},
+    "F1": {"finger": "F1", "pads": ["E1-5", "E3-8"]},
+    "F2": {"finger": "F2", "pads": ["E1-6"]},
+    "H1": {"finger": "H1", "pads": ["E1-2", "E4-8"]},
+    "H2": {"finger": "H2", "pads": ["E1-3"]},
+    "J1": {"finger": "J1", "pads": ["E5-12", "E6-8"]},
+    "J2": {"finger": "J2", "pads": ["E5-11"]},
+    "L1": {"finger": "L1", "pads": ["E4-6", "E5-9"]},
+    "L2": {"finger": "L2", "pads": ["E5-8"]},
+    "M1": {"finger": "M1", "pads": ["E3-6", "E5-5"]},
+    "M2": {"finger": "M2", "pads": ["E5-6"]},
+    "N1": {"finger": "N1", "pads": ["E5-2", "E6-6"]},
+    "N2": {"finger": "N2", "pads": ["E5-3"]},
+    "P1": {"finger": "P1", "pads": ["E10-12", "E7-6"]},
+    "P2": {"finger": "P2", "pads": ["E10-11"]},
+    "R1": {"finger": "R1", "pads": ["E10-9", "E7-8"]},
+    "R2": {"finger": "R2", "pads": ["E10-8"]},
+    "S1": {"finger": "S1", "pads": ["E8-10", "E8-4"]},
+    "S2": {"finger": "S2", "pads": ["E8-12", "E8-2"]},
+    "T2": {"finger": "T2", "pads": ["E8-5", "E8-9"]},
+    "U1": {"finger": "U1", "pads": ["E9-2"]},
+    "U2": {"finger": "U2", "pads": ["E9-12"]},
+    "V1": {"finger": "V1", "pads": ["E9-5"]},
+    "V2": {"finger": "V2", "pads": ["E9-9"]},
+    "Net-(E10A-I1)": {"pads": ["E10-2", "E8-6"]},
+    "Net-(E10A-O)": {"pads": ["E10-3", "E2-5", "E2-9", "E3-5", "E3-9", "E4-5", "E4-9", "E6-5", "E6-9"]},
+    "Net-(E10B-I1)": {"pads": ["E10-5", "E8-8"]},
+    "Net-(E10B-O)": {"pads": ["E10-6", "E7-10", "E7-4"]},
+    "Net-(E11A-I1)": {"pads": ["E11-2", "E2-10", "E2-4", "E3-10", "E3-4", "E9-11"]},
+    "Net-(E11A-O)": {"pads": ["E11-3", "E4-10", "E4-4", "E6-10", "E6-4"]},
+    "Net-(E11B-I1)": {"pads": ["E11-5", "E2-13", "E3-13", "E4-13", "E6-13", "E7-1", "E9-6"]},
+    "Net-(E11B-O)": {"pads": ["E11-6", "E2-1", "E3-1", "E4-1", "E6-1", "E7-12"]},
+    "Net-(E11C-I0)": {"pads": ["E11-9", "E2-12", "E2-2", "E6-12", "E6-2", "E9-8"]},
+    "Net-(E11C-O)": {"pads": ["E11-8", "E3-12", "E3-2", "E4-12", "E4-2"]},
+    "Net-(E11D-I0)": {"pads": ["E11-12", "E8-1", "E9-3"]},
+    "Net-(E11D-O)": {"pads": ["E11-11", "E7-5", "E7-9"]},
+    "+3V": {"pads": ["E1-1", "E1-10", "E1-13", "E1-4", "E10-1", "E10-10", "E10-13", "E10-4", "E11-1", "E11-10", "E11-13", "E11-4", "E5-1", "E5-10", "E5-13", "E5-4", "E7-13", "E7-2", "E8-13", "E9-1", "E9-10", "E9-13", "E9-4", "R1-2", "R2-1"], "tied": "1"}
+  },
+  "reset": "none",
+  "tests": [
+    {
+      "name": "d1-nsa0",
+      "doc": "diagnosis case for D1 nsa-0 (nsa-0 -> net D1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "d1-nsa1",
+      "doc": "diagnosis case for D1 nsa-1 (nsa-1 -> net D1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "d2-nsa0",
+      "doc": "diagnosis case for D2 nsa-0 (nsa-0 -> net D2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "d2-nsa1",
+      "doc": "diagnosis case for D2 nsa-1 (nsa-1 -> net D2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e1-nsa0",
+      "doc": "diagnosis case for E1 nsa-0 (nsa-0 -> net E1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S2"], "gsa1": ["E2-5", "E8-2"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e1-nsa1",
+      "doc": "diagnosis case for E1 nsa-1 (nsa-1 -> net E1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e11-12-gsa0",
+      "doc": "diagnosis case for E11-12 gsa-0 (gsa-0 -> gate input E11.12 (I0 of E11 gate D) evaluates constant 0 (low) regardless of net Net-(E11D-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e11-12-gsa1",
+      "doc": "diagnosis case for E11-12 gsa-1 (gsa-1 -> gate input E11.12 (I0 of E11 gate D) evaluates constant 1 (high) regardless of net Net-(E11D-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e11-2-gsa0",
+      "doc": "diagnosis case for E11-2 gsa-0 (gsa-0 -> gate input E11.2 (I1 of E11 gate A) evaluates constant 0 (low) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e11-2-gsa1",
+      "doc": "diagnosis case for E11-2 gsa-1 (gsa-1 -> gate input E11.2 (I1 of E11 gate A) evaluates constant 1 (high) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e11-5-gsa0",
+      "doc": "diagnosis case for E11-5 gsa-0 (gsa-0 -> gate input E11.5 (I1 of E11 gate B) evaluates constant 0 (low) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e11-5-gsa1",
+      "doc": "diagnosis case for E11-5 gsa-1 (gsa-1 -> gate input E11.5 (I1 of E11 gate B) evaluates constant 1 (high) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e11-9-gsa0",
+      "doc": "diagnosis case for E11-9 gsa-0 (gsa-0 -> gate input E11.9 (I0 of E11 gate C) evaluates constant 0 (low) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e11-9-gsa1",
+      "doc": "diagnosis case for E11-9 gsa-1 (gsa-1 -> gate input E11.9 (I0 of E11 gate C) evaluates constant 1 (high) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-1-gsa0",
+      "doc": "diagnosis case for E2-1 gsa-0 (gsa-0 -> gate input E2.1 (I0 of E2 gate A) evaluates constant 0 (low) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-1-gsa1",
+      "doc": "diagnosis case for E2-1 gsa-1 (gsa-1 -> gate input E2.1 (I0 of E2 gate A) evaluates constant 1 (high) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-10-gsa0",
+      "doc": "diagnosis case for E2-10 gsa-0 (gsa-0 -> gate input E2.10 (I1 of E2 gate B) evaluates constant 0 (low) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-10-gsa1",
+      "doc": "diagnosis case for E2-10 gsa-1 (gsa-1 -> gate input E2.10 (I1 of E2 gate B) evaluates constant 1 (high) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-12-gsa0",
+      "doc": "diagnosis case for E2-12 gsa-0 (gsa-0 -> gate input E2.12 (I2 of E2 gate B) evaluates constant 0 (low) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-12-gsa1",
+      "doc": "diagnosis case for E2-12 gsa-1 (gsa-1 -> gate input E2.12 (I2 of E2 gate B) evaluates constant 1 (high) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-13-gsa0",
+      "doc": "diagnosis case for E2-13 gsa-0 (gsa-0 -> gate input E2.13 (I3 of E2 gate B) evaluates constant 0 (low) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-13-gsa1",
+      "doc": "diagnosis case for E2-13 gsa-1 (gsa-1 -> gate input E2.13 (I3 of E2 gate B) evaluates constant 1 (high) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-2-gsa0",
+      "doc": "diagnosis case for E2-2 gsa-0 (gsa-0 -> gate input E2.2 (I1 of E2 gate A) evaluates constant 0 (low) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-2-gsa1",
+      "doc": "diagnosis case for E2-2 gsa-1 (gsa-1 -> gate input E2.2 (I1 of E2 gate A) evaluates constant 1 (high) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-4-gsa0",
+      "doc": "diagnosis case for E2-4 gsa-0 (gsa-0 -> gate input E2.4 (I2 of E2 gate A) evaluates constant 0 (low) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-4-gsa1",
+      "doc": "diagnosis case for E2-4 gsa-1 (gsa-1 -> gate input E2.4 (I2 of E2 gate A) evaluates constant 1 (high) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-5-gsa0",
+      "doc": "diagnosis case for E2-5 gsa-0 (gsa-0 -> gate input E2.5 (I3 of E2 gate A) evaluates constant 0 (low) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-5-gsa1",
+      "doc": "diagnosis case for E2-5 gsa-1 (gsa-1 -> gate input E2.5 (I3 of E2 gate A) evaluates constant 1 (high) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "T2"], "gsa1": ["E2-5", "E7-10", "E8-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "0", "U1": "1", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-9-gsa0",
+      "doc": "diagnosis case for E2-9 gsa-0 (gsa-0 -> gate input E2.9 (I0 of E2 gate B) evaluates constant 0 (low) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-9-gsa1",
+      "doc": "diagnosis case for E2-9 gsa-1 (gsa-1 -> gate input E2.9 (I0 of E2 gate B) evaluates constant 1 (high) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-nsa0",
+      "doc": "diagnosis case for E2 nsa-0 (nsa-0 -> net E2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e2-nsa1",
+      "doc": "diagnosis case for E2 nsa-1 (nsa-1 -> net E2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S2"], "gsa1": ["E2-5", "E8-2"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-1-gsa0",
+      "doc": "diagnosis case for E3-1 gsa-0 (gsa-0 -> gate input E3.1 (I0 of E3 gate A) evaluates constant 0 (low) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-1-gsa1",
+      "doc": "diagnosis case for E3-1 gsa-1 (gsa-1 -> gate input E3.1 (I0 of E3 gate A) evaluates constant 1 (high) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-10-gsa0",
+      "doc": "diagnosis case for E3-10 gsa-0 (gsa-0 -> gate input E3.10 (I1 of E3 gate B) evaluates constant 0 (low) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-10-gsa1",
+      "doc": "diagnosis case for E3-10 gsa-1 (gsa-1 -> gate input E3.10 (I1 of E3 gate B) evaluates constant 1 (high) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-12-gsa0",
+      "doc": "diagnosis case for E3-12 gsa-0 (gsa-0 -> gate input E3.12 (I2 of E3 gate B) evaluates constant 0 (low) regardless of net Net-(E11C-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-12-gsa1",
+      "doc": "diagnosis case for E3-12 gsa-1 (gsa-1 -> gate input E3.12 (I2 of E3 gate B) evaluates constant 1 (high) regardless of net Net-(E11C-O); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-13-gsa0",
+      "doc": "diagnosis case for E3-13 gsa-0 (gsa-0 -> gate input E3.13 (I3 of E3 gate B) evaluates constant 0 (low) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-13-gsa1",
+      "doc": "diagnosis case for E3-13 gsa-1 (gsa-1 -> gate input E3.13 (I3 of E3 gate B) evaluates constant 1 (high) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-2-gsa0",
+      "doc": "diagnosis case for E3-2 gsa-0 (gsa-0 -> gate input E3.2 (I1 of E3 gate A) evaluates constant 0 (low) regardless of net Net-(E11C-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-2-gsa1",
+      "doc": "diagnosis case for E3-2 gsa-1 (gsa-1 -> gate input E3.2 (I1 of E3 gate A) evaluates constant 1 (high) regardless of net Net-(E11C-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-4-gsa0",
+      "doc": "diagnosis case for E3-4 gsa-0 (gsa-0 -> gate input E3.4 (I2 of E3 gate A) evaluates constant 0 (low) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-4-gsa1",
+      "doc": "diagnosis case for E3-4 gsa-1 (gsa-1 -> gate input E3.4 (I2 of E3 gate A) evaluates constant 1 (high) regardless of net Net-(E11A-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-5-gsa0",
+      "doc": "diagnosis case for E3-5 gsa-0 (gsa-0 -> gate input E3.5 (I3 of E3 gate A) evaluates constant 0 (low) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-5-gsa1",
+      "doc": "diagnosis case for E3-5 gsa-1 (gsa-1 -> gate input E3.5 (I3 of E3 gate A) evaluates constant 1 (high) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E3-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "e3-9-gsa0",
+      "doc": "diagnosis case for E3-9 gsa-0 (gsa-0 -> gate input E3.9 (I0 of E3 gate B) evaluates constant 0 (low) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e3-9-gsa1",
+      "doc": "diagnosis case for E3-9 gsa-1 (gsa-1 -> gate input E3.9 (I0 of E3 gate B) evaluates constant 1 (high) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E3-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-1-gsa0",
+      "doc": "diagnosis case for E4-1 gsa-0 (gsa-0 -> gate input E4.1 (I0 of E4 gate A) evaluates constant 0 (low) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-1-gsa1",
+      "doc": "diagnosis case for E4-1 gsa-1 (gsa-1 -> gate input E4.1 (I0 of E4 gate A) evaluates constant 1 (high) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-10-gsa0",
+      "doc": "diagnosis case for E4-10 gsa-0 (gsa-0 -> gate input E4.10 (I1 of E4 gate B) evaluates constant 0 (low) regardless of net Net-(E11A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-10-gsa1",
+      "doc": "diagnosis case for E4-10 gsa-1 (gsa-1 -> gate input E4.10 (I1 of E4 gate B) evaluates constant 1 (high) regardless of net Net-(E11A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-12-gsa0",
+      "doc": "diagnosis case for E4-12 gsa-0 (gsa-0 -> gate input E4.12 (I2 of E4 gate B) evaluates constant 0 (low) regardless of net Net-(E11C-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-12-gsa1",
+      "doc": "diagnosis case for E4-12 gsa-1 (gsa-1 -> gate input E4.12 (I2 of E4 gate B) evaluates constant 1 (high) regardless of net Net-(E11C-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-13-gsa0",
+      "doc": "diagnosis case for E4-13 gsa-0 (gsa-0 -> gate input E4.13 (I3 of E4 gate B) evaluates constant 0 (low) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-13-gsa1",
+      "doc": "diagnosis case for E4-13 gsa-1 (gsa-1 -> gate input E4.13 (I3 of E4 gate B) evaluates constant 1 (high) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-2-gsa0",
+      "doc": "diagnosis case for E4-2 gsa-0 (gsa-0 -> gate input E4.2 (I1 of E4 gate A) evaluates constant 0 (low) regardless of net Net-(E11C-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-2-gsa1",
+      "doc": "diagnosis case for E4-2 gsa-1 (gsa-1 -> gate input E4.2 (I1 of E4 gate A) evaluates constant 1 (high) regardless of net Net-(E11C-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-4-gsa0",
+      "doc": "diagnosis case for E4-4 gsa-0 (gsa-0 -> gate input E4.4 (I2 of E4 gate A) evaluates constant 0 (low) regardless of net Net-(E11A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-4-gsa1",
+      "doc": "diagnosis case for E4-4 gsa-1 (gsa-1 -> gate input E4.4 (I2 of E4 gate A) evaluates constant 1 (high) regardless of net Net-(E11A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-5-gsa0",
+      "doc": "diagnosis case for E4-5 gsa-0 (gsa-0 -> gate input E4.5 (I3 of E4 gate A) evaluates constant 0 (low) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-5-gsa1",
+      "doc": "diagnosis case for E4-5 gsa-1 (gsa-1 -> gate input E4.5 (I3 of E4 gate A) evaluates constant 1 (high) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E4-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "e4-9-gsa0",
+      "doc": "diagnosis case for E4-9 gsa-0 (gsa-0 -> gate input E4.9 (I0 of E4 gate B) evaluates constant 0 (low) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e4-9-gsa1",
+      "doc": "diagnosis case for E4-9 gsa-1 (gsa-1 -> gate input E4.9 (I0 of E4 gate B) evaluates constant 1 (high) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E4-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-1-gsa0",
+      "doc": "diagnosis case for E6-1 gsa-0 (gsa-0 -> gate input E6.1 (I0 of E6 gate A) evaluates constant 0 (low) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-1-gsa1",
+      "doc": "diagnosis case for E6-1 gsa-1 (gsa-1 -> gate input E6.1 (I0 of E6 gate A) evaluates constant 1 (high) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-10-gsa0",
+      "doc": "diagnosis case for E6-10 gsa-0 (gsa-0 -> gate input E6.10 (I1 of E6 gate B) evaluates constant 0 (low) regardless of net Net-(E11A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-10-gsa1",
+      "doc": "diagnosis case for E6-10 gsa-1 (gsa-1 -> gate input E6.10 (I1 of E6 gate B) evaluates constant 1 (high) regardless of net Net-(E11A-O); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-12-gsa0",
+      "doc": "diagnosis case for E6-12 gsa-0 (gsa-0 -> gate input E6.12 (I2 of E6 gate B) evaluates constant 0 (low) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-12-gsa1",
+      "doc": "diagnosis case for E6-12 gsa-1 (gsa-1 -> gate input E6.12 (I2 of E6 gate B) evaluates constant 1 (high) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-13-gsa0",
+      "doc": "diagnosis case for E6-13 gsa-0 (gsa-0 -> gate input E6.13 (I3 of E6 gate B) evaluates constant 0 (low) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-13-gsa1",
+      "doc": "diagnosis case for E6-13 gsa-1 (gsa-1 -> gate input E6.13 (I3 of E6 gate B) evaluates constant 1 (high) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-2-gsa0",
+      "doc": "diagnosis case for E6-2 gsa-0 (gsa-0 -> gate input E6.2 (I1 of E6 gate A) evaluates constant 0 (low) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-2-gsa1",
+      "doc": "diagnosis case for E6-2 gsa-1 (gsa-1 -> gate input E6.2 (I1 of E6 gate A) evaluates constant 1 (high) regardless of net Net-(E11C-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-4-gsa0",
+      "doc": "diagnosis case for E6-4 gsa-0 (gsa-0 -> gate input E6.4 (I2 of E6 gate A) evaluates constant 0 (low) regardless of net Net-(E11A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-4-gsa1",
+      "doc": "diagnosis case for E6-4 gsa-1 (gsa-1 -> gate input E6.4 (I2 of E6 gate A) evaluates constant 1 (high) regardless of net Net-(E11A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-5-gsa0",
+      "doc": "diagnosis case for E6-5 gsa-0 (gsa-0 -> gate input E6.5 (I3 of E6 gate A) evaluates constant 0 (low) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-5-gsa1",
+      "doc": "diagnosis case for E6-5 gsa-1 (gsa-1 -> gate input E6.5 (I3 of E6 gate A) evaluates constant 1 (high) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "T2"], "gsa1": ["E6-5", "E7-10", "E8-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "0", "U1": "1", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-9-gsa0",
+      "doc": "diagnosis case for E6-9 gsa-0 (gsa-0 -> gate input E6.9 (I0 of E6 gate B) evaluates constant 0 (low) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e6-9-gsa1",
+      "doc": "diagnosis case for E6-9 gsa-1 (gsa-1 -> gate input E6.9 (I0 of E6 gate B) evaluates constant 1 (high) regardless of net Net-(E10A-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E6-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e7-1-gsa0",
+      "doc": "diagnosis case for E7-1 gsa-0 (gsa-0 -> gate input E7.1 (I0 of E7 gate A) evaluates constant 0 (low) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e7-1-gsa1",
+      "doc": "diagnosis case for E7-1 gsa-1 (gsa-1 -> gate input E7.1 (I0 of E7 gate A) evaluates constant 1 (high) regardless of net Net-(E11B-I1); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E2-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "e7-10-gsa0",
+      "doc": "diagnosis case for E7-10 gsa-0 (gsa-0 -> gate input E7.10 (I1 of E7 gate B) evaluates constant 0 (low) regardless of net Net-(E10B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E2-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "e7-10-gsa1",
+      "doc": "diagnosis case for E7-10 gsa-1 (gsa-1 -> gate input E7.10 (I1 of E7 gate B) evaluates constant 1 (high) regardless of net Net-(E10B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "T2"], "gsa1": ["E2-5", "E7-10", "E8-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "0", "U1": "1", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e7-12-gsa0",
+      "doc": "diagnosis case for E7-12 gsa-0 (gsa-0 -> gate input E7.12 (I2 of E7 gate B) evaluates constant 0 (low) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E2-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "e7-12-gsa1",
+      "doc": "diagnosis case for E7-12 gsa-1 (gsa-1 -> gate input E7.12 (I2 of E7 gate B) evaluates constant 1 (high) regardless of net Net-(E11B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e7-4-gsa0",
+      "doc": "diagnosis case for E7-4 gsa-0 (gsa-0 -> gate input E7.4 (I2 of E7 gate A) evaluates constant 0 (low) regardless of net Net-(E10B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e7-4-gsa1",
+      "doc": "diagnosis case for E7-4 gsa-1 (gsa-1 -> gate input E7.4 (I2 of E7 gate A) evaluates constant 1 (high) regardless of net Net-(E10B-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "T2"], "gsa1": ["E2-9", "E7-4", "E8-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "0", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e7-5-gsa0",
+      "doc": "diagnosis case for E7-5 gsa-0 (gsa-0 -> gate input E7.5 (I3 of E7 gate A) evaluates constant 0 (low) regardless of net Net-(E11D-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e7-5-gsa1",
+      "doc": "diagnosis case for E7-5 gsa-1 (gsa-1 -> gate input E7.5 (I3 of E7 gate A) evaluates constant 1 (high) regardless of net Net-(E11D-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e7-9-gsa0",
+      "doc": "diagnosis case for E7-9 gsa-0 (gsa-0 -> gate input E7.9 (I0 of E7 gate B) evaluates constant 0 (low) regardless of net Net-(E11D-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E2-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "e7-9-gsa1",
+      "doc": "diagnosis case for E7-9 gsa-1 (gsa-1 -> gate input E7.9 (I0 of E7 gate B) evaluates constant 1 (high) regardless of net Net-(E11D-O); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-1-gsa0",
+      "doc": "diagnosis case for E8-1 gsa-0 (gsa-0 -> gate input E8.1 (I0 of E8 gate A) evaluates constant 0 (low) regardless of net Net-(E11D-I0); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-1-gsa1",
+      "doc": "diagnosis case for E8-1 gsa-1 (gsa-1 -> gate input E8.1 (I0 of E8 gate A) evaluates constant 1 (high) regardless of net Net-(E11D-I0); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-10-gsa0",
+      "doc": "diagnosis case for E8-10 gsa-0 (gsa-0 -> gate input E8.10 (I1 of E8 gate B) evaluates constant 0 (low) regardless of net S1; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-10-gsa1",
+      "doc": "diagnosis case for E8-10 gsa-1 (gsa-1 -> gate input E8.10 (I1 of E8 gate B) evaluates constant 1 (high) regardless of net S1; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "S1"], "gsa1": ["E2-9", "E7-4", "E8-10"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-12-gsa0",
+      "doc": "diagnosis case for E8-12 gsa-0 (gsa-0 -> gate input E8.12 (I2 of E8 gate B) evaluates constant 0 (low) regardless of net S2; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-12-gsa1",
+      "doc": "diagnosis case for E8-12 gsa-1 (gsa-1 -> gate input E8.12 (I2 of E8 gate B) evaluates constant 1 (high) regardless of net S2; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "S2"], "gsa1": ["E2-9", "E7-4", "E8-12"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-2-gsa0",
+      "doc": "diagnosis case for E8-2 gsa-0 (gsa-0 -> gate input E8.2 (I1 of E8 gate A) evaluates constant 0 (low) regardless of net S2; decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-2-gsa1",
+      "doc": "diagnosis case for E8-2 gsa-1 (gsa-1 -> gate input E8.2 (I1 of E8 gate A) evaluates constant 1 (high) regardless of net S2; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S2"], "gsa1": ["E2-9", "E8-2"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-4-gsa0",
+      "doc": "diagnosis case for E8-4 gsa-0 (gsa-0 -> gate input E8.4 (I2 of E8 gate A) evaluates constant 0 (low) regardless of net S1; decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-4-gsa1",
+      "doc": "diagnosis case for E8-4 gsa-1 (gsa-1 -> gate input E8.4 (I2 of E8 gate A) evaluates constant 1 (high) regardless of net S1; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S1"], "gsa1": ["E2-9", "E8-4"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-5-gsa0",
+      "doc": "diagnosis case for E8-5 gsa-0 (gsa-0 -> gate input E8.5 (I3 of E8 gate A) evaluates constant 0 (low) regardless of net T2; decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-5-gsa1",
+      "doc": "diagnosis case for E8-5 gsa-1 (gsa-1 -> gate input E8.5 (I3 of E8 gate A) evaluates constant 1 (high) regardless of net T2; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "T2"], "gsa1": ["E2-9", "E8-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "0", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-9-gsa0",
+      "doc": "diagnosis case for E8-9 gsa-0 (gsa-0 -> gate input E8.9 (I0 of E8 gate B) evaluates constant 0 (low) regardless of net T2; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "e8-9-gsa1",
+      "doc": "diagnosis case for E8-9 gsa-1 (gsa-1 -> gate input E8.9 (I0 of E8 gate B) evaluates constant 1 (high) regardless of net T2; decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "T2"], "gsa1": ["E2-9", "E7-4", "E8-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "0", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "f1-nsa0",
+      "doc": "diagnosis case for F1 nsa-0 (nsa-0 -> net F1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "f1-nsa1",
+      "doc": "diagnosis case for F1 nsa-1 (nsa-1 -> net F1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "f2-nsa0",
+      "doc": "diagnosis case for F2 nsa-0 (nsa-0 -> net F2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "f2-nsa1",
+      "doc": "diagnosis case for F2 nsa-1 (nsa-1 -> net F2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "S2"], "gsa1": ["E3-9", "E7-4", "E8-12"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "h1-nsa0",
+      "doc": "diagnosis case for H1 nsa-0 (nsa-0 -> net H1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S1"], "gsa1": ["E3-5", "E8-4"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "h1-nsa1",
+      "doc": "diagnosis case for H1 nsa-1 (nsa-1 -> net H1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "h2-nsa0",
+      "doc": "diagnosis case for H2 nsa-0 (nsa-0 -> net H2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "h2-nsa1",
+      "doc": "diagnosis case for H2 nsa-1 (nsa-1 -> net H2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S2"], "gsa1": ["E3-5", "E8-2"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "j1-nsa0",
+      "doc": "diagnosis case for J1 nsa-0 (nsa-0 -> net J1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S1"], "gsa1": ["E6-9", "E8-4"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "j1-nsa1",
+      "doc": "diagnosis case for J1 nsa-1 (nsa-1 -> net J1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "j2-nsa0",
+      "doc": "diagnosis case for J2 nsa-0 (nsa-0 -> net J2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "j2-nsa1",
+      "doc": "diagnosis case for J2 nsa-1 (nsa-1 -> net J2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E6-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "l1-nsa0",
+      "doc": "diagnosis case for L1 nsa-0 (nsa-0 -> net L1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E4-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "l1-nsa1",
+      "doc": "diagnosis case for L1 nsa-1 (nsa-1 -> net L1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "l2-nsa0",
+      "doc": "diagnosis case for L2 nsa-0 (nsa-0 -> net L2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L2", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L1", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1"], "gsa0": ["E11-12", "E4-1", "E4-2", "E4-4", "E4-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E11-9", "E3-4", "E4-13", "E6-2", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "0", "L2": "1", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "l2-nsa1",
+      "doc": "diagnosis case for L2 nsa-1 (nsa-1 -> net L2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S1"], "gsa1": ["E4-5", "E8-4"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "m1-nsa0",
+      "doc": "diagnosis case for M1 nsa-0 (nsa-0 -> net M1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S2"], "gsa1": ["E3-5", "E8-2"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "m1-nsa1",
+      "doc": "diagnosis case for M1 nsa-1 (nsa-1 -> net M1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "m2-nsa0",
+      "doc": "diagnosis case for M2 nsa-0 (nsa-0 -> net M2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "m2-nsa1",
+      "doc": "diagnosis case for M2 nsa-1 (nsa-1 -> net M2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S1"], "gsa1": ["E3-5", "E8-4"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "n1-nsa0",
+      "doc": "diagnosis case for N1 nsa-0 (nsa-0 -> net N1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S1"], "gsa1": ["E4-5", "E8-4"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "n1-nsa1",
+      "doc": "diagnosis case for N1 nsa-1 (nsa-1 -> net N1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "n2-nsa0",
+      "doc": "diagnosis case for N2 nsa-0 (nsa-0 -> net N2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "n2-nsa1",
+      "doc": "diagnosis case for N2 nsa-1 (nsa-1 -> net N2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S1"], "gsa1": ["E4-5", "E8-4"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e10a-o-nsa0",
+      "doc": "diagnosis case for Net-(E10A-O) nsa-0 (nsa-0 -> net Net-(E10A-O) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e10a-o-nsa1",
+      "doc": "diagnosis case for Net-(E10A-O) nsa-1 (nsa-1 -> net Net-(E10A-O) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e10b-o-nsa0",
+      "doc": "diagnosis case for Net-(E10B-O) nsa-0 (nsa-0 -> net Net-(E10B-O) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e10b-o-nsa1",
+      "doc": "diagnosis case for Net-(E10B-O) nsa-1 (nsa-1 -> net Net-(E10B-O) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "T2"], "gsa1": ["E2-9", "E7-4", "E8-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "0", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11a-i1-nsa0",
+      "doc": "diagnosis case for Net-(E11A-I1) nsa-0 (nsa-0 -> net Net-(E11A-I1) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11a-i1-nsa1",
+      "doc": "diagnosis case for Net-(E11A-I1) nsa-1 (nsa-1 -> net Net-(E11A-I1) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11a-o-nsa0",
+      "doc": "diagnosis case for Net-(E11A-O) nsa-0 (nsa-0 -> net Net-(E11A-O) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11a-o-nsa1",
+      "doc": "diagnosis case for Net-(E11A-O) nsa-1 (nsa-1 -> net Net-(E11A-O) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11b-i1-nsa0",
+      "doc": "diagnosis case for Net-(E11B-I1) nsa-0 (nsa-0 -> net Net-(E11B-I1) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11b-i1-nsa1",
+      "doc": "diagnosis case for Net-(E11B-I1) nsa-1 (nsa-1 -> net Net-(E11B-I1) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11b-o-nsa0",
+      "doc": "diagnosis case for Net-(E11B-O) nsa-0 (nsa-0 -> net Net-(E11B-O) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N2", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N1", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V2"], "gsa0": ["E11-12", "E11-9", "E6-1", "E6-2", "E6-4", "E6-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-5", "E2-4", "E4-2", "E6-13", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "0", "N2": "1", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11b-o-nsa1",
+      "doc": "diagnosis case for Net-(E11B-O) nsa-1 (nsa-1 -> net Net-(E11B-O) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11c-i0-nsa0",
+      "doc": "diagnosis case for Net-(E11C-I0) nsa-0 (nsa-0 -> net Net-(E11C-I0) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11c-i0-nsa1",
+      "doc": "diagnosis case for Net-(E11C-I0) nsa-1 (nsa-1 -> net Net-(E11C-I0) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11c-o-nsa0",
+      "doc": "diagnosis case for Net-(E11C-O) nsa-0 (nsa-0 -> net Net-(E11C-O) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M2", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1", "V2"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M1", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2"], "gsa0": ["E11-12", "E11-2", "E3-1", "E3-2", "E3-4", "E3-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E11-9", "E2-2", "E3-13", "E4-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "0", "M2": "1", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11c-o-nsa1",
+      "doc": "diagnosis case for Net-(E11C-O) nsa-1 (nsa-1 -> net Net-(E11C-O) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11d-i0-nsa0",
+      "doc": "diagnosis case for Net-(E11D-I0) nsa-0 (nsa-0 -> net Net-(E11D-I0) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11d-i0-nsa1",
+      "doc": "diagnosis case for Net-(E11D-I0) nsa-1 (nsa-1 -> net Net-(E11D-I0) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11d-o-nsa0",
+      "doc": "diagnosis case for Net-(E11D-O) nsa-0 (nsa-0 -> net Net-(E11D-O) stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "net-e11d-o-nsa1",
+      "doc": "diagnosis case for Net-(E11D-O) nsa-1 (nsa-1 -> net Net-(E11D-O) stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "p1-nsa0",
+      "doc": "diagnosis case for P1 nsa-0 (nsa-0 -> net P1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "S1"], "gsa1": ["E2-9", "E7-4", "E8-10"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "p1-nsa1",
+      "doc": "diagnosis case for P1 nsa-1 (nsa-1 -> net P1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "p2-nsa0",
+      "doc": "diagnosis case for P2 nsa-0 (nsa-0 -> net P2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E2-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "p2-nsa1",
+      "doc": "diagnosis case for P2 nsa-1 (nsa-1 -> net P2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "S1"], "gsa1": ["E2-9", "E7-4", "E8-10"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "r1-nsa0",
+      "doc": "diagnosis case for R1 nsa-0 (nsa-0 -> net R1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "S2"], "gsa1": ["E4-5", "E7-10", "E8-12"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "1", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "r1-nsa1",
+      "doc": "diagnosis case for R1 nsa-1 (nsa-1 -> net R1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E2-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "r2-nsa0",
+      "doc": "diagnosis case for R2 nsa-0 (nsa-0 -> net R2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-O)", "Net-(E11D-O)", "P1", "R2", "S1", "S2", "T2", "U1", "V1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-I1)", "Net-(E11D-I0)", "P2", "R1"], "gsa0": ["E7-10", "E7-12", "E7-9", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E11-5", "E2-5", "E7-1", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "0", "R2": "1"}}
+      ]
+    },
+    {
+      "name": "r2-nsa1",
+      "doc": "diagnosis case for R2 nsa-1 (nsa-1 -> net R2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E10B-O)", "P2", "R2", "S2"], "gsa1": ["E4-5", "E7-10", "E8-12"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "1", "U2": "1", "V1": "1", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "s1-nsa0",
+      "doc": "diagnosis case for S1 nsa-0 (nsa-0 -> net S1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "s1-nsa1",
+      "doc": "diagnosis case for S1 nsa-1 (nsa-1 -> net S1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S1"], "gsa1": ["E2-9", "E8-4"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "0", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "s2-nsa0",
+      "doc": "diagnosis case for S2 nsa-0 (nsa-0 -> net S2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "s2-nsa1",
+      "doc": "diagnosis case for S2 nsa-1 (nsa-1 -> net S2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "S2"], "gsa1": ["E2-9", "E8-2"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "0", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "t2-nsa0",
+      "doc": "diagnosis case for T2 nsa-0 (nsa-0 -> net T2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "t2-nsa1",
+      "doc": "diagnosis case for T2 nsa-1 (nsa-1 -> net T2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "P1", "R1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "P2", "R2", "T2"], "gsa1": ["E2-9", "E8-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "0", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "u1-nsa0",
+      "doc": "diagnosis case for U1 nsa-0 (nsa-0 -> net U1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10B-O)", "Net-(E11B-I1)", "Net-(E11D-O)", "P2", "R1", "S1", "S2", "T2", "U1"], "nsa1": ["D2", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E10A-O)", "Net-(E11B-O)", "Net-(E11D-I0)", "P1", "R2", "V1"], "gsa0": ["E11-5", "E7-1", "E7-4", "E7-5", "E8-10", "E8-12", "E8-9"], "gsa1": ["E11-12", "E4-9", "E7-12", "E8-1"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "1", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "0", "P2": "1", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "u1-nsa1",
+      "doc": "diagnosis case for U1 nsa-1 (nsa-1 -> net U1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H1", "J2", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2"], "nsa1": ["D2", "E2", "F2", "H2", "J1", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "V1", "V2"], "gsa0": ["E11-12", "E11-5", "E11-9", "E6-10", "E6-12", "E6-13", "E6-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E2-10", "E4-12", "E6-1", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "0", "J2": "1", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "u2-nsa0",
+      "doc": "diagnosis case for U2 nsa-0 (nsa-0 -> net U2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F1", "H2", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "U2", "V2"], "nsa1": ["D2", "E2", "F2", "H1", "J2", "L2", "M2", "N2", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "V1"], "gsa0": ["E11-12", "E11-5", "E4-10", "E4-12", "E4-13", "E4-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-2", "E11-9", "E3-10", "E4-1", "E6-12", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "1", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "0", "H2": "1", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "u2-nsa1",
+      "doc": "diagnosis case for U2 nsa-1 (nsa-1 -> net U2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "v1-nsa0",
+      "doc": "diagnosis case for V1 nsa-0 (nsa-0 -> net V1 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E2", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V1"], "nsa1": ["D2", "E1", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V2"], "gsa0": ["E11-12", "E11-2", "E11-9", "E2-1", "E2-2", "E2-4", "E2-5", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-5", "E2-13", "E3-2", "E6-4", "E7-9"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "1", "V2": "0"}, "check": {"D1": "1", "D2": "0", "E1": "0", "E2": "1", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "v1-nsa1",
+      "doc": "diagnosis case for V1 nsa-1 (nsa-1 -> net V1 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "v2-nsa0",
+      "doc": "diagnosis case for V2 nsa-0 (nsa-0 -> net V2 stuck at 0 (low); decision 016)",
+      "targets": {"nsa0": ["D1", "E1", "F2", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-O)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2", "V2"], "nsa1": ["D2", "E2", "F1", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-I0)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1"], "gsa0": ["E11-12", "E11-2", "E11-5", "E3-10", "E3-12", "E3-13", "E3-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E11-9", "E2-12", "E3-1", "E4-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "1"}, "check": {"D1": "1", "D2": "0", "E1": "1", "E2": "0", "F1": "0", "F2": "1", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    },
+    {
+      "name": "v2-nsa1",
+      "doc": "diagnosis case for V2 nsa-1 (nsa-1 -> net V2 stuck at 1 (high); decision 016)",
+      "targets": {"nsa0": ["D2", "E1", "F1", "H1", "J1", "L1", "M1", "N1", "Net-(E10A-O)", "Net-(E11A-I1)", "Net-(E11B-I1)", "Net-(E11C-I0)", "Net-(E11D-I0)", "P1", "R1", "S1", "S2", "T2"], "nsa1": ["D1", "E2", "F2", "H2", "J2", "L2", "M2", "N2", "Net-(E11A-O)", "Net-(E11B-O)", "Net-(E11C-O)", "Net-(E11D-O)", "P2", "R2", "U1", "U2", "V1", "V2"], "gsa0": ["E11-12", "E11-2", "E11-5", "E11-9", "E2-10", "E2-12", "E2-13", "E2-9", "E8-1", "E8-2", "E8-4", "E8-5"], "gsa1": ["E2-1", "E3-12", "E6-10", "E7-5"]},
+      "steps": [
+        {"n": 1, "drive": {"S1": "1", "S2": "1", "T2": "1", "U1": "0", "U2": "0", "V1": "0", "V2": "0"}, "check": {"D1": "0", "D2": "1", "E1": "1", "E2": "0", "F1": "1", "F2": "0", "H1": "1", "H2": "0", "J1": "1", "J2": "0", "L1": "1", "L2": "0", "M1": "1", "M2": "0", "N1": "1", "N2": "0", "P1": "1", "P2": "0", "R1": "1", "R2": "0"}}
+      ]
+    }
+  ]
+}

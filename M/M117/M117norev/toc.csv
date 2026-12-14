@@ -1,0 +1,6 @@
+file_or_subdir;timestamp;kind;source;prerequisites
+eagle;2026-11-16T08:47:59;primary;migrate_rev_split.py;
+kicad;2026-12-04T10:56:41;derived;eagle-exhumer 0.9.21 (github.com/z2labs/eagle-exhumer) + kicad-cli 10.0.8 sch export pdf + eagle2kicad outline fix (Edge.Cuts deduplicated and closed);database/M/M117/M117norev/eagle/M117.sch,database/M/M117/M117norev/eagle/M117.brd
+model;2026-12-01T17:23:17;derived;verify_batch.py;
+M117norev.coverage.txt;2026-12-11T23:49:14;derived;module_tests/tools/stuckat.py;database/M/M117/M117norev/model/M117norev.v,database/M/M117/M117norev/model/M117norev.yaml
+M117norev.fctest;2026-12-11T23:49:14;derived;"stuckat2cocotb.py -> cocotb_diag lockstep on flipchiptestgen 2026-12-11 23:46, slot B, M117-revision-unconfirmed, passed with zero divergences -> trace2fctest.py; fctrun --dev slot B 2026-12-11 23:46, 60/60 passed";database/M/M117/M117norev/model/M117norev.v,database/M/M117/M117norev/model/M117norev.yaml,database/M/M117/M117norev/kicad/M117.kicad_sch

@@ -1,0 +1,193 @@
+module: G772B
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/G/G772/G772B/kicad/G772B.kicad_sch
+source_sha256: a61076a2d80fa85e6c824da8a71739e375506683feb94b77cc85d1a71aaba9bb
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: "-15V", dir: I}
+  A2: {rail: +5V}
+  B1: {net: "-15V", dir: I}
+  B2: {net: "-15V", dir: I}
+  C1: {net: "-15V", dir: I}
+  C2: {rail: GND}
+  D1: {net: "-15V", dir: I}
+  D2: {rail: GND}
+  E1: {net: "-15V", dir: I}
+  E2: {rail: GND}
+  F1: {net: "-15V", dir: I}
+  F2: {rail: GND}
+  H1: {net: "-15V", dir: I}
+  H2: {rail: +5V}
+  J1: {net: "-15V", dir: I}
+  J2: {rail: +5V}
+  K1: {net: "-15V", dir: I}
+  K2: {rail: +5V}
+  L1: {net: "-15V", dir: I}
+  L2: {rail: +5V}
+  M1: {net: "-15V", dir: I}
+  M2: {rail: +5V}
+  N1: {rail: GND}
+  N2: {net: NC, dir: I}
+  P1: {rail: GND}
+  P2: {net: LTC, dir: I}
+  R1: {rail: GND}
+  R2: {net: "Net-(U$1AB-1)", dir: I}
+  S1: {rail: GND}
+  S2: {net: "Net-(U$1AD-1)", dir: I}
+  T1: {rail: GND}
+  T2: {net: "+15V", dir: I}
+  U1: {rail: GND}
+  U2: {net: "+15V", dir: I}
+  V1: {rail: GND}
+  V2: {net: "+15V", dir: I}
+nets:
+  A1:
+    label: "-15V"
+    finger: A1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  B1:
+    label: "-15V"
+    finger: B1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  B2:
+    label: "-15V"
+    finger: B2
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  C1:
+    label: "-15V"
+    finger: C1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  D1:
+    label: "-15V"
+    finger: D1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  E1:
+    label: "-15V"
+    finger: E1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  F1:
+    label: "-15V"
+    finger: F1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  H1:
+    label: "-15V"
+    finger: H1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  J1:
+    label: "-15V"
+    finger: J1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  K1:
+    label: "-15V"
+    finger: K1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  L1:
+    label: "-15V"
+    finger: L1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  M1:
+    label: "-15V"
+    finger: M1
+    pads:
+    - {part: -15V1, gate: A, pin: "P", pad: 1}
+    - {part: -15V2, gate: A, pin: "P", pad: 1}
+  N2:
+    label: NC
+    finger: N2
+    pads:
+    - {part: NC1, gate: A, pin: "P", pad: 1}
+    - {part: NC2, gate: A, pin: "P", pad: 1}
+  P2:
+    label: LTC
+    finger: P2
+    pads:
+    - {part: LTC0, gate: A, pin: "P", pad: 1}
+  R2:
+    label: "Net-(U$1AB-1)"
+    finger: R2
+    pads:
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  S2:
+    label: "Net-(U$1AD-1)"
+    finger: S2
+    pads:
+    - {part: R1, gate: A, pin: "1", pad: 1}
+  T2:
+    label: "+15V"
+    finger: T2
+    pads:
+    - {part: +15V1, gate: A, pin: "P", pad: 1}
+  U2:
+    label: "+15V"
+    finger: U2
+    pads:
+    - {part: +15V1, gate: A, pin: "P", pad: 1}
+  V2:
+    label: "+15V"
+    finger: V2
+    pads:
+    - {part: +15V1, gate: A, pin: "P", pad: 1}
+  ACLO:
+    tied: "1"
+    pads:
+    - {part: ACLO0, gate: A, pin: "P", pad: 1}
+    - {part: R2, gate: A, pin: "2", pad: 2}
+  DCLO:
+    tied: "1"
+    pads:
+    - {part: DCLO0, gate: A, pin: "P", pad: 1}
+    - {part: R1, gate: A, pin: "2", pad: 2}
+parts:
+  "+15V1": {device: "2,54/1,0", package: "2,54_1,0"}
+  "-15V1": {device: "2,54/1,0", package: "2,54_1,0"}
+  "-15V2": {device: "2,54/1,0", package: "2,54_1,0"}
+  ACLO0: {device: "2,54/1,0", package: "2,54_1,0"}
+  DCLO0: {device: "2,54/1,0", package: "2,54_1,0"}
+  LTC0: {device: "2,54/1,0", package: "2,54_1,0"}
+  NC1: {device: "2,54/1,0", package: "2,54_1,0"}
+  NC2: {device: "2,54/1,0", package: "2,54_1,0"}
+  R1: {device: 0, package: 0207_10}
+  R2: {device: 0, package: 0207_10}
+ignored:
+  "+15V1": {kind: wirepad, net: "+15V"}
+  "+5V1": {kind: wirepad, net: VCC}
+  "+5V2": {kind: wirepad, net: VCC}
+  "-15V1": {kind: wirepad, net: "-15V"}
+  "-15V2": {kind: wirepad, net: "-15V"}
+  ACLO0: {kind: wirepad, net: ACLO}
+  DCLO0: {kind: wirepad, net: DCLO}
+  GND1: {kind: wirepad, net: GND}
+  GND2: {kind: wirepad, net: GND}
+  LTC0: {kind: wirepad, net: LTC}
+  NC1: {kind: wirepad, net: NC}
+  NC2: {kind: wirepad, net: NC}
+components:
+instances: 0
+verified: none
+warnings:
+  - "net ACLO: undriven -> tied high (TTL floating-input rule)"
+  - "net DCLO: undriven -> tied high (TTL floating-input rule)"

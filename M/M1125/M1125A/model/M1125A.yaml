@@ -1,0 +1,220 @@
+module: M1125A
+source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M1125/M1125A/kicad/M1125A.kicad_sch
+source_sha256: 49b62689b4a82bebdf556cc6516f9483859821bd03617f92ac312465a11a803a
+generated: 2026-12-12
+generator: kicad2verilog.py (10.0.8) via verify_batch.py
+# (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
+# License: see LICENSE in the flipchiptester repo root.
+fingers:
+  A1: {net: "Net-(E1A-I0)", dir: I}
+  A2: {rail: +5V}
+  B1: {net: "Net-(E1A-I1)", dir: I}
+  C1: {net: "Net-(E1A-O)", dir: O}
+  C2: {rail: GND}
+  D1: {net: "Net-(E1B-I0)", dir: I}
+  D2: {net: "Net-(E1D-I1)", dir: I}
+  E1: {net: "Net-(E1B-I1)", dir: I}
+  E2: {net: "Net-(E1D-I0)", dir: I}
+  F1: {net: "Net-(E1B-O)", dir: O}
+  F2: {net: "Net-(E1D-O)", dir: O}
+  H1: {net: "Net-(E3B-I0)", dir: I}
+  H2: {net: "Net-(E1C-I1)", dir: I}
+  J1: {net: "Net-(E3B-I1)", dir: I}
+  J2: {net: "Net-(E1C-I0)", dir: I}
+  K1: {net: "Net-(E3B-O)", dir: O}
+  K2: {net: "Net-(E1C-O)", dir: O}
+  L1: {net: "Net-(E2A-I0)", dir: I}
+  L2: {net: "Net-(E3C-I1)", dir: I}
+  M1: {net: "Net-(E2A-I1)", dir: I}
+  M2: {net: "Net-(E3C-I0)", dir: I}
+  N1: {net: "Net-(E2A-O)", dir: O}
+  N2: {net: "Net-(E3C-O)", dir: O}
+  P1: {net: "Net-(E2B-I0)", dir: I}
+  P2: {net: "Net-(E2D-I1)", dir: I}
+  R1: {net: "Net-(E2B-I1)", dir: I}
+  R2: {net: "Net-(E2D-I0)", dir: I}
+  S1: {net: "Net-(E2B-O)", dir: O}
+  S2: {net: "Net-(E2D-O)", dir: O}
+  T1: {rail: GND}
+  T2: {net: "Net-(E2C-I1)", dir: I}
+  U1: {net: "Net-(U$2AG-1)", dir: I, pullup: true}
+  U2: {net: "Net-(E2C-I0)", dir: I}
+  V1: {net: "Net-(U$2AI-1)", dir: I, pullup: true}
+  V2: {net: "Net-(E2C-O)", dir: O}
+nets:
+  A1:
+    label: "Net-(E1A-I0)"
+    finger: A1
+    pads:
+    - {part: E1, gate: A, pin: "I0", pad: 1}
+  B1:
+    label: "Net-(E1A-I1)"
+    finger: B1
+    pads:
+    - {part: E1, gate: A, pin: "I1", pad: 2}
+  C1:
+    label: "Net-(E1A-O)"
+    finger: C1
+    pads:
+    - {part: E1, gate: A, pin: "O", pad: 3}
+  D1:
+    label: "Net-(E1B-I0)"
+    finger: D1
+    pads:
+    - {part: E1, gate: B, pin: "I0", pad: 4}
+  D2:
+    label: "Net-(E1D-I1)"
+    finger: D2
+    pads:
+    - {part: E1, gate: D, pin: "I1", pad: 13}
+  E1:
+    label: "Net-(E1B-I1)"
+    finger: E1
+    pads:
+    - {part: E1, gate: B, pin: "I1", pad: 5}
+  E2:
+    label: "Net-(E1D-I0)"
+    finger: E2
+    pads:
+    - {part: E1, gate: D, pin: "I0", pad: 12}
+  F1:
+    label: "Net-(E1B-O)"
+    finger: F1
+    pads:
+    - {part: E1, gate: B, pin: "O", pad: 6}
+  F2:
+    label: "Net-(E1D-O)"
+    finger: F2
+    pads:
+    - {part: E1, gate: D, pin: "O", pad: 11}
+  H1:
+    label: "Net-(E3B-I0)"
+    finger: H1
+    pads:
+    - {part: E3, gate: B, pin: "I0", pad: 4}
+  H2:
+    label: "Net-(E1C-I1)"
+    finger: H2
+    pads:
+    - {part: E1, gate: C, pin: "I1", pad: 10}
+  J1:
+    label: "Net-(E3B-I1)"
+    finger: J1
+    pads:
+    - {part: E3, gate: B, pin: "I1", pad: 5}
+  J2:
+    label: "Net-(E1C-I0)"
+    finger: J2
+    pads:
+    - {part: E1, gate: C, pin: "I0", pad: 9}
+  K1:
+    label: "Net-(E3B-O)"
+    finger: K1
+    pads:
+    - {part: E3, gate: B, pin: "O", pad: 6}
+  K2:
+    label: "Net-(E1C-O)"
+    finger: K2
+    pads:
+    - {part: E1, gate: C, pin: "O", pad: 8}
+  L1:
+    label: "Net-(E2A-I0)"
+    finger: L1
+    pads:
+    - {part: E2, gate: A, pin: "I0", pad: 1}
+  L2:
+    label: "Net-(E3C-I1)"
+    finger: L2
+    pads:
+    - {part: E3, gate: C, pin: "I1", pad: 10}
+  M1:
+    label: "Net-(E2A-I1)"
+    finger: M1
+    pads:
+    - {part: E2, gate: A, pin: "I1", pad: 2}
+  M2:
+    label: "Net-(E3C-I0)"
+    finger: M2
+    pads:
+    - {part: E3, gate: C, pin: "I0", pad: 9}
+  N1:
+    label: "Net-(E2A-O)"
+    finger: N1
+    pads:
+    - {part: E2, gate: A, pin: "O", pad: 3}
+  N2:
+    label: "Net-(E3C-O)"
+    finger: N2
+    pads:
+    - {part: E3, gate: C, pin: "O", pad: 8}
+  P1:
+    label: "Net-(E2B-I0)"
+    finger: P1
+    pads:
+    - {part: E2, gate: B, pin: "I0", pad: 4}
+  P2:
+    label: "Net-(E2D-I1)"
+    finger: P2
+    pads:
+    - {part: E2, gate: D, pin: "I1", pad: 13}
+  R1:
+    label: "Net-(E2B-I1)"
+    finger: R1
+    pads:
+    - {part: E2, gate: B, pin: "I1", pad: 5}
+  R2:
+    label: "Net-(E2D-I0)"
+    finger: R2
+    pads:
+    - {part: E2, gate: D, pin: "I0", pad: 12}
+  S1:
+    label: "Net-(E2B-O)"
+    finger: S1
+    pads:
+    - {part: E2, gate: B, pin: "O", pad: 6}
+  S2:
+    label: "Net-(E2D-O)"
+    finger: S2
+    pads:
+    - {part: E2, gate: D, pin: "O", pad: 11}
+  T2:
+    label: "Net-(E2C-I1)"
+    finger: T2
+    pads:
+    - {part: E2, gate: C, pin: "I1", pad: 10}
+  U1:
+    label: "Net-(U$2AG-1)"
+    finger: U1
+    pullup: true
+    pads:
+    - {part: R3, gate: A, pin: "1", pad: 1}
+    - {part: R4, gate: A, pin: "2", pad: 2}
+  U2:
+    label: "Net-(E2C-I0)"
+    finger: U2
+    pads:
+    - {part: E2, gate: C, pin: "I0", pad: 9}
+  V1:
+    label: "Net-(U$2AI-1)"
+    finger: V1
+    pullup: true
+    pads:
+    - {part: R1, gate: A, pin: "2", pad: 2}
+    - {part: R2, gate: A, pin: "1", pad: 1}
+  V2:
+    label: "Net-(E2C-O)"
+    finger: V2
+    pads:
+    - {part: E2, gate: C, pin: "O", pad: 8}
+parts:
+  E1: {device: 7486, package: DIL14}
+  E2: {device: 7486, package: DIL14}
+  E3: {device: 7486, package: DIL14}
+  R1: {device: 750, package: 0207_10}
+  R2: {device: 330, package: 0207_10}
+  R3: {device: 330, package: 0207_10}
+  R4: {device: 750, package: 0207_10}
+components:
+  7486: {model: parts/std/7486/7486.v, model_fingerprint: 49235d29cef723b9aa27ba476589d48655343f421f5355ecad329afc64b02baf, digest_sha256: fb442edeefe90adfeea4b9ff5aa214ac7ea5bff42a5a8efaf042761172f93a10}
+instances: 10
+verified: none

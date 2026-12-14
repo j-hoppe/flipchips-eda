@@ -1,0 +1,11 @@
+file_or_subdir;timestamp;kind;source;prerequisites
+M119B.TST;2026-11-01T14:41:57;primary;https://raw.githubusercontent.com/ricomputermuseum/Warrens_Flipchip_Tester/main/tests/M119B.TST;
+eagle;2026-11-16T08:47:59;primary;migrate_rev_split.py;
+kicad;2026-12-04T10:56:41;derived;eagle-exhumer 0.9.21 (github.com/z2labs/eagle-exhumer) + kicad-cli 10.0.8 sch export pdf + eagle2kicad outline fix (Edge.Cuts deduplicated and closed);database/M/M119/M119B/eagle/M119B.sch,database/M/M119/M119B/eagle/M119B.brd
+model;2026-12-01T17:23:19;derived;verify_batch.py;
+M119B.coverage.txt;2026-12-11T17:43:40;derived;stuckat.py;database/M/M119/M119B/model/M119B.v,database/M/M119/M119B/model/M119B.yaml,database/M/M119/M119B/kicad/M119B.kicad_sch
+M119B.fctest;2026-12-11T17:51:13;derived;"stuckat2cocotb.py -> cocotb_diag lockstep on flipchiptestgen 2026-12-11 17:42, slot A, specimen M119B (operator confirmed after run; run-time label was revision-unconfirmed), 0 divergences -> trace2fctest.py; fctrun --dev slot A 2026-12-11 17:43, 54/54 passed";database/M/M119/M119B/model/M119B.v,database/M/M119/M119B/model/M119B.yaml,database/M/M119/M119B/kicad/M119B.kicad_sch
+so-much-stuff-M119Bback-.jpg;2026-10-31T08:45:48;primary;https://so-much-stuff.com/pdp8/trunk/Eagle/projects/DEC/Mxxx/M119/M119Bback-.jpg;
+so-much-stuff-M119Bback.jpg;2026-10-31T08:45:48;primary;https://so-much-stuff.com/pdp8/trunk/Eagle/projects/DEC/Mxxx/M119/M119Bback.jpg;
+so-much-stuff-M119Bfront-.jpg;2026-10-31T08:45:48;primary;https://so-much-stuff.com/pdp8/trunk/Eagle/projects/DEC/Mxxx/M119/M119Bfront-.jpg;
+so-much-stuff-M119Bfront.jpg;2026-10-31T08:45:48;primary;https://so-much-stuff.com/pdp8/trunk/Eagle/projects/DEC/Mxxx/M119/M119Bfront.jpg;
