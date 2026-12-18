@@ -1,4 +1,6 @@
 file_or_subdir;timestamp;kind;source;prerequisites
+M205A.coverage.txt;2026-12-18T13:44:56;derived;module_tests/tools/stuckat.py (nsa + gsa + pkg, decision 028);database/M/M205/M205A/model/M205A.v,database/M/M205/M205A/model/M205A.yaml
+M205A.fctest;2026-12-18T13:44:56;derived;"stuckat2cocotb.py -> cocotb_diag lockstep on flipchiptestgen 2026-12-18 (slot A, specimen M205A healthy, 62 cases, zero divergences after reseating) -> trace2fctest.py format 4 (net_levels, driver/inputs, parts; pkg class, decision 028)";database/M/M205/M205A/model/M205A.v,database/M/M205/M205A/model/M205A.yaml,database/M/M205/M205A/kicad/M205A.kicad_sch
 eagle;2026-11-16T08:47:59;primary;migrate_rev_split.py;
 kicad;2026-12-04T10:57:10;derived;eagle-exhumer 0.9.21 (github.com/z2labs/eagle-exhumer) + kicad-cli 10.0.8 sch export pdf + eagle2kicad outline fix (Edge.Cuts deduplicated and closed);database/M/M205/M205A/eagle/M205A.sch,database/M/M205/M205A/eagle/M205A.brd
 model;2026-12-01T17:24:27;derived;verify_batch.py;

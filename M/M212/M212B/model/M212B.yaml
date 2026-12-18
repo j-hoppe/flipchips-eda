@@ -1,8 +1,8 @@
 module: M212B
-source: //vmware-host/shared folders/RetroCmp/dec/flipchips/database/M/M212/M212B/kicad/M212B.kicad_sch
+source: ../flipchips/database/M/M212/M212B/kicad/M212B.kicad_sch
 source_sha256: 4158f5996b19880d83591a68ced0dd4a9210cd3a463942f319ddc80444fea67b
-generated: 2026-12-12
-generator: kicad2verilog.py (10.0.8) via verify_batch.py
+generated: 2026-12-15
+generator: kicad2verilog.py (10.0.8)
 # (C) Joerg Hoppe, generated with AI assistance (GitHub Copilot, Claude Fable 5.1).
 # License: see LICENSE in the flipchiptester repo root.
 fingers:
@@ -295,7 +295,7 @@ components:
   7453: {model: parts/std/7453/7453.v, model_fingerprint: 6ff29d1991959ca52982b0dc8670b1cc3adecc199d64683b1961e8b9dea32903, digest_sha256: 37c9f8545acef26495946b5d8f66bb670b20332d9c7f1925979027bdee5eade4}
   7474: {model: parts/std/7474/7474.v, model_fingerprint: ba228454b7815964a5f1eeddc1a95b601d5ce85723c8f4398976c018c3c8f225, digest_sha256: 008730faa6d3b0e17884972e9f9776588b31f3c8fae37130b82e1d336b79a049}
 instances: 12
-verified: simulated-vs-tst  # M212B.TST, 1677 steps, 0 errors, evidence: flipchiptester/kicad2verilog/data/M/M212/M212B/sim.log
+verified: none
 warnings:
   - "net +3V3: undriven -> tied high (TTL floating-input rule)"
   - "unlabeled internal nets (auto-names; a label would read better): Net-(E1A-O), Net-(E2A-O), Net-(E4A-O), Net-(E5A-O), Net-(E7A-O), Net-(E8A-O)"
